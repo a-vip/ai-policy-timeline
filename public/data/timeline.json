@@ -1,21 +1,59 @@
 [
   {
     "id": "1",
+    "year": "1899",
+    "sortYear": 1899.05,
+    "title": "The Martens Clause (Hague Convention II)",
+    "description": "Introduced in the preamble to the 1899 Hague Convention II with Respect to the Laws and Customs of War on Land, the Martens Clause establishes that in cases not covered by specific treaties, civilians and combatants remain under the protection of the 'principles of humanity' and the 'dictates of public conscience'—serving today as a primary customary international law baseline against delegating lethal decisions to autonomous machines.",
+    "category": "International Law",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Foundational Law & Theory (1899–1989)",
+    "jurisdiction": "International (Hague Conventions)",
+    "region": "International / UN",
+    "flag": "un",
+    "sources": [
+      {
+        "type": "link",
+        "label": "ICRC Treaty Database: Hague Convention (II) 1899",
+        "authority": "ICRC IHL Databases",
+        "badge": "Official Treaty Text",
+        "url": "https://ihl-databases.icrc.org/en/ihl-treaties/hague-conv-ii-1899"
+      },
+      {
+        "type": "link",
+        "label": "ICRC Legal Analysis: The Martens Clause & IHL",
+        "authority": "International Review of the Red Cross",
+        "badge": "Legal Scholarship",
+        "url": "https://international-review.icrc.org/articles/martens-clause-and-laws-armed-conflict-905"
+      }
+    ]
+  },
+  {
+    "id": "2",
     "year": "1942",
+    "sortYear": 1942.03,
     "title": "Asimov's Three Laws of Robotics",
-    "description": "Science fiction author Isaac Asimov introduces the Three Laws of Robotics in his short story 'Runaround', forming the earliest theoretical foundation for AI safety and regulation.",
+    "description": "Science fiction author Isaac Asimov introduces the Three Laws of Robotics in his short story 'Runaround' (published in Astounding Science-Fiction), forming the earliest conceptual framework for machine alignment, hierarchical safety constraints, and algorithmic ethics.",
     "category": "Theory",
+    "bindingStatus": "Foundational & Audit",
+    "era": "Foundational Law & Theory (1899–1989)",
+    "jurisdiction": "United States",
+    "region": "North America",
     "flag": "us",
     "sources": [
       {
         "type": "link",
-        "label": "Wikipedia: Three Laws of Robotics",
-        "url": "https://en.wikipedia.org/wiki/Three_Laws_of_Robotics"
+        "label": "Archive.org: Astounding Science-Fiction (March 1942)",
+        "authority": "Internet Archive",
+        "badge": "Primary Archive",
+        "url": "https://archive.org/details/Astounding_v29n01_1942-03"
       },
       {
         "type": "link",
-        "label": "Full Text of 'Runaround'",
-        "url": "https://en.wikipedia.org/wiki/Runaround_(story)"
+        "label": "Britannica: Three Laws of Robotics",
+        "authority": "Encyclopædia Britannica",
+        "badge": "Reference",
+        "url": "https://www.britannica.com/topic/Three-Laws-of-Robotics"
       },
       {
         "type": "video",
@@ -25,22 +63,31 @@
     ]
   },
   {
-    "id": "2",
-    "year": "1950",
-    "title": "Turing Test Proposed",
-    "description": "Alan Turing publishes 'Computing Machinery and Intelligence', establishing the foundational criteria for machine intelligence and sparking early debates on algorithmic accountability.",
+    "id": "3",
+    "year": "Oct 1950",
+    "sortYear": 1950.1,
+    "title": "Turing Test Proposed ('Computing Machinery and Intelligence')",
+    "description": "Alan Turing publishes 'Computing Machinery and Intelligence' in the philosophy journal Mind, establishing the 'Imitation Game' as the foundational criterion for machine intelligence and sparking early philosophical and legal debates on machine agency and accountability.",
     "category": "Milestone",
+    "bindingStatus": "Foundational & Audit",
+    "era": "Foundational Law & Theory (1899–1989)",
+    "jurisdiction": "United Kingdom",
+    "region": "Europe",
     "flag": "gb",
     "sources": [
       {
         "type": "link",
-        "label": "Original Paper (Oxford Academic)",
+        "label": "Original 1950 Paper (Mind / Oxford Academic)",
+        "authority": "Oxford Academic",
+        "badge": "Primary Paper",
         "url": "https://academic.oup.com/mind/article/LIX/236/433/986238"
       },
       {
         "type": "link",
-        "label": "Wikipedia: Turing Test",
-        "url": "https://en.wikipedia.org/wiki/Turing_test"
+        "label": "Stanford Encyclopedia of Philosophy: The Turing Test",
+        "authority": "Stanford University",
+        "badge": "Academic Reference",
+        "url": "https://plato.stanford.edu/entries/turing-test/"
       },
       {
         "type": "image",
@@ -56,22 +103,31 @@
     ]
   },
   {
-    "id": "3",
-    "year": "1956",
-    "title": "The Dartmouth Workshop",
-    "description": "The term 'Artificial Intelligence' is officially coined at a summer research project at Dartmouth College, establishing AI as a distinct academic discipline and laying the groundwork for future governance.",
+    "id": "4",
+    "year": "Summer 1956",
+    "sortYear": 1956.06,
+    "title": "The Dartmouth Summer Research Project on AI",
+    "description": "John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon convene the Dartmouth Summer Research Project on Artificial Intelligence, officially coining the term 'Artificial Intelligence' and establishing AI as a distinct scientific and policy domain.",
     "category": "Milestone",
+    "bindingStatus": "Summit & Conference",
+    "era": "Foundational Law & Theory (1899–1989)",
+    "jurisdiction": "United States",
+    "region": "North America",
     "flag": "us",
     "sources": [
       {
         "type": "link",
-        "label": "Original Proposal (PDF)",
-        "url": "http://jmc.stanford.edu/articles/dartmouth/dartmouth.pdf"
+        "label": "Original 1955 Dartmouth Proposal (AI Magazine / AAAI)",
+        "authority": "AAAI / AI Magazine",
+        "badge": "Primary Archive",
+        "url": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/1904"
       },
       {
         "type": "link",
-        "label": "Wikipedia: Dartmouth Workshop",
-        "url": "https://en.wikipedia.org/wiki/Dartmouth_workshop"
+        "label": "Dartmouth College Official Historical Archive",
+        "authority": "Dartmouth College",
+        "badge": "Institutional Record",
+        "url": "https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth"
       },
       {
         "type": "video",
@@ -81,133 +137,276 @@
     ]
   },
   {
-    "id": "4",
-    "year": "1966",
-    "title": "The ALPAC Report",
-    "description": "The US Automatic Language Processing Advisory Committee publishes a highly critical report slashing government funding for machine translation, establishing an early precedent for government audits of AI feasibility.",
+    "id": "5",
+    "year": "Nov 1966",
+    "sortYear": 1966.11,
+    "title": "The ALPAC Report (US National Academy of Sciences)",
+    "description": "The US Automatic Language Processing Advisory Committee (ALPAC) publishes 'Language and Machines', a rigorous federal audit of machine translation research that led to major funding reductions and established an early precedent for government oversight of AI feasibility claims.",
     "category": "Policy Audit",
+    "bindingStatus": "Foundational & Audit",
+    "era": "Foundational Law & Theory (1899–1989)",
+    "jurisdiction": "United States",
+    "region": "North America",
     "flag": "us",
     "sources": [
       {
         "type": "link",
-        "label": "Wikipedia: ALPAC",
-        "url": "https://en.wikipedia.org/wiki/ALPAC"
-      },
-      {
-        "type": "link",
-        "label": "NRC Report Archive",
+        "label": "National Academies Press: Language and Machines (1966)",
+        "authority": "US National Academies",
+        "badge": "Official Gov Report",
         "url": "https://nap.nationalacademies.org/catalog/9547/language-and-machines-computers-in-translation-and-linguistics"
       }
     ]
   },
   {
-    "id": "5",
+    "id": "6",
     "year": "1973",
-    "title": "The Lighthill Report",
-    "description": "Sir James Lighthill's highly critical evaluation of AI research is published by the UK Science Research Council, leading to massive government funding cuts and triggering the 'First AI Winter'.",
+    "sortYear": 1973.04,
+    "title": "The Lighthill Report (UK Science Research Council)",
+    "description": "Sir James Lighthill's critical evaluation 'Artificial Intelligence: A General Survey' is published by the UK Science Research Council, highlighting the 'combinatorial explosion' problem, prompting sweeping state funding cuts, and triggering the 'First AI Winter'.",
     "category": "Policy Audit",
+    "bindingStatus": "Foundational & Audit",
+    "era": "Foundational Law & Theory (1899–1989)",
+    "jurisdiction": "United Kingdom",
+    "region": "Europe",
     "flag": "gb",
     "sources": [
       {
         "type": "link",
-        "label": "Wikipedia: Lighthill Report",
-        "url": "https://en.wikipedia.org/wiki/Lighthill_report"
+        "label": "Full Text: 'Artificial Intelligence: A General Survey' (1973)",
+        "authority": "Chilton Computing Archive (UK SRC)",
+        "badge": "Official Gov Report",
+        "url": "https://www.chilton-computing.org.uk/inf/literature/reports/lighthill_report/p001.htm"
       },
       {
         "type": "video",
-        "label": "Lighthill Debate (1973 BBC)",
+        "label": "Lighthill Debate (1973 BBC Controversy)",
         "url": "https://www.youtube.com/watch?v=03p2CADwGF8"
       }
     ]
   },
   {
-    "id": "6",
-    "year": "1981",
-    "title": "Fifth Generation Computer Systems Project",
-    "description": "Japan's Ministry of International Trade and Industry launches a massive, state-sponsored initiative to leapfrog the West in AI technology, sparking a global 'arms race' in AI research funding.",
-    "category": "National Strategy",
-    "flag": "jp",
+    "id": "7",
+    "year": "Jun 1977",
+    "sortYear": 1977.06,
+    "title": "Article 36 of Additional Protocol I (Geneva Conventions)",
+    "description": "States adopt Additional Protocol I to the 1949 Geneva Conventions. Article 36 mandates that High Contracting Parties conduct a binding legal weapon review to determine whether any new weapon, means, or method of warfare would be prohibited by international law—today's core binding rule governing autonomous weapon systems.",
+    "category": "International Law",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Foundational Law & Theory (1899–1989)",
+    "jurisdiction": "International (Geneva Conventions)",
+    "region": "International / UN",
+    "flag": "un",
     "sources": [
       {
         "type": "link",
-        "label": "Wikipedia: Fifth Generation",
-        "url": "https://en.wikipedia.org/wiki/Fifth_Generation_Computer_Systems"
+        "label": "ICRC Treaty Text: Additional Protocol I, Article 36",
+        "authority": "ICRC IHL Databases",
+        "badge": "Official Treaty Text",
+        "url": "https://ihl-databases.icrc.org/en/ihl-treaties/api-1977/article-36"
+      },
+      {
+        "type": "link",
+        "label": "ICRC Guide to the Legal Review of New Weapons",
+        "authority": "ICRC Official Publication",
+        "badge": "Official Guidance",
+        "url": "https://www.icrc.org/en/publication/0902-guide-legal-review-new-weapons-means-and-methods-warfare"
       }
     ]
   },
   {
-    "id": "7",
-    "year": "1982",
-    "title": "The Alvey Programme",
-    "description": "In direct response to Japan's Fifth Generation initiative, the UK government launches a massive £350 million cooperative research project to aggressively bolster domestic AI capabilities.",
-    "category": "National Strategy",
-    "flag": "gb"
-  },
-  {
     "id": "8",
-    "year": "1983",
-    "title": "Strategic Computing Initiative",
-    "description": "The US Defense Advanced Research Projects Agency (DARPA) launches a massive $1 billion initiative to integrate advanced AI, expert systems, and autonomy into military applications.",
-    "category": "Military Policy",
-    "flag": "us",
+    "year": "Jan 1981",
+    "sortYear": 1981.01,
+    "title": "Council of Europe Convention 108 (Automated Data Processing)",
+    "description": "The Council of Europe opens Convention 108 for signature—the world's first legally binding international treaty protecting individuals against abuses in the automated processing of personal data, laying the foundation for modern algorithmic data protection law.",
+    "category": "International Law",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Foundational Law & Theory (1899–1989)",
+    "jurisdiction": "Council of Europe",
+    "region": "Europe",
+    "flag": "eu",
     "sources": [
       {
         "type": "link",
-        "label": "Wikipedia: Strategic Computing Initiative",
-        "url": "https://en.wikipedia.org/wiki/Strategic_Computing_Initiative"
+        "label": "Council of Europe Treaty Office: Convention 108 (ETS No. 108)",
+        "authority": "Council of Europe",
+        "badge": "Official Treaty Text",
+        "url": "https://www.coe.int/en/web/conventions/full-list?module=treaty-detail&treatynum=108"
       },
       {
         "type": "link",
-        "label": "DARPA History",
-        "url": "https://www.darpa.mil/about-us/timeline/strategic-computing"
+        "label": "Modernised Convention 108+ (CETS No. 223)",
+        "authority": "Council of Europe",
+        "badge": "Official Treaty Text",
+        "url": "https://www.coe.int/en/web/data-protection/convention108-and-protocol"
       }
     ]
   },
   {
     "id": "9",
-    "year": "1995",
-    "title": "EU Data Protection Directive",
-    "description": "The European Union adopts Directive 95/46/EC. It is one of the first international legal frameworks to explicitly address the right of individuals to not be subject to fully automated decision-making.",
-    "category": "Legislation",
-    "flag": "eu",
+    "year": "Oct 1981",
+    "sortYear": 1981.1,
+    "title": "Fifth Generation Computer Systems Project (FGCS)",
+    "description": "Japan's Ministry of International Trade and Industry (MITI) establishes ICOT and launches a 10-year, ¥54 billion state-sponsored initiative to build massively parallel logic-programming AI systems, igniting an international technological and industrial policy race.",
+    "category": "National Strategy",
+    "bindingStatus": "National Strategy",
+    "era": "Foundational Law & Theory (1899–1989)",
+    "jurisdiction": "Japan",
+    "region": "Asia-Pacific",
+    "flag": "jp",
     "sources": [
       {
         "type": "link",
-        "label": "EUR-Lex Official Text",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A31995L0046"
+        "label": "AITEC / ICOT Official Fifth Generation Archive",
+        "authority": "JIPDEC / ICOT",
+        "badge": "Official Archive",
+        "url": "https://www.icot.or.jp/ARCHIVE/Museum/ICOT/index-E.html"
       },
       {
         "type": "link",
-        "label": "Wikipedia: Data Protection Directive",
-        "url": "https://en.wikipedia.org/wiki/Data_Protection_Directive"
+        "label": "ACM Digital Library: ICOT FGCS Conference Proceedings",
+        "authority": "ACM / MITI",
+        "badge": "Primary Paper",
+        "url": "https://dl.acm.org/doi/proceedings/10.5555/646559"
       }
     ]
   },
   {
     "id": "10",
-    "year": "2007",
-    "title": "South Korea's Robot Ethics Charter",
-    "description": "The South Korean government drafts one of the world's first state-backed ethical frameworks designed to establish norms and prevent human abuse by autonomous robots, heavily inspired by Asimov's Laws.",
-    "category": "Guidelines",
-    "flag": "kr"
+    "year": "1982",
+    "sortYear": 1982.09,
+    "title": "The Alvey Programme (UK National IT & AI Strategy)",
+    "description": "In direct response to Japan's Fifth Generation initiative, the UK government commissions the Alvey Committee Report and launches a £350 million collaborative government-industry-academia research programme focusing on Intelligent Knowledge-Based Systems (IKBS).",
+    "category": "National Strategy",
+    "bindingStatus": "National Strategy",
+    "era": "Foundational Law & Theory (1899–1989)",
+    "jurisdiction": "United Kingdom",
+    "region": "Europe",
+    "flag": "gb",
+    "sources": [
+      {
+        "type": "link",
+        "label": "UK Parliament Hansard: Alvey Report Implementation (1983)",
+        "authority": "UK Parliament Hansard",
+        "badge": "Official Parliamentary Record",
+        "url": "https://hansard.parliament.uk/Commons/1983-04-28/debates/b734955e-8126-4f8b-941c-91f885f6e861/AlveyReport"
+      },
+      {
+        "type": "link",
+        "label": "Chilton Computing: The Alvey Programme (IKBS)",
+        "authority": "UK SRC / SERC Archive",
+        "badge": "Primary Archive",
+        "url": "https://www.chilton-computing.org.uk/acd/icf/alvey/overview.htm"
+      }
+    ]
   },
   {
     "id": "11",
-    "year": "2012",
-    "title": "DoD Directive 3000.09",
-    "description": "The U.S. Department of Defense issues a landmark directive establishing policy for the development and use of autonomous and semi-autonomous functions in weapon systems, mandating appropriate levels of human judgment.",
+    "year": "Oct 1983",
+    "sortYear": 1983.1,
+    "title": "DARPA Strategic Computing Initiative (SCI)",
+    "description": "The US Defense Advanced Research Projects Agency (DARPA) launches a 10-year, $1 billion military R&D programme to develop machine intelligence, autonomous land vehicles, and battle management expert systems for national defense.",
     "category": "Military Policy",
+    "bindingStatus": "Military Policy & IHL",
+    "era": "Foundational Law & Theory (1899–1989)",
+    "jurisdiction": "United States",
+    "region": "North America",
     "flag": "us",
     "sources": [
       {
         "type": "link",
-        "label": "Official Directive (PDF)",
+        "label": "DARPA Official Timeline: Strategic Computing",
+        "authority": "DARPA (.mil)",
+        "badge": "Official Gov Portal",
+        "url": "https://www.darpa.mil/about-us/timeline/strategic-computing"
+      },
+      {
+        "type": "link",
+        "label": "DTIC Archive: DARPA Strategic Computing Plan (1983)",
+        "authority": "Defense Technical Information Center",
+        "badge": "Official DoD Report",
+        "url": "https://apps.dtic.mil/sti/citations/ADA141982"
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "year": "Oct 1995",
+    "sortYear": 1995.1,
+    "title": "EU Data Protection Directive (Directive 95/46/EC)",
+    "description": "The European Union adopts Directive 95/46/EC. Article 15 establishes one of the first binding statutory rights protecting individuals from being subject to legal decisions based solely on automated processing of data intended to evaluate personal traits.",
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Early Digital & Autonomous Norms (1990–2016)",
+    "jurisdiction": "European Union",
+    "region": "Europe",
+    "flag": "eu",
+    "sources": [
+      {
+        "type": "link",
+        "label": "EUR-Lex Official Text: Directive 95/46/EC",
+        "authority": "EUR-Lex (EU Official Journal)",
+        "badge": "Official Legislation",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A31995L0046"
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "year": "Apr 2007",
+    "sortYear": 2007.04,
+    "title": "South Korea's Robot Ethics Charter & Intelligent Robots Act",
+    "description": "South Korea's Ministry of Commerce, Industry and Energy announces the drafting of a national Robot Ethics Charter to govern human-robot interaction, followed by the enactment of the Intelligent Robots Development and Distribution Promotion Act (Act No. 9014) in 2008.",
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Early Digital & Autonomous Norms (1990–2016)",
+    "jurisdiction": "South Korea",
+    "region": "Asia-Pacific",
+    "flag": "kr",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Korea Legislation Research Institute: Intelligent Robots Act",
+        "authority": "KLRI (Republic of Korea)",
+        "badge": "Official Legislation",
+        "url": "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=32494&lang=ENG"
+      },
+      {
+        "type": "link",
+        "label": "OECD AI Policy Observatory: Korean Intelligent Robots Act",
+        "authority": "OECD.AI",
+        "badge": "Policy Record",
+        "url": "https://oecd.ai/en/dashboards/policy-initiatives/http:%2F%2Faipo.oecd.org%2F2021-data-policyInitiatives-24722"
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "year": "Nov 2012",
+    "sortYear": 2012.11,
+    "title": "US DoD Directive 3000.09 (Autonomy in Weapon Systems)",
+    "description": "The U.S. Department of Defense issues Directive 3000.09, the world's first formal national military directive governing autonomous and semi-autonomous weapon systems, requiring that all systems be designed to allow commanders and operators to exercise 'appropriate levels of human judgment over the use of force'.",
+    "category": "Military Policy",
+    "bindingStatus": "Military Policy & IHL",
+    "era": "Early Digital & Autonomous Norms (1990–2016)",
+    "jurisdiction": "United States",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Official DoD Directive 3000.09 (ESD/WHS PDF)",
+        "authority": "U.S. Department of Defense (.mil)",
+        "badge": "Official Military Directive",
         "url": "https://www.esd.whs.mil/portals/54/documents/dd/issuances/dodd/300009p.pdf"
       },
       {
         "type": "link",
-        "label": "CRS Analysis",
-        "url": "https://sgp.fas.org/crs/weapons/R44466.pdf"
+        "label": "Congressional Research Service (CRS): Defense Primer on LAWS",
+        "authority": "U.S. Congress CRS",
+        "badge": "Official Gov Analysis",
+        "url": "https://crsreports.congress.gov/product/pdf/IF/IF11150"
       },
       {
         "type": "video",
@@ -217,21 +416,30 @@
     ]
   },
   {
-    "id": "12",
-    "year": "2012",
-    "title": "'Losing Humanity' Report",
-    "description": "Human Rights Watch and Harvard Law School launch the report 'Losing Humanity: The Case Against Killer Robots,' significantly elevating global discourse and advocating for a preemptive ban on fully autonomous weapons.",
+    "id": "15",
+    "year": "Nov 2012",
+    "sortYear": 2012.115,
+    "title": "'Losing Humanity' Report & Launch of Stop Killer Robots",
+    "description": "Human Rights Watch and Harvard Law School's International Human Rights Clinic publish 'Losing Humanity: The Case Against Killer Robots', catalyzing the global Campaign to Stop Killer Robots and calling for a preemptive legally binding treaty banning fully autonomous weapons.",
     "category": "Advocacy",
+    "bindingStatus": "Military Policy & IHL",
+    "era": "Early Digital & Autonomous Norms (1990–2016)",
+    "jurisdiction": "International Civil Society",
+    "region": "International / UN",
     "flag": "un",
     "sources": [
       {
         "type": "link",
-        "label": "Full Report (HRW)",
+        "label": "Full Report: 'Losing Humanity' (Human Rights Watch / Harvard IHRC)",
+        "authority": "Human Rights Watch",
+        "badge": "Primary Report",
         "url": "https://www.hrw.org/report/2012/11/19/losing-humanity/case-against-killer-robots"
       },
       {
         "type": "link",
-        "label": "Campaign to Stop Killer Robots",
+        "label": "Stop Killer Robots Coalition Official Site",
+        "authority": "Stop Killer Robots",
+        "badge": "Official Coalition",
         "url": "https://www.stopkillerrobots.org/"
       },
       {
@@ -242,52 +450,145 @@
     ]
   },
   {
-    "id": "13",
-    "year": "2014",
-    "title": "First UN CCW Meeting on LAWS",
-    "description": "The United Nations Convention on Certain Conventional Weapons (CCW) holds its first informal meeting of experts in Geneva to discuss questions related to Lethal Autonomous Weapons Systems (LAWS).",
+    "id": "16",
+    "year": "May 2014",
+    "sortYear": 2014.05,
+    "title": "First UN CCW Meeting of Experts on LAWS (Geneva)",
+    "description": "High Contracting Parties to the UN Convention on Certain Conventional Weapons (CCW) convene the first informal Meeting of Experts on Lethal Autonomous Weapons Systems (LAWS) at the Palais des Nations in Geneva, placing autonomous warfare on the multilateral disarmament agenda.",
     "category": "International Law",
+    "bindingStatus": "Summit & Conference",
+    "era": "Early Digital & Autonomous Norms (1990–2016)",
+    "jurisdiction": "United Nations (CCW)",
+    "region": "International / UN",
     "flag": "un",
     "sources": [
       {
         "type": "link",
-        "label": "UN CCW Official Page",
-        "url": "https://www.un.org/disarmament/the-convention-on-certain-conventional-weapons/"
+        "label": "UNODA Official Records: 2014 CCW Meeting of Experts on LAWS",
+        "authority": "UN Office for Disarmament Affairs",
+        "badge": "UN Official Record",
+        "url": "https://meetings.unoda.org/ccw-/convention-on-certain-conventional-weapons-informal-meeting-of-experts-on-lethal-autonomous-weapons-systems-2014"
       },
       {
         "type": "link",
-        "label": "UNOG Meeting Records",
-        "url": "https://meetings.unoda.org/section/ccw-gge-laws-2014/"
+        "label": "UN Disarmament: Convention on Certain Conventional Weapons",
+        "authority": "United Nations",
+        "badge": "Official UN Portal",
+        "url": "https://disarmament.unoda.org/the-convention-on-certain-conventional-weapons/"
       }
     ]
   },
   {
-    "id": "14",
-    "year": "2017",
-    "title": "Pan-Canadian AI Strategy",
-    "description": "Canada becomes the first country in the world to launch a national AI strategy, investing heavily in establishing AI infrastructure, talent retention, and deep learning research.",
+    "id": "17",
+    "year": "Dec 2016",
+    "sortYear": 2016.12,
+    "title": "UN CCW Establishes Formal Group of Governmental Experts (GGE) on LAWS",
+    "description": "At the Fifth Review Conference of the UN CCW in Geneva, States Parties formally establish an open-ended Group of Governmental Experts (GGE) on Emerging Technologies in the Area of Lethal Autonomous Weapons Systems, elevating talks from informal discussions to formal intergovernmental negotiations.",
+    "category": "International Law",
+    "bindingStatus": "Military Policy & IHL",
+    "era": "Early Digital & Autonomous Norms (1990–2016)",
+    "jurisdiction": "United Nations (CCW)",
+    "region": "International / UN",
+    "flag": "un",
+    "sources": [
+      {
+        "type": "link",
+        "label": "UNODA: Background on LAWS in the CCW GGE",
+        "authority": "UN Office for Disarmament Affairs",
+        "badge": "UN Official Record",
+        "url": "https://disarmament.unoda.org/the-convention-on-certain-conventional-weapons/background-on-laws-in-the-ccw/"
+      },
+      {
+        "type": "link",
+        "label": "Fifth CCW Review Conference Final Document (CCW/CONF.V/10)",
+        "authority": "UN Official Document System",
+        "badge": "UN Official Document",
+        "url": "https://undocs.org/en/CCW/CONF.V/10"
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "year": "Jan 2017",
+    "sortYear": 2017.01,
+    "title": "Asilomar AI Principles",
+    "description": "Developed at the Beneficial AI 2017 conference organized by the Future of Life Institute, 23 foundational principles covering research ethics, value alignment, military AI arms races, and recursive self-improvement are endorsed by thousands of leading AI researchers and policymakers.",
+    "category": "Principles",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "International / United States",
+    "region": "International / UN",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Official Text: Asilomar AI Principles (Future of Life Institute)",
+        "authority": "Future of Life Institute",
+        "badge": "Primary Document",
+        "url": "https://futureoflife.org/open-letter/ai-principles/"
+      },
+      {
+        "type": "video",
+        "label": "Asilomar Conference 2017 Panel",
+        "url": "https://www.youtube.com/watch?v=h0962biiZa4"
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "year": "Mar 2017",
+    "sortYear": 2017.03,
+    "title": "Pan-Canadian Artificial Intelligence Strategy",
+    "description": "Canada becomes the first country in the world to launch a dedicated national AI strategy, backed by federal funding through CIFAR to establish national AI institutes (Mila, Vector, Amii), retain deep learning talent, and study the socio-economic and legal implications of AI.",
     "category": "National Strategy",
+    "bindingStatus": "National Strategy",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "Canada",
+    "region": "North America",
     "flag": "ca",
     "sources": [
       {
         "type": "link",
+        "label": "Government of Canada: Pan-Canadian AI Strategy Overview",
+        "authority": "Innovation, Science and Economic Development Canada",
+        "badge": "Official Gov Portal",
+        "url": "https://ised-isde.canada.ca/site/pan-canadian-artificial-intelligence-strategy/en"
+      },
+      {
+        "type": "link",
         "label": "CIFAR: Pan-Canadian AI Strategy",
+        "authority": "CIFAR",
+        "badge": "Official Institution",
         "url": "https://cifar.ca/ai/"
       }
     ]
   },
   {
-    "id": "15",
-    "year": "2017",
-    "title": "New Generation AI Development Plan",
-    "description": "China releases its comprehensive national strategy to become the world's primary AI innovation center by 2030, sparking a global focus on national AI competitiveness and tech infrastructure.",
+    "id": "20",
+    "year": "Jul 2017",
+    "sortYear": 2017.07,
+    "title": "China's New Generation AI Development Plan (AIDP)",
+    "description": "The State Council of China issues the 'New Generation Artificial Intelligence Development Plan' (Guofa [2017] No. 35), setting a three-step strategic roadmap to make China the world's premier AI innovation center by 2030 alongside establishing initial AI laws, ethical norms, and standards.",
     "category": "National Strategy",
+    "bindingStatus": "National Strategy",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "China",
+    "region": "Asia-Pacific",
     "flag": "cn",
     "sources": [
       {
         "type": "link",
-        "label": "Full Translation (New America)",
-        "url": "https://www.newamerica.org/cybersecurity-initiative/digichina/blog/full-translation-chinas-new-generation-artificial-intelligence-development-plan-2017/"
+        "label": "State Council of China Official Notice (Gov.cn)",
+        "authority": "State Council of the PRC",
+        "badge": "Official Gov Document",
+        "url": "https://www.gov.cn/zhengce/content/2017-07/20/content_5211996.htm"
+      },
+      {
+        "type": "link",
+        "label": "Full English Translation (Stanford DigiChina)",
+        "authority": "Stanford University DigiChina",
+        "badge": "Academic Translation",
+        "url": "https://digichina.stanford.edu/work/full-translation-chinas-new-generation-artificial-intelligence-development-plan-2017/"
       },
       {
         "type": "video",
@@ -297,58 +598,60 @@
     ]
   },
   {
-    "id": "16",
+    "id": "21",
     "year": "Oct 2017",
-    "title": "UAE Strategy for Artificial Intelligence",
-    "description": "The UAE launches the 'UAE Strategy for Artificial Intelligence 2031' and appoints the world's first Minister of State for AI, aiming to boost government performance and establish a hub for AI innovation.",
+    "sortYear": 2017.1,
+    "title": "UAE National Strategy for Artificial Intelligence 2031",
+    "description": "The United Arab Emirates launches the 'UAE Strategy for Artificial Intelligence 2031' and appoints the world's first Cabinet-level Minister of State for Artificial Intelligence, establishing the UAE Council for Artificial Intelligence and Blockchain.",
     "category": "National Strategy",
-    "flag": "ae"
-  },
-  {
-    "id": "17",
-    "year": "2017",
-    "title": "Asilomar AI Principles",
-    "description": "Created by the Future of Life Institute, a set of 23 principles designed to ensure that AI remains beneficial to humanity, endorsed by thousands of AI researchers globally.",
-    "category": "Principles",
-    "flag": "us",
+    "bindingStatus": "National Strategy",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "United Arab Emirates",
+    "region": "Middle East & Africa",
+    "flag": "ae",
     "sources": [
       {
         "type": "link",
-        "label": "Official Principles (FLI)",
-        "url": "https://futureoflife.org/open-letter/ai-principles/"
+        "label": "UAE Government Portal: UAE Strategy for Artificial Intelligence",
+        "authority": "U.AE Official Government Portal",
+        "badge": "Official Gov Portal",
+        "url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/government-services-and-digital-transformation/uae-strategy-for-artificial-intelligence"
       },
       {
-        "type": "video",
-        "label": "Asilomar Conference 2017",
-        "url": "https://www.youtube.com/watch?v=h0962biiZa4"
+        "type": "link",
+        "label": "UAE Minister of State for AI Office (ai.gov.ae)",
+        "authority": "UAE National Program for AI",
+        "badge": "Official Gov Portal",
+        "url": "https://ai.gov.ae/strategy/"
       }
     ]
   },
   {
-    "id": "18",
-    "year": "2018",
-    "title": "India National Strategy for AI",
-    "description": "NITI Aayog releases India's National Strategy for Artificial Intelligence, establishing the foundation for India's AI governance and its core focus on 'AI for All' and social inclusion.",
-    "category": "National Strategy",
-    "flag": "in"
-  },
-  {
-    "id": "19",
-    "year": "2018",
-    "title": "GDPR Automated Decision-Making Rules",
-    "description": "The General Data Protection Regulation (GDPR) becomes enforceable in the EU. Article 22 specifically regulates automated decision-making and profiling, granting users the 'right to an explanation'.",
+    "id": "22",
+    "year": "May 2018",
+    "sortYear": 2018.05,
+    "title": "EU GDPR Enters Into Force (Article 22 Automated Decision-Making)",
+    "description": "The EU General Data Protection Regulation (Regulation (EU) 2016/679) becomes directly enforceable across the European Union. Article 22 restricts solely automated individual decision-making, including profiling, that produces legal or similarly significant effects, mandating human intervention and contestability.",
     "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "European Union",
+    "region": "Europe",
     "flag": "eu",
     "sources": [
       {
         "type": "link",
-        "label": "GDPR Article 22 (EUR-Lex)",
+        "label": "EUR-Lex Official Text: Regulation (EU) 2016/679 (GDPR)",
+        "authority": "EUR-Lex (EU Official Journal)",
+        "badge": "Official Legislation",
         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
       },
       {
         "type": "link",
-        "label": "GDPR.eu Explainer",
-        "url": "https://gdpr.eu/article-22-automated-individual-decision-making/"
+        "label": "EDPB Guidelines on Automated Individual Decision-Making & Profiling",
+        "authority": "European Data Protection Board",
+        "badge": "Official Regulatory Guidance",
+        "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/automated-decision-making-and-profiling_en"
       },
       {
         "type": "video",
@@ -358,95 +661,255 @@
     ]
   },
   {
-    "id": "20",
-    "year": "2019",
-    "title": "US Executive Order 13859",
-    "description": "The 'Maintaining American Leadership in Artificial Intelligence' Executive Order is signed, establishing the American AI Initiative to direct federal agencies to prioritize AI R&D and regulation.",
+    "id": "23",
+    "year": "Jun 2018",
+    "sortYear": 2018.06,
+    "title": "India National Strategy for Artificial Intelligence (#AIforAll)",
+    "description": "India's NITI Aayog publishes the 'National Strategy for Artificial Intelligence (#AIforAll)', establishing the policy foundation for India's AI governance focused on inclusive socio-economic development across healthcare, agriculture, education, smart cities, and mobility.",
     "category": "National Strategy",
-    "flag": "us",
+    "bindingStatus": "National Strategy",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "India",
+    "region": "Asia-Pacific",
+    "flag": "in",
     "sources": [
       {
         "type": "link",
-        "label": "Federal Register",
-        "url": "https://www.federalregister.gov/documents/2019/02/14/2019-02544/maintaining-american-leadership-in-artificial-intelligence"
-      }
-    ]
-  },
-  {
-    "id": "21",
-    "year": "2019",
-    "title": "Singapore National AI Strategy",
-    "description": "Singapore launches its first National AI Strategy (NAIS) to leverage AI for societal and economic benefit, aiming to be a leader in developing and deploying scalable AI solutions.",
-    "category": "National Strategy",
-    "flag": "sg"
-  },
-  {
-    "id": "22",
-    "year": "2019",
-    "title": "OECD AI Principles",
-    "description": "The OECD adopts its Principles on Artificial Intelligence, the first intergovernmental standard on AI, promoting innovative and trustworthy AI that respects human rights and democratic values.",
-    "category": "Principles",
-    "flag": "un",
-    "sources": [
-      {
-        "type": "link",
-        "label": "OECD AI Principles",
-        "url": "https://oecd.ai/en/ai-principles"
+        "label": "NITI Aayog Official Report: National Strategy for AI (PDF)",
+        "authority": "NITI Aayog (Government of India)",
+        "badge": "Official Gov Report",
+        "url": "https://www.niti.gov.in/sites/default/files/2023-03/National-Strategy-for-Artificial-Intelligence.pdf"
       },
       {
         "type": "link",
-        "label": "OECD AI Policy Observatory",
-        "url": "https://oecd.ai/"
-      }
-    ]
-  },
-  {
-    "id": "23",
-    "year": "Jun 2020",
-    "title": "Global Partnership on AI (GPAI)",
-    "description": "The Global Partnership on AI is launched as an international and multistakeholder initiative to guide the responsible development and use of AI based on human rights and democratic values.",
-    "category": "International Agreement",
-    "flag": "un",
-    "sources": [
-      {
-        "type": "link",
-        "label": "GPAI Official Site",
-        "url": "https://gpai.ai/"
+        "label": "OECD.AI Policy Observatory: India #AIforAll",
+        "authority": "OECD.AI",
+        "badge": "Policy Record",
+        "url": "https://oecd.ai/en/dashboards/policy-initiatives/http:%2F%2Faipo.oecd.org%2F2021-data-policyInitiatives-24840"
       }
     ]
   },
   {
     "id": "24",
-    "year": "2021",
-    "title": "South Korea National AI Strategy",
-    "description": "Building on the Presidential Commission on the Fourth Industrial Revolution, South Korea officially enacts its National Artificial Intelligence Strategy (2021-2025) to govern domestic AI deployment.",
+    "year": "Feb 2019",
+    "sortYear": 2019.02,
+    "title": "US Executive Order 13859 (American AI Initiative)",
+    "description": "President Donald Trump signs Executive Order 13859 ('Maintaining American Leadership in Artificial Intelligence'), launching the American AI Initiative to direct federal agencies to prioritize AI R&D investment, open federal data/compute, NIST technical standards, and international AI governance.",
     "category": "National Strategy",
-    "flag": "kr"
+    "bindingStatus": "National Strategy",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "United States",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "U.S. Federal Register: Executive Order 13859 (84 FR 3967)",
+        "authority": "U.S. Federal Register (.gov)",
+        "badge": "Official Executive Order",
+        "url": "https://www.federalregister.gov/documents/2019/02/14/2019-02544/maintaining-american-leadership-in-artificial-intelligence"
+      }
+    ]
   },
   {
     "id": "25",
-    "year": "2021",
-    "title": "Brazilian AI Strategy (EBIA)",
-    "description": "The Brazilian Artificial Intelligence Strategy (EBIA) is released, aiming to guide public policies, foster innovation, and address ethical concerns related to AI development in South America.",
-    "category": "National Strategy",
-    "flag": "br"
+    "year": "May 2019",
+    "sortYear": 2019.05,
+    "title": "OECD AI Principles Adopted",
+    "description": "OECD member countries adopt the OECD Council Recommendation on Artificial Intelligence (OECD/LEGAL/0449)—the first intergovernmental standard on AI, establishing five value-based principles for trustworthy AI and five recommendations for national policymakers (updated in May 2024).",
+    "category": "Principles",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "OECD (Intergovernmental)",
+    "region": "International / UN",
+    "flag": "un",
+    "sources": [
+      {
+        "type": "link",
+        "label": "OECD Legal Instruments: Recommendation on AI (OECD/LEGAL/0449)",
+        "authority": "OECD Legal Instruments",
+        "badge": "Official Instrument",
+        "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449"
+      },
+      {
+        "type": "link",
+        "label": "OECD.AI Policy Observatory: AI Principles",
+        "authority": "OECD.AI",
+        "badge": "Official Portal",
+        "url": "https://oecd.ai/en/ai-principles"
+      }
+    ]
   },
   {
     "id": "26",
-    "year": "2021",
-    "title": "EU AI Act Proposed",
-    "description": "The European Commission proposes the Artificial Intelligence Act, introducing a strict risk-based approach to AI regulation and banning 'unacceptable risk' applications like social scoring.",
+    "year": "Sep 2019",
+    "sortYear": 2019.09,
+    "title": "UN CCW GGE Adopts 11 Guiding Principles on LAWS",
+    "description": "The UN CCW Group of Governmental Experts on LAWS adopts 11 Guiding Principles (endorsed by the CCW Meeting of High Contracting Parties in Nov 2019), affirming that International Humanitarian Law applies fully to all weapon systems and that 'human responsibility for decisions on the use of weapons systems must be retained since accountability cannot be transferred to machines'.",
+    "category": "International Law",
+    "bindingStatus": "Military Policy & IHL",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "United Nations (CCW)",
+    "region": "International / UN",
+    "flag": "un",
+    "sources": [
+      {
+        "type": "link",
+        "label": "UN Official Report: CCW/GGE.1/2019/3 (Annex IV: 11 Guiding Principles)",
+        "authority": "UN Official Document System",
+        "badge": "UN Official Document",
+        "url": "https://undocs.org/en/CCW/GGE.1/2019/3"
+      },
+      {
+        "type": "link",
+        "label": "UNODA: 11 Guiding Principles on LAWS Summary",
+        "authority": "UN Office for Disarmament Affairs",
+        "badge": "UN Official Record",
+        "url": "https://disarmament.unoda.org/the-convention-on-certain-conventional-weapons/background-on-laws-in-the-ccw/"
+      }
+    ]
+  },
+  {
+    "id": "27",
+    "year": "Nov 2019",
+    "sortYear": 2019.11,
+    "title": "Singapore National AI Strategy (NAIS 1.0 & Model AI Governance Framework)",
+    "description": "Singapore launches its National AI Strategy alongside the world's first practical 'Model AI Governance Framework' (released by IMDA and PDPC at Davos), providing actionable, industry-ready accountability and human-in-the-loop guidelines (later upgraded to NAIS 2.0 in Dec 2023).",
+    "category": "National Strategy",
+    "bindingStatus": "National Strategy",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "Singapore",
+    "region": "Asia-Pacific",
+    "flag": "sg",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Smart Nation Singapore: National AI Strategy (NAIS)",
+        "authority": "Smart Nation and Digital Government Office (.gov.sg)",
+        "badge": "Official Gov Portal",
+        "url": "https://www.smartnation.gov.sg/initiatives/artificial-intelligence/"
+      },
+      {
+        "type": "link",
+        "label": "PDPC Singapore: Model AI Governance Framework",
+        "authority": "Personal Data Protection Commission (.gov.sg)",
+        "badge": "Official Framework",
+        "url": "https://www.pdpc.gov.sg/help-and-resources/2020/01/model-ai-governance-framework"
+      }
+    ]
+  },
+  {
+    "id": "28",
+    "year": "Dec 2019",
+    "sortYear": 2019.12,
+    "title": "South Korea National Strategy for Artificial Intelligence",
+    "description": "South Korea's Presidential Committee on the Fourth Industrial Revolution and Ministry of Science and ICT (MSIT) announce the comprehensive 'National Strategy for Artificial Intelligence' ('Toward AI World Leader beyond IT'), establishing 100 government-wide action tasks across AI semiconductor R&D, regulatory sandboxes, and AI ethics.",
+    "category": "National Strategy",
+    "bindingStatus": "National Strategy",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "South Korea",
+    "region": "Asia-Pacific",
+    "flag": "kr",
+    "sources": [
+      {
+        "type": "link",
+        "label": "MSIT Republic of Korea: National Strategy for AI",
+        "authority": "Ministry of Science and ICT (Korea.net)",
+        "badge": "Official Gov Release",
+        "url": "https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&mPid=2&bbsSeqNo=42&nttSeqNo=9"
+      },
+      {
+        "type": "link",
+        "label": "OECD.AI Policy Observatory: Korea National AI Strategy",
+        "authority": "OECD.AI",
+        "badge": "Policy Record",
+        "url": "https://oecd.ai/en/dashboards/country-profiles/KOR"
+      }
+    ]
+  },
+  {
+    "id": "29",
+    "year": "Jun 2020",
+    "sortYear": 2020.06,
+    "title": "Global Partnership on Artificial Intelligence (GPAI) Launched",
+    "description": "Conceived by Canada and France at the G7 and officially launched by 15 founding members with a secretariat hosted at the OECD, GPAI becomes the premier multistakeholder international initiative bridging AI theory and practice in alignment with human rights and democratic values.",
+    "category": "International Agreement",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "International (GPAI / OECD)",
+    "region": "International / UN",
+    "flag": "un",
+    "sources": [
+      {
+        "type": "link",
+        "label": "GPAI Official Portal (gpai.ai)",
+        "authority": "Global Partnership on AI",
+        "badge": "Official Portal",
+        "url": "https://gpai.ai/"
+      },
+      {
+        "type": "link",
+        "label": "OECD & GPAI Integrated Partnership",
+        "authority": "OECD.AI",
+        "badge": "Institutional Record",
+        "url": "https://oecd.ai/en/gpai"
+      }
+    ]
+  },
+  {
+    "id": "30",
+    "year": "Apr 2021",
+    "sortYear": 2021.04,
+    "title": "Brazilian Artificial Intelligence Strategy (EBIA)",
+    "description": "Brazil's Ministry of Science, Technology and Innovations (MCTI) enacts Ordinance GM No. 4,617/2021, establishing the Brazilian Artificial Intelligence Strategy (Estratégia Brasileira de Inteligência Artificial — EBIA) across nine thematic axes to guide ethical governance and innovation in Latin America.",
+    "category": "National Strategy",
+    "bindingStatus": "National Strategy",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "Brazil",
+    "region": "Latin America",
+    "flag": "br",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Gov.br Official Portal: Estratégia Brasileira de Inteligência Artificial (EBIA)",
+        "authority": "MCTI Brazil (.gov.br)",
+        "badge": "Official Gov Strategy",
+        "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/transformacaodigital/inteligencia-artificial"
+      },
+      {
+        "type": "link",
+        "label": "OECD.AI: Brazilian AI Strategy (EBIA)",
+        "authority": "OECD.AI",
+        "badge": "Policy Record",
+        "url": "https://oecd.ai/en/dashboards/country-profiles/BRA"
+      }
+    ]
+  },
+  {
+    "id": "31",
+    "year": "Apr 2021",
+    "sortYear": 2021.045,
+    "title": "European Commission Proposes the EU AI Act",
+    "description": "The European Commission publishes COM(2021) 206, proposing the world's first horizontal, risk-based legal framework for Artificial Intelligence—categorizing AI applications into unacceptable, high, limited, and minimal risk tiers.",
     "category": "Legislation",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "European Union",
+    "region": "Europe",
     "flag": "eu",
     "sources": [
       {
         "type": "link",
-        "label": "Commission Proposal (EUR-Lex)",
+        "label": "EUR-Lex Official Commission Proposal: COM(2021) 206 final",
+        "authority": "EUR-Lex",
+        "badge": "Official Legislative Proposal",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52021PC0206"
       },
       {
         "type": "link",
         "label": "EU AI Act Explorer",
+        "authority": "Future of Life Institute",
+        "badge": "Legal Reference",
         "url": "https://artificialintelligenceact.eu/"
       },
       {
@@ -457,40 +920,111 @@
     ]
   },
   {
-    "id": "27",
-    "year": "Mar 2022",
-    "title": "China Algorithm Provisions",
-    "description": "The Administrative Provisions on Algorithm Recommendation for Internet Information Services take effect, establishing a foundational algorithm registry system targeting how information is pushed to users.",
-    "category": "Regulation",
-    "flag": "cn"
-  },
-  {
-    "id": "28",
-    "year": "2022",
-    "title": "EU AI Liability Directive Proposed",
-    "description": "The European Commission proposes the AI Liability Directive, designed to establish rules on non-contractual civil liability for damage caused by AI, complementing the broader AI Act.",
-    "category": "Legislation",
-    "flag": "eu",
+    "id": "32",
+    "year": "Nov 2021",
+    "sortYear": 2021.11,
+    "title": "UNESCO Recommendation on the Ethics of Artificial Intelligence",
+    "description": "Adopted unanimously by all 193 UNESCO Member States at the 41st General Conference in Paris, the Recommendation on the Ethics of AI becomes the very first truly global normative standard on AI, explicitly calling for bans on social scoring and mass surveillance and mandating human oversight over life-and-death decisions.",
+    "category": "International Agreement",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "United Nations (UNESCO)",
+    "region": "International / UN",
+    "flag": "un",
     "sources": [
       {
         "type": "link",
-        "label": "Commission Proposal",
-        "url": "https://commission.europa.eu/business-economy-euro/doing-business-eu/contract-rules/digital-contracts/liability-rules-artificial-intelligence_en"
+        "label": "UNESCO Official Text: Recommendation on the Ethics of AI (SHS/BIO/PI/2021/1)",
+        "authority": "UNESCO UNESDOC",
+        "badge": "Official UN Standard",
+        "url": "https://unesdoc.unesco.org/ark:/48223/pf0000381137"
+      },
+      {
+        "type": "link",
+        "label": "UNESCO Portal: Ethics of Artificial Intelligence",
+        "authority": "UNESCO",
+        "badge": "Official UN Portal",
+        "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
       }
     ]
   },
   {
-    "id": "29",
-    "year": "2022",
-    "title": "Blueprint for an AI Bill of Rights",
-    "description": "The US White House Office of Science and Technology Policy releases a non-binding blueprint outlining five core principles to guide the design, use, and deployment of automated systems.",
+    "id": "33",
+    "year": "Mar 2022",
+    "sortYear": 2022.03,
+    "title": "China Internet Information Service Algorithm Recommendation Provisions",
+    "description": "Jointly promulgated by the Cyberspace Administration of China (CAC) and three other ministries, the 'Internet Information Service Algorithmic Recommendation Management Provisions' take effect—establishing the world's first mandatory national algorithm registry, banning algorithmic price discrimination, and granting users the right to toggle off recommendation algorithms.",
+    "category": "Regulation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "China",
+    "region": "Asia-Pacific",
+    "flag": "cn",
+    "sources": [
+      {
+        "type": "link",
+        "label": "CAC Official Text: Order No. 9 (gov.cn)",
+        "authority": "Cyberspace Administration of China",
+        "badge": "Official Regulation",
+        "url": "https://www.gov.cn/zhengce/zhengceku/2022-01/04/content_5666429.htm"
+      },
+      {
+        "type": "link",
+        "label": "Full English Translation (Stanford DigiChina)",
+        "authority": "Stanford University DigiChina",
+        "badge": "Academic Translation",
+        "url": "https://digichina.stanford.edu/work/translation-internet-information-service-algorithmic-recommendation-management-provisions-effective-march-1-2022/"
+      }
+    ]
+  },
+  {
+    "id": "34",
+    "year": "Sep 2022",
+    "sortYear": 2022.09,
+    "title": "EU AI Liability Directive Proposed (COM(2022) 496)",
+    "description": "The European Commission proposes the AI Liability Directive alongside revising the Product Liability Directive to introduce a 'presumption of causality' and right of access to evidence for victims harmed by AI systems (later superseded by the enacted Revised Product Liability Directive (EU) 2024/2853).",
+    "category": "Legislation",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "European Union",
+    "region": "Europe",
+    "flag": "eu",
+    "sources": [
+      {
+        "type": "link",
+        "label": "EUR-Lex Official Text: COM(2022) 496 final",
+        "authority": "EUR-Lex",
+        "badge": "Official Legislative Proposal",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52022PC0496"
+      },
+      {
+        "type": "link",
+        "label": "European Parliament Legislative Train: AI Liability Directive",
+        "authority": "European Parliament",
+        "badge": "Official Parliamentary Tracker",
+        "url": "https://www.europarl.europa.eu/legislative-train/theme-a-europe-fit-for-the-digital-age/file-ai-liability-directive"
+      }
+    ]
+  },
+  {
+    "id": "35",
+    "year": "Oct 2022",
+    "sortYear": 2022.1,
+    "title": "US White House Blueprint for an AI Bill of Rights",
+    "description": "The White House Office of Science and Technology Policy (OSTP) releases the 'Blueprint for an AI Bill of Rights: Making Automated Systems Work for the American People', outlining five core protections: safe and effective systems, algorithmic discrimination protections, data privacy, notice and explanation, and human alternatives.",
     "category": "Guidelines",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "United States",
+    "region": "North America",
     "flag": "us",
     "sources": [
       {
         "type": "link",
-        "label": "White House Blueprint",
-        "url": "https://www.whitehouse.gov/ostp/ai-bill-of-rights/"
+        "label": "White House OSTP Archive: Blueprint for an AI Bill of Rights (PDF)",
+        "authority": "White House OSTP (.gov)",
+        "badge": "Official Gov Document",
+        "url": "https://bidenwhitehouse.archives.gov/ostp/ai-bill-of-rights/"
       },
       {
         "type": "video",
@@ -500,86 +1034,89 @@
     ]
   },
   {
-    "id": "30",
+    "id": "36",
     "year": "Jan 2023",
-    "title": "China Deep Synthesis Provisions",
-    "description": "China enacts rules governing deepfakes, text-to-speech, and AI-synthesized content, requiring content labeling to prevent deception and ensuring adherence to state security guidelines.",
+    "sortYear": 2023.01,
+    "title": "China Deep Synthesis (Deepfake) Provisions Take Effect",
+    "description": "China's 'Administrative Provisions on Deep Synthesis in Internet-Based Information Services' enter into force, imposing binding legal rules on providers and users of generative media, deepfakes, and text-to-speech technologies, including mandatory watermarking, real-name verification, and anti-misinformation controls.",
     "category": "Regulation",
-    "flag": "cn"
-  },
-  {
-    "id": "31",
-    "year": "Apr 2023",
-    "title": "Rwanda National AI Policy",
-    "description": "Rwanda approves its National AI Policy, aiming to leverage AI for economic growth, digital inclusion, and to firmly position the country as a leading regional AI innovator in Africa.",
-    "category": "National Strategy",
-    "flag": "rw"
-  },
-  {
-    "id": "32",
-    "year": "May 2023",
-    "title": "Hiroshima AI Process (HAIP)",
-    "description": "Launched by G7 leaders at the Hiroshima Summit to promote safe, secure, and trustworthy AI. It establishes an international, voluntary code of conduct for organizations developing advanced systems.",
-    "category": "International Agreement",
-    "flag": "un",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "China",
+    "region": "Asia-Pacific",
+    "flag": "cn",
     "sources": [
       {
         "type": "link",
-        "label": "G7 Hiroshima AI Process",
-        "url": "https://www.mofa.go.jp/ecm/ec/page5e_000076.html"
+        "label": "CAC Official Text: Deep Synthesis Provisions (gov.cn)",
+        "authority": "Cyberspace Administration of China",
+        "badge": "Official Regulation",
+        "url": "https://www.gov.cn/zhengce/zhengceku/2022-12/12/content_5731431.htm"
       },
       {
         "type": "link",
-        "label": "OECD: Hiroshima Process",
-        "url": "https://oecd.ai/en/genai"
+        "label": "Full English Translation (China Law Translate)",
+        "authority": "China Law Translate",
+        "badge": "Legal Translation",
+        "url": "https://www.chinalawtranslate.com/en/deep-synthesis/"
       }
     ]
   },
   {
-    "id": "33",
-    "year": "Aug 2023",
-    "title": "China Generative AI Measures",
-    "description": "The Interim Measures for Generative AI take effect, marking China's first binding regulation on public generative AI. Providers must file algorithms, conduct security assessments, and uphold state values.",
-    "category": "Regulation",
-    "flag": "cn"
-  },
-  {
-    "id": "34",
-    "year": "Oct 2023",
-    "title": "US Executive Order 14110",
-    "description": "President Biden signs a sweeping, landmark Executive Order on Safe, Secure, and Trustworthy AI, using the Defense Production Act to require safety reporting from foundational model developers.",
-    "category": "National Strategy",
+    "id": "37",
+    "year": "Jan 2023",
+    "sortYear": 2023.015,
+    "title": "US DoD Directive 3000.09 Updated & NIST AI RMF 1.0 Released",
+    "description": "In January 2023, the U.S. Department of Defense issues a major revision to Directive 3000.09 tightening senior review and testing for autonomous weapons, while the National Institute of Standards and Technology (NIST) publishes the 'AI Risk Management Framework (AI RMF 1.0)' (NIST AI 100-1), establishing the de facto global technical standard (Govern, Map, Measure, Manage).",
+    "category": "Guidelines",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "United States",
+    "region": "North America",
     "flag": "us",
     "sources": [
       {
         "type": "link",
-        "label": "White House Fact Sheet",
-        "url": "https://www.whitehouse.gov/briefing-room/statements-releases/2023/10/30/fact-sheet-president-biden-issues-executive-order-on-safe-secure-and-trustworthy-artificial-intelligence/"
+        "label": "NIST Official Publication: AI Risk Management Framework 1.0 (PDF)",
+        "authority": "NIST (.gov)",
+        "badge": "Official Technical Standard",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
       },
       {
         "type": "link",
-        "label": "Federal Register",
-        "url": "https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence"
-      },
-      {
-        "type": "video",
-        "label": "Biden AI Executive Order Breakdown",
-        "url": "https://www.youtube.com/watch?v=WaelX0dLYVg"
+        "label": "Updated DoD Directive 3000.09 (Jan 25, 2023 Official PDF)",
+        "authority": "U.S. Department of Defense (.mil)",
+        "badge": "Official Military Directive",
+        "url": "https://www.esd.whs.mil/portals/54/documents/dd/issuances/dodd/300009p.pdf"
       }
     ]
   },
   {
-    "id": "35",
-    "year": "2023",
-    "title": "First REAIM Summit (The Hague)",
-    "description": "The inaugural Summit on Responsible Artificial Intelligence in the Military Domain (REAIM) is co-hosted by the Netherlands and the Republic of Korea, launching a global dialogue on military AI norms.",
+    "id": "38",
+    "year": "Feb 2023",
+    "sortYear": 2023.02,
+    "title": "First REAIM Summit (The Hague) & US Political Declaration on Military AI",
+    "description": "Co-hosted by the Netherlands and the Republic of Korea in The Hague, the inaugural Summit on Responsible AI in the Military Domain (REAIM) issues a joint Call to Action, where the United States also launches the 'Political Declaration on Responsible Military Use of Artificial Intelligence and Autonomy' (now endorsed by 55+ nations).",
     "category": "Conference",
+    "bindingStatus": "Summit & Conference",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "Netherlands / Multilateral",
+    "region": "International / UN",
     "flag": "nl",
     "sources": [
       {
         "type": "link",
-        "label": "REAIM Official Site",
-        "url": "https://reaim2023.org/"
+        "label": "Government of the Netherlands: REAIM 2023 Call to Action",
+        "authority": "Government of the Netherlands (.nl)",
+        "badge": "Official Summit Declaration",
+        "url": "https://www.government.nl/documents/publications/2023/02/16/reaim-2023-call-to-action"
+      },
+      {
+        "type": "link",
+        "label": "U.S. State Department: Political Declaration on Responsible Military Use of AI",
+        "authority": "U.S. Department of State (.gov)",
+        "badge": "Official Declaration",
+        "url": "https://www.state.gov/political-declaration-on-responsible-military-use-of-artificial-intelligence-and-autonomy/"
       },
       {
         "type": "video",
@@ -589,21 +1126,180 @@
     ]
   },
   {
-    "id": "36",
-    "year": "Nov 2023",
-    "title": "Bletchley Declaration",
-    "description": "At the first global AI Safety Summit held at Bletchley Park, 28 countries including the US, EU, and China sign a declaration acknowledging severe frontier AI risks and committing to global cooperation.",
+    "id": "39",
+    "year": "Apr 2023",
+    "sortYear": 2023.04,
+    "title": "Rwanda National Artificial Intelligence Policy",
+    "description": "Rwanda's Cabinet approves the National AI Policy developed by the Ministry of ICT and Innovation (MINICT) and RURA, establishing a six-pillar framework for ethical AI adoption, data sovereignty, compute infrastructure, and positioning Rwanda as a premier African AI governance lab.",
+    "category": "National Strategy",
+    "bindingStatus": "National Strategy",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "Rwanda",
+    "region": "Middle East & Africa",
+    "flag": "rw",
+    "sources": [
+      {
+        "type": "link",
+        "label": "MINICT Republic of Rwanda: National AI Policy (Official PDF)",
+        "authority": "Ministry of ICT and Innovation (.gov.rw)",
+        "badge": "Official Gov Policy",
+        "url": "https://www.minict.gov.rw/publications"
+      },
+      {
+        "type": "link",
+        "label": "RURA Official Release: Rwanda Approves National AI Policy",
+        "authority": "Rwanda Utilities Regulatory Authority (.gov.rw)",
+        "badge": "Official Gov Release",
+        "url": "https://rura.rw/index.php?id=24&tx_news_pi1%5Bnews%5D=1254"
+      }
+    ]
+  },
+  {
+    "id": "40",
+    "year": "May 2023",
+    "sortYear": 2023.05,
+    "title": "G7 Hiroshima AI Process (HAIP) & International Code of Conduct",
+    "description": "Launched by G7 leaders at the Hiroshima Summit and finalized in October 2023, the Hiroshima AI Process establishes the 'International Guiding Principles on AI' and an 'International Code of Conduct for Organizations Developing Advanced AI Systems' targeting frontier foundation models.",
     "category": "International Agreement",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "G7 / International",
+    "region": "International / UN",
+    "flag": "un",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Ministry of Foreign Affairs of Japan: G7 Hiroshima AI Process",
+        "authority": "MOFA Japan (.go.jp)",
+        "badge": "Official G7 Documents",
+        "url": "https://www.mofa.go.jp/ecm/ec/page5e_000076.html"
+      },
+      {
+        "type": "link",
+        "label": "European Commission: Hiroshima Process International Code of Conduct (PDF)",
+        "authority": "European Commission",
+        "badge": "Official Instrument",
+        "url": "https://digital-strategy.ec.europa.eu/en/library/hiroshima-process-international-code-conduct-advanced-ai-systems"
+      }
+    ]
+  },
+  {
+    "id": "41",
+    "year": "Jul 2023",
+    "sortYear": 2023.07,
+    "title": "NYC Local Law 144 (Automated Employment Decision Tools Enforcement)",
+    "description": "New York City Local Law 144 of 2021 enters into active enforcement on July 5, 2023—becoming the first binding law in the United States to prohibit employers from using AI and automated employment decision tools (AEDTs) unless the tool has undergone an independent third-party bias audit within the past year and candidates receive mandatory transparency notices.",
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "United States (New York City)",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "NYC Department of Consumer and Worker Protection: Local Law 144 Portal",
+        "authority": "NYC.gov Official Portal",
+        "badge": "Official Legislation",
+        "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+      },
+      {
+        "type": "link",
+        "label": "NYC Rules: Final Adopted AEDT Enforcement Rules (PDF)",
+        "authority": "City of New York (.gov)",
+        "badge": "Official Binding Rule",
+        "url": "https://rules.cityofnewyork.us/rule/automated-employment-decision-tools-updated/"
+      }
+    ]
+  },
+  {
+    "id": "42",
+    "year": "Aug 2023",
+    "sortYear": 2023.08,
+    "title": "China Interim Measures for the Management of Generative AI Services",
+    "description": "Jointly issued by the Cyberspace Administration of China (CAC) and six other regulators, China's 'Interim Measures for the Management of Generative Artificial Intelligence Services' take effect on August 15, 2023—the world's first binding national regulation specifically governing public-facing generative AI and large language models.",
+    "category": "Regulation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "China",
+    "region": "Asia-Pacific",
+    "flag": "cn",
+    "sources": [
+      {
+        "type": "link",
+        "label": "CAC Official Text: Order No. 15 (cac.gov.cn)",
+        "authority": "Cyberspace Administration of China",
+        "badge": "Official Regulation",
+        "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm"
+      },
+      {
+        "type": "link",
+        "label": "Full English Translation (China Law Translate)",
+        "authority": "China Law Translate",
+        "badge": "Legal Translation",
+        "url": "https://www.chinalawtranslate.com/en/generative-ai-interim/"
+      }
+    ]
+  },
+  {
+    "id": "43",
+    "year": "Oct 2023",
+    "sortYear": 2023.1,
+    "title": "US Executive Order 14110 on Safe, Secure, and Trustworthy AI",
+    "description": "President Joe Biden signs Executive Order 14110, invoking the Defense Production Act to mandate red-teaming disclosures from developers of dual-use foundation models (>10^26 FLOP), establishing the U.S. AI Safety Institute at NIST, and issuing sweeping directives across federal agencies.",
+    "category": "National Strategy",
+    "bindingStatus": "National Strategy",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "United States",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "U.S. Federal Register: Executive Order 14110 (88 FR 75191)",
+        "authority": "U.S. Federal Register (.gov)",
+        "badge": "Official Executive Order",
+        "url": "https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence"
+      },
+      {
+        "type": "link",
+        "label": "White House Fact Sheet (Archived)",
+        "authority": "White House Archives (.gov)",
+        "badge": "Official Gov Record",
+        "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/10/30/fact-sheet-president-biden-issues-executive-order-on-safe-secure-and-trustworthy-artificial-intelligence/"
+      },
+      {
+        "type": "video",
+        "label": "Biden AI Executive Order Breakdown",
+        "url": "https://www.youtube.com/watch?v=WaelX0dLYVg"
+      }
+    ]
+  },
+  {
+    "id": "44",
+    "year": "Nov 2023",
+    "sortYear": 2023.11,
+    "title": "UK AI Safety Summit & The Bletchley Declaration",
+    "description": "At the inaugural Global AI Safety Summit hosted by the UK at Bletchley Park, 28 countries—including the United States, China, and the European Union—sign the Bletchley Declaration, formally recognizing catastrophic frontier AI risks and launching the UK AI Safety Institute (AISI).",
+    "category": "International Agreement",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "United Kingdom / Multilateral",
+    "region": "International / UN",
     "flag": "gb",
     "sources": [
       {
         "type": "link",
-        "label": "Bletchley Declaration (GOV.UK)",
+        "label": "GOV.UK Official Text: The Bletchley Declaration",
+        "authority": "UK Government (GOV.UK)",
+        "badge": "Official Declaration",
         "url": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023"
       },
       {
         "type": "link",
-        "label": "AI Safety Institute",
+        "label": "UK AI Security / Safety Institute (AISI)",
+        "authority": "AISI (.gov.uk)",
+        "badge": "Official Gov Institute",
         "url": "https://www.aisi.gov.uk/"
       },
       {
@@ -620,37 +1316,89 @@
     ]
   },
   {
-    "id": "37",
+    "id": "45",
+    "year": "Dec 2023",
+    "sortYear": 2023.12,
+    "title": "Historic First UN General Assembly Resolution on LAWS (A/RES/78/241)",
+    "description": "Tabled by Austria and adopted by an overwhelming majority of 152 states in the UN General Assembly, Resolution 78/241 brings Lethal Autonomous Weapons Systems (LAWS) onto the full UNGA agenda for the first time, mandating the UN Secretary-General to compile a comprehensive global report on autonomous weapons governance.",
+    "category": "International Law",
+    "bindingStatus": "Military Policy & IHL",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "United Nations (UNGA)",
+    "region": "International / UN",
+    "flag": "un",
+    "sources": [
+      {
+        "type": "link",
+        "label": "UN Official Document: Resolution A/RES/78/241",
+        "authority": "UN Official Document System",
+        "badge": "Official UN Resolution",
+        "url": "https://undocs.org/en/A/RES/78/241"
+      },
+      {
+        "type": "link",
+        "label": "UN Secretary-General's 2024 Report on LAWS (A/79/88)",
+        "authority": "UNODA / UNDOCS",
+        "badge": "UN Official Report",
+        "url": "https://undocs.org/en/A/79/88"
+      }
+    ]
+  },
+  {
+    "id": "46",
     "year": "Mar 2024",
-    "title": "IndiaAI Mission Launched",
-    "description": "The Indian government launches the 'IndiaAI Mission' to provide advanced infrastructure, compute access, and significant support for homegrown startups and researchers.",
+    "sortYear": 2024.03,
+    "title": "IndiaAI Mission Approved (₹10,372 Crore Cabinet Mandate)",
+    "description": "The Union Cabinet of India approves the comprehensive national 'IndiaAI Mission' with a budget outlay of ₹10,371.92 crore ($1.25B) to build sovereign compute infrastructure (10,000+ GPUs), indigenous foundation models, datasets platform, and the IndiaAI Safe & Trusted AI pillar.",
     "category": "National Strategy",
+    "bindingStatus": "National Strategy",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "India",
+    "region": "Asia-Pacific",
     "flag": "in",
     "sources": [
       {
         "type": "link",
-        "label": "IndiaAI Portal",
+        "label": "Press Information Bureau (MeitY): Cabinet Approves IndiaAI Mission",
+        "authority": "Government of India (PIB)",
+        "badge": "Official Cabinet Decision",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2012375"
+      },
+      {
+        "type": "link",
+        "label": "IndiaAI Official National Portal",
+        "authority": "MeitY IndiaAI (.gov.in)",
+        "badge": "Official Gov Portal",
         "url": "https://indiaai.gov.in/"
       }
     ]
   },
   {
-    "id": "38",
+    "id": "47",
     "year": "Mar 2024",
-    "title": "First UN General Assembly AI Resolution",
-    "description": "The UN General Assembly unanimously adopts a landmark resolution promoting safe, secure, and trustworthy artificial intelligence systems, emphasizing human rights and sustainable development.",
+    "sortYear": 2024.035,
+    "title": "First UN General Assembly Resolution on Safe & Trustworthy AI (A/RES/78/265)",
+    "description": "Spearheaded by the United States and co-sponsored by over 120 nations, the UN General Assembly unanimously adopts Resolution 78/265 ('Seizing the opportunities of safe, secure and trustworthy artificial intelligence systems for sustainable development'), establishing global consensus on human rights protection throughout the AI lifecycle.",
     "category": "International Law",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "United Nations (UNGA)",
+    "region": "International / UN",
     "flag": "un",
     "sources": [
       {
         "type": "link",
-        "label": "UN Press Release",
-        "url": "https://news.un.org/en/story/2024/03/1147831"
+        "label": "UN Official Resolution Text: A/RES/78/265",
+        "authority": "UN Official Document System",
+        "badge": "Official UN Resolution",
+        "url": "https://undocs.org/en/A/RES/78/265"
       },
       {
         "type": "link",
-        "label": "Resolution Text (A/78/L.49)",
-        "url": "https://undocs.org/en/A/78/L.49"
+        "label": "UN News Official Release",
+        "authority": "United Nations",
+        "badge": "Official Press Release",
+        "url": "https://news.un.org/en/story/2024/03/1147831"
       },
       {
         "type": "video",
@@ -660,27 +1408,96 @@
     ]
   },
   {
-    "id": "39",
-    "year": "Aug 2024",
-    "title": "EU AI Act Enters Into Force",
-    "description": "The EU AI Act officially enters into force, establishing the world's first comprehensive legal framework for AI and triggering the countdown for the phased enforcement of specific regulations.",
+    "id": "48",
+    "year": "May 2024",
+    "sortYear": 2024.05,
+    "title": "Colorado AI Act Enacted (SB 24-205)",
+    "description": "Colorado enacts Senate Bill 24-205 ('Consumer Protections for Artificial Intelligence'), becoming the first US state to pass comprehensive, cross-sector, risk-based legislation regulating developers and deployers of 'high-risk artificial intelligence systems' to prevent algorithmic discrimination in consequential decisions.",
     "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "United States (Colorado)",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Colorado General Assembly: Enacted Text of SB 24-205",
+        "authority": "Colorado General Assembly (.gov)",
+        "badge": "Official Legislation",
+        "url": "https://leg.colorado.gov/bills/sb24-205"
+      },
+      {
+        "type": "link",
+        "label": "Signed Act PDF (Session Laws of Colorado 2024)",
+        "authority": "State of Colorado (.gov)",
+        "badge": "Official Statute PDF",
+        "url": "https://leg.colorado.gov/sites/default/files/2024a_205_signed.pdf"
+      }
+    ]
+  },
+  {
+    "id": "49",
+    "year": "May 2024",
+    "sortYear": 2024.055,
+    "title": "AI Seoul Summit & Frontier AI Safety Commitments",
+    "description": "Co-hosted by South Korea and the United Kingdom, the AI Seoul Summit produces the 'Seoul Declaration for Safe, Innovative and Inclusive AI', establishes the International Network of AI Safety Institutes, and secures voluntary 'Frontier AI Safety Commitments' from 16 global AI companies to publish safety frameworks with red-line risk thresholds.",
+    "category": "Conference",
+    "bindingStatus": "Summit & Conference",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "South Korea / United Kingdom",
+    "region": "International / UN",
+    "flag": "kr",
+    "sources": [
+      {
+        "type": "link",
+        "label": "GOV.UK: Seoul Declaration for Safe, Innovative and Inclusive AI",
+        "authority": "UK Government / ROK MSIT",
+        "badge": "Official Summit Declaration",
+        "url": "https://www.gov.uk/government/publications/seoul-declaration-for-safe-innovative-and-inclusive-ai-ai-seoul-summit-2024"
+      },
+      {
+        "type": "link",
+        "label": "Frontier AI Safety Commitments (AI Seoul Summit)",
+        "authority": "GOV.UK Official Publication",
+        "badge": "Official Commitments",
+        "url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024"
+      }
+    ]
+  },
+  {
+    "id": "50",
+    "year": "Aug 2024",
+    "sortYear": 2024.08,
+    "title": "EU Artificial Intelligence Act Enters Into Force (Regulation (EU) 2024/1689)",
+    "description": "Published in the Official Journal as Regulation (EU) 2024/1689, the EU AI Act officially enters into force on August 1, 2024—establishing the world's first comprehensive, legally binding horizontal regulatory framework for AI, backed by fines up to €35 million or 7% of global annual turnover.",
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "European Union",
+    "region": "Europe",
     "flag": "eu",
     "sources": [
       {
         "type": "link",
-        "label": "Official Text (EUR-Lex)",
+        "label": "EUR-Lex Official Journal Text: Regulation (EU) 2024/1689",
+        "authority": "EUR-Lex (EU Official Journal)",
+        "badge": "Official Legislation",
         "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
       },
       {
         "type": "link",
-        "label": "EU AI Act Explorer",
-        "url": "https://artificialintelligenceact.eu/"
+        "label": "European Commission: European AI Office & Regulatory Framework",
+        "authority": "European Commission",
+        "badge": "Official EU Portal",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
       },
       {
         "type": "link",
-        "label": "European Commission — AI Act",
-        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        "label": "EU AI Act Explorer",
+        "authority": "Future of Life Institute",
+        "badge": "Legal Reference",
+        "url": "https://artificialintelligenceact.eu/"
       },
       {
         "type": "video",
@@ -690,116 +1507,585 @@
     ]
   },
   {
-    "id": "40",
+    "id": "51",
     "year": "Sep 2024",
-    "title": "Second REAIM Summit (Seoul)",
-    "description": "Hosted by the Republic of Korea, the second REAIM Summit convenes international defense and policy leaders to establish concrete normative frameworks and governance mechanisms for AI in the military domain.",
+    "sortYear": 2024.09,
+    "title": "Council of Europe Framework Convention on AI (CETS No. 225)",
+    "description": "Opened for signature in Vilnius on September 5, 2024 (adopted May 17, 2024), the Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law (CETS No. 225) becomes the world's first legally binding international treaty on AI, signed by the European Union, the United States, the United Kingdom, Israel, Norway, and other states.",
+    "category": "International Law",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "Council of Europe / International Treaty",
+    "region": "International / UN",
+    "flag": "eu",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Council of Europe Treaty Office: CETS No. 225 Full Text & Signatures",
+        "authority": "Council of Europe Treaty Office",
+        "badge": "Official Treaty Text",
+        "url": "https://www.coe.int/en/web/conventions/full-list?module=treaty-detail&treatynum=225"
+      },
+      {
+        "type": "link",
+        "label": "CoE Official Portal: The Framework Convention on Artificial Intelligence",
+        "authority": "Council of Europe",
+        "badge": "Official Treaty Portal",
+        "url": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence"
+      }
+    ]
+  },
+  {
+    "id": "52",
+    "year": "Sep 2024",
+    "sortYear": 2024.092,
+    "title": "Second REAIM Summit (Seoul) & 'Blueprint for Action'",
+    "description": "Hosted in Seoul by the Republic of Korea along with the Netherlands, Singapore, Kenya, and the UK, the second REAIM Summit convenes over 90 countries and adopts the 'Blueprint for Action', establishing concrete norms on nuclear command-and-control human oversight, IHL compliance, and military AI risk assessments.",
     "category": "Conference",
+    "bindingStatus": "Summit & Conference",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "South Korea / Multilateral",
+    "region": "International / UN",
     "flag": "kr",
     "sources": [
       {
         "type": "link",
-        "label": "REAIM 2024 Official Site",
-        "url": "https://reaim2024.kr/"
-      }
-    ]
-  },
-  {
-    "id": "41",
-    "year": "Dec 2024",
-    "title": "Brazil Senate Approves AI Bill",
-    "description": "The Brazilian Senate approves Bill no. 2338/2023, setting rules for the ethical development and use of AI in Brazil, moving the country closer to comprehensive national AI regulation.",
-    "category": "Legislation",
-    "flag": "br"
-  },
-  {
-    "id": "42",
-    "year": "Feb 2025",
-    "title": "EU AI Act: Prohibitions Take Effect",
-    "description": "Prohibitions on 'unacceptable risk' AI systems defined by the EU AI Act—such as real-time biometric categorization, workplace emotion inference, and social scoring—become legally enforceable.",
-    "category": "Regulation",
-    "flag": "eu",
-    "sources": [
+        "label": "MOFA Republic of Korea: REAIM 2024 'Blueprint for Action'",
+        "authority": "Ministry of Foreign Affairs ROK (.go.kr)",
+        "badge": "Official Summit Blueprint",
+        "url": "https://www.mofa.go.kr/eng/brd/m_5676/view.do?seq=322645"
+      },
       {
         "type": "link",
-        "label": "EU AI Act Timeline",
-        "url": "https://artificialintelligenceact.eu/timeline/"
+        "label": "SIPRI Analysis of the 2024 REAIM Blueprint for Action",
+        "authority": "Stockholm International Peace Research Institute",
+        "badge": "Policy Analysis",
+        "url": "https://www.sipri.org/commentary/topical-backgrounder/2024/second-reaim-summit-new-blueprint-action"
       }
     ]
   },
   {
-    "id": "43",
-    "year": "Mar 2025",
-    "title": "UNIDIR AI, Security and Ethics (#AISE25)",
-    "description": "The inaugural UNIDIR conference in Geneva convenes to address destabilization, lifecycle management, and data practices regarding AI's application for security and defence.",
-    "category": "Conference",
+    "id": "53",
+    "year": "Sep 2024",
+    "sortYear": 2024.095,
+    "title": "UN Global Digital Compact & 'Governing AI for Humanity' Report",
+    "description": "At the UN Summit of the Future in New York, Member States adopt the Pact for the Future and its annexed 'Global Digital Compact' (A/RES/79/1), following the UN High-Level Advisory Body on AI's landmark report 'Governing AI for Humanity'—committing to establish an Independent International Scientific Panel on AI and a Global Dialogue on AI Governance within the UN.",
+    "category": "International Agreement",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "United Nations",
+    "region": "International / UN",
     "flag": "un",
     "sources": [
       {
         "type": "link",
-        "label": "UNIDIR Official",
-        "url": "https://unidir.org/"
+        "label": "UN Official Text: Pact for the Future & Global Digital Compact (A/RES/79/1)",
+        "authority": "UN Official Document System",
+        "badge": "Official UN Resolution",
+        "url": "https://undocs.org/en/A/RES/79/1"
+      },
+      {
+        "type": "link",
+        "label": "UN High-Level Advisory Body on AI: 'Governing AI for Humanity' (Final Report)",
+        "authority": "United Nations Office of the Tech Envoy",
+        "badge": "Official UN Report",
+        "url": "https://www.un.org/en/ai-advisory-body"
       }
     ]
   },
   {
-    "id": "44",
-    "year": "Aug 2025",
-    "title": "EU AI Act: GPAI Obligations Apply",
-    "description": "Obligations for General-Purpose AI (GPAI) models become applicable. Providers of foundation models must adhere to transparency requirements, copyright laws, and risk governance frameworks.",
-    "category": "Regulation",
-    "flag": "eu"
-  },
-  {
-    "id": "45",
-    "year": "Jun 2026",
-    "title": "Rwanda National AI Agency",
-    "description": "Rwanda officially approves the establishment of a National AI Agency, becoming the first African country with a dedicated, standalone national institution to scale its AI policy framework.",
-    "category": "Regulation",
-    "flag": "rw"
-  },
-  {
-    "id": "46",
-    "year": "Jun 2026",
-    "title": "UNIDIR AI, Security and Ethics (#AISE26)",
-    "description": "Following UN General Assembly resolutions 79/239 and 80/58, UNIDIR bridges technical and policy communities to implement governance frameworks and practical measures for military AI.",
-    "category": "Conference",
-    "flag": "un"
-  },
-  {
-    "id": "47",
-    "year": "Aug 2026",
-    "title": "EU AI Act: General Application Date",
-    "description": "The general application date for the majority of the EU AI Act. Requirements for high-risk AI systems become enforceable, alongside transparency rules for deepfakes and generative content.",
+    "id": "54",
+    "year": "Sep 2024",
+    "sortYear": 2024.098,
+    "title": "California Enacts AI Transparency (SB 942) & Training Data (AB 2013) Laws",
+    "description": "California Governor Gavin Newsom signs a major package of binding state AI laws—including the California AI Transparency Act (SB 942) mandating latent watermarking and detection tools for large generative AI providers, and AB 2013 requiring public disclosure of generative AI training datasets (while vetoing the controversial frontier liability bill SB 1047).",
     "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "United States (California)",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "California Legislative Information: SB 942 (AI Transparency Act)",
+        "authority": "California Legislature (.ca.gov)",
+        "badge": "Official Legislation",
+        "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB942"
+      },
+      {
+        "type": "link",
+        "label": "California Legislative Information: AB 2013 (Training Data Transparency)",
+        "authority": "California Legislature (.ca.gov)",
+        "badge": "Official Legislation",
+        "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB2013"
+      }
+    ]
+  },
+  {
+    "id": "55",
+    "year": "Oct 2024",
+    "sortYear": 2024.1,
+    "title": "Revised EU Product Liability Directive Adopted (Directive (EU) 2024/2853)",
+    "description": "The European Union formally adopts Directive (EU) 2024/2853 on liability for defective products, updating strict liability rules across the EU to explicitly classify standalone software, AI systems, and autonomous updates as 'products'—empowering injured claimants with court-ordered disclosure of technical evidence and presumptions of defectiveness for opaque AI.",
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "European Union",
+    "region": "Europe",
     "flag": "eu",
     "sources": [
       {
         "type": "link",
-        "label": "EU AI Act Full Text",
-        "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
-      },
-      {
-        "type": "link",
-        "label": "Compliance Timeline",
-        "url": "https://artificialintelligenceact.eu/timeline/"
+        "label": "EUR-Lex Official Text: Directive (EU) 2024/2853",
+        "authority": "EUR-Lex (EU Official Journal)",
+        "badge": "Official Legislation",
+        "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj"
       }
     ]
   },
   {
-    "id": "48",
-    "year": "Dec 2027",
-    "title": "EU Digital Omnibus Regulation",
-    "description": "Under the EU Digital Omnibus, strict rules and conformity assessments for certain high-risk areas, including complex biometrics and border control, go into full application.",
-    "category": "Regulation",
-    "flag": "eu"
+    "id": "56",
+    "year": "Dec 2024",
+    "sortYear": 2024.12,
+    "title": "UNGA Adopts Resolutions on LAWS (79/62) & Military AI (79/239)",
+    "description": "The UN General Assembly adopts two landmark international security resolutions: Resolution 79/62 on Lethal Autonomous Weapons Systems (convening open informal consultations in New York in 2025 involving all UN Member States and civil society) and Resolution 79/239 on Artificial Intelligence in the Military Domain and its implications for international peace and security.",
+    "category": "International Law",
+    "bindingStatus": "Military Policy & IHL",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "United Nations (UNGA)",
+    "region": "International / UN",
+    "flag": "un",
+    "sources": [
+      {
+        "type": "link",
+        "label": "UN Official Document: Resolution A/RES/79/62 (LAWS)",
+        "authority": "UN Official Document System",
+        "badge": "Official UN Resolution",
+        "url": "https://undocs.org/en/A/RES/79/62"
+      },
+      {
+        "type": "link",
+        "label": "UN Official Document: Resolution A/RES/79/239 (Military AI)",
+        "authority": "UN Official Document System",
+        "badge": "Official UN Resolution",
+        "url": "https://undocs.org/en/A/RES/79/239"
+      }
+    ]
   },
   {
-    "id": "49",
-    "year": "Aug 2028",
-    "title": "EU AI Act: Embedded System Compliance",
-    "description": "The final major phase of the EU AI Act roll-out. High-risk AI systems embedded into regulated physical products, such as medical devices, lifts, and toys, are required to be fully compliant.",
+    "id": "57",
+    "year": "Dec 2024",
+    "sortYear": 2024.125,
+    "title": "Brazilian Senate Approves Comprehensive AI Regulatory Bill (PL 2338/2023)",
+    "description": "The Federal Senate of Brazil approves Bill No. 2338/2023 (Marco Legal da Inteligência Artificial), establishing a risk-based regulatory regime modeled on fundamental rights, banning excessive risk systems, regulating high-risk AI, and protecting copyright remuneration for training data.",
+    "category": "Legislation",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "Brazil",
+    "region": "Latin America",
+    "flag": "br",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Senado Federal Official Dossier: Projeto de Lei nº 2338, de 2023",
+        "authority": "Federal Senate of Brazil (.leg.br)",
+        "badge": "Official Legislative Record",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233"
+      }
+    ]
+  },
+  {
+    "id": "58",
+    "year": "Jan 2025",
+    "sortYear": 2025.01,
+    "title": "South Korea Enacts the 'AI Basic Act' (Law No. 20676)",
+    "description": "Passed by the National Assembly in December 2024 and promulgated on January 21, 2025, South Korea's 'Act on the Development of Artificial Intelligence and Establishment of Trust' (AI Basic Act) makes South Korea the second jurisdiction in the world after the EU to enact a comprehensive, binding national AI statute—regulating 'high-impact AI' and frontier compute thresholds.",
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "South Korea",
+    "region": "Asia-Pacific",
+    "flag": "kr",
+    "sources": [
+      {
+        "type": "link",
+        "label": "MSIT Official Announcement: Enactment of Korea's AI Basic Act",
+        "authority": "Ministry of Science and ICT (.go.kr)",
+        "badge": "Official Legislation",
+        "url": "https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&mPid=2&bbsSeqNo=42&nttSeqNo=1066"
+      },
+      {
+        "type": "link",
+        "label": "Korean Law Information Center: Act No. 20676",
+        "authority": "Ministry of Government Legislation (MOLEG)",
+        "badge": "Official Statute Record",
+        "url": "https://www.law.go.kr/"
+      }
+    ]
+  },
+  {
+    "id": "59",
+    "year": "Jan 2025",
+    "sortYear": 2025.015,
+    "title": "US Executive Order 14179 (Revoking EO 14110 & Deregulatory Pivot)",
+    "description": "Upon taking office in January 2025, President Donald Trump revokes Biden's EO 14110 and signs Executive Order 14179 ('Removing Barriers to American Leadership in Artificial Intelligence'), shifting U.S. federal AI policy away from federal safety reporting mandates toward rapid AI infrastructure expansion and deregulation.",
+    "category": "National Strategy",
+    "bindingStatus": "National Strategy",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "United States",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "U.S. Federal Register: Executive Order 14179 (90 FR 8741)",
+        "authority": "U.S. Federal Register (.gov)",
+        "badge": "Official Executive Order",
+        "url": "https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence"
+      },
+      {
+        "type": "link",
+        "label": "White House Presidential Action: EO 14179",
+        "authority": "WhiteHouse.gov",
+        "badge": "Official Gov Text",
+        "url": "https://www.whitehouse.gov/presidential-actions/2025/01/removing-barriers-to-american-leadership-in-artificial-intelligence/"
+      }
+    ]
+  },
+  {
+    "id": "60",
+    "year": "Feb 2025",
+    "sortYear": 2025.02,
+    "title": "EU AI Act: Prohibitions on 'Unacceptable Risk' AI Take Effect",
+    "description": "The first binding enforcement milestone of the EU AI Act enters into application on February 2, 2025. Chapter I and Chapter II (Article 5 prohibitions) become legally enforceable across the EU—banning social scoring, untargeted scraping of facial images, emotion recognition in workplaces/schools, and manipulative subliminal AI, alongside mandatory AI literacy obligations (Article 4).",
+    "category": "Regulation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "European Union",
+    "region": "Europe",
+    "flag": "eu",
+    "sources": [
+      {
+        "type": "link",
+        "label": "European Commission Guidelines on Prohibited AI Practices (Art. 5)",
+        "authority": "European Commission",
+        "badge": "Official Regulatory Guidance",
+        "url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act"
+      },
+      {
+        "type": "link",
+        "label": "EU AI Act Implementation Timeline",
+        "authority": "Future of Life Institute",
+        "badge": "Compliance Timeline",
+        "url": "https://artificialintelligenceact.eu/implementation-timeline/"
+      }
+    ]
+  },
+  {
+    "id": "61",
+    "year": "Feb 2025",
+    "sortYear": 2025.025,
+    "title": "Paris AI Action Summit (Grand Palais, France)",
+    "description": "Co-chaired by French President Emmanuel Macron and Indian Prime Minister Narendra Modi in Paris, the 3rd Global AI Summit gathers heads of state and tech leaders, launching the 'Current AI' public-interest foundation and adopting the 'Statement on Inclusive and Sustainable Artificial Intelligence for People and the Planet' (signed by 60+ countries, though declined by the US and UK).",
+    "category": "Conference",
+    "bindingStatus": "Summit & Conference",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "France / India / Multilateral",
+    "region": "International / UN",
+    "flag": "fr",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Élysée Official Statement: Inclusive and Sustainable AI Declaration",
+        "authority": "Presidency of the French Republic (elysee.fr)",
+        "badge": "Official Summit Declaration",
+        "url": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet"
+      }
+    ]
+  },
+  {
+    "id": "62",
+    "year": "Mar 2025",
+    "sortYear": 2025.03,
+    "title": "UNIDIR Global Conference on AI, Security and Ethics (#AISE25)",
+    "description": "The United Nations Institute for Disarmament Research (UNIDIR) convenes the Global Conference on AI, Security and Ethics 2025 at the Palais des Nations in Geneva, bringing together diplomats, military planners, and researchers to address algorithmic escalation risks, autonomous targeting, and governance across the defence AI lifecycle.",
+    "category": "Conference",
+    "bindingStatus": "Summit & Conference",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "United Nations (UNIDIR)",
+    "region": "International / UN",
+    "flag": "un",
+    "sources": [
+      {
+        "type": "link",
+        "label": "UNIDIR Official Event Page: Global Conference on AI, Security and Ethics 2025",
+        "authority": "UNIDIR",
+        "badge": "Official UN Event",
+        "url": "https://unidir.org/event/global-conference-on-ai-security-and-ethics-2025/"
+      },
+      {
+        "type": "link",
+        "label": "Avi Perera UNIDIR Research Poster: 'Weapons That Think Must Not Decide'",
+        "authority": "ResearchGate / UNIDIR",
+        "badge": "Conference Research",
+        "url": "https://www.researchgate.net/doi/10.13140/RG.2.2.10288.67842"
+      }
+    ]
+  },
+  {
+    "id": "63",
+    "year": "May 2025",
+    "sortYear": 2025.05,
+    "title": "US Enacts Federal 'TAKE IT DOWN Act' (Public Law 119-12)",
+    "description": "Signed into federal law on May 19, 2025, the Tools to Address Known Exploitation by Immobilizing Technological Deepfakes on Websites and Networks (TAKE IT DOWN) Act criminalizes the publication of non-consensual intimate imagery—explicitly including AI-generated deepfakes—and requires online platforms to establish notice-and-takedown removal processes within 48 hours under FTC enforcement.",
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "United States",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Congress.gov Official Text: S.146 — TAKE IT DOWN Act (Public Law 119-12)",
+        "authority": "U.S. Congress (.gov)",
+        "badge": "Official Federal Statute",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/146"
+      }
+    ]
+  },
+  {
+    "id": "64",
+    "year": "Aug 2025",
+    "sortYear": 2025.08,
+    "title": "EU AI Act: General-Purpose AI (GPAI) Obligations & Governance Apply",
+    "description": "On August 2, 2025, Chapter V of the EU AI Act enters into application. Providers of General-Purpose AI (GPAI) foundation models must comply with binding technical documentation, copyright compliance, and training data summary disclosures, while GPAI models posing 'systemic risk' (>10^25 FLOP) face mandatory adversarial testing, incident reporting, and cybersecurity obligations overseen by the EU AI Office.",
+    "category": "Regulation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "European Union",
+    "region": "Europe",
+    "flag": "eu",
+    "sources": [
+      {
+        "type": "link",
+        "label": "European Commission: General-Purpose AI Code of Practice & Rules",
+        "authority": "European Commission (EU AI Office)",
+        "badge": "Official EU Portal",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/general-purpose-ai-models"
+      },
+      {
+        "type": "link",
+        "label": "EUR-Lex: EU AI Act Chapter V (Articles 51–56)",
+        "authority": "EUR-Lex",
+        "badge": "Official Legislation",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      }
+    ]
+  },
+  {
+    "id": "65",
+    "year": "Sep 2025",
+    "sortYear": 2025.09,
+    "title": "China Mandatory AI Content Labelling & Watermarking Measures Take Effect",
+    "description": "Jointly issued by the CAC, MIIT, MPS, and NRTA alongside mandatory national standard GB 45438-2025, China's 'Measures for the Labelling of Artificial Intelligence-Generated Synthetic Content' take effect on September 1, 2025—legally requiring both visible user-facing labels and tamper-resistant implicit metadata watermarks across all AI-generated text, audio, images, and video.",
+    "category": "Regulation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "China",
+    "region": "Asia-Pacific",
+    "flag": "cn",
+    "sources": [
+      {
+        "type": "link",
+        "label": "CAC Official Text: Measures for Labelling AI-Generated Synthetic Content",
+        "authority": "Cyberspace Administration of China (.gov.cn)",
+        "badge": "Official Regulation",
+        "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm"
+      },
+      {
+        "type": "link",
+        "label": "English Translation & GB 45438-2025 Analysis (China Law Translate)",
+        "authority": "China Law Translate",
+        "badge": "Legal Translation",
+        "url": "https://www.chinalawtranslate.com/en/ai-labeling/"
+      }
+    ]
+  },
+  {
+    "id": "66",
+    "year": "Jan 2026",
+    "sortYear": 2026.01,
+    "title": "South Korea AI Basic Act Enters Into Force",
+    "description": "On January 22, 2026, South Korea's AI Basic Act enters into full legal force—implementing mandatory risk management and human oversight for 'high-impact AI' systems (in healthcare, energy, biometric law enforcement, and hiring), compulsory generative AI watermarking, extraterritorial domestic representative requirements, and the National AI Committee.",
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "South Korea",
+    "region": "Asia-Pacific",
+    "flag": "kr",
+    "sources": [
+      {
+        "type": "link",
+        "label": "MSIT Republic of Korea: Enforcement of the AI Basic Act",
+        "authority": "Ministry of Science and ICT (.go.kr)",
+        "badge": "Official Legislation",
+        "url": "https://www.msit.go.kr/eng/index.do"
+      }
+    ]
+  },
+  {
+    "id": "67",
+    "year": "Jun 2026",
+    "sortYear": 2026.06,
+    "title": "Rwanda Establishes Standalone National AI Agency",
+    "description": "Rwanda officially approves the establishment of a dedicated National Artificial Intelligence Agency, becoming the first African nation with an autonomous institutional regulator and implementation agency to scale its national AI policy framework and ethical oversight.",
+    "category": "Regulation",
+    "bindingStatus": "National Strategy",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "Rwanda",
+    "region": "Middle East & Africa",
+    "flag": "rw",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Ministry of ICT and Innovation (MINICT Rwanda)",
+        "authority": "Republic of Rwanda (.gov.rw)",
+        "badge": "Official Gov Portal",
+        "url": "https://www.minict.gov.rw/"
+      },
+      {
+        "type": "link",
+        "label": "Rwanda Centre for the Fourth Industrial Revolution (C4IR Rwanda)",
+        "authority": "C4IR Rwanda",
+        "badge": "Official Institution",
+        "url": "https://c4ir.rw/"
+      }
+    ]
+  },
+  {
+    "id": "68",
+    "year": "Jun 2026",
+    "sortYear": 2026.065,
+    "title": "UNIDIR Global Conference on AI, Security and Ethics (#AISE26)",
+    "description": "Following UN General Assembly Resolutions 79/239 and 80/58, UNIDIR convenes the 2026 Global Conference on AI, Security and Ethics in Geneva, bridging technical and diplomatic communities to operationalize verification, human control thresholds, and risk mitigation for military AI.",
+    "category": "Conference",
+    "bindingStatus": "Summit & Conference",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "United Nations (UNIDIR)",
+    "region": "International / UN",
+    "flag": "un",
+    "sources": [
+      {
+        "type": "link",
+        "label": "UNIDIR Security & Technology Programme: AI Activities",
+        "authority": "UNIDIR",
+        "badge": "Official UN Portal",
+        "url": "https://unidir.org/programmes/security-and-technology/"
+      }
+    ]
+  },
+  {
+    "id": "69",
+    "year": "Aug 2026",
+    "sortYear": 2026.08,
+    "title": "EU AI Act: General Application Date (High-Risk & Transparency Rules)",
+    "description": "On August 2, 2026, the core obligations of the EU AI Act become fully applicable across all 27 Member States—including strict conformity assessments, fundamental rights impact assessments (FRIAs), and registration for Annex III High-Risk AI Systems, Article 50 deepfake and chatbot transparency mandates, and mandatory national AI regulatory sandboxes.",
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "European Union",
+    "region": "Europe",
+    "flag": "eu",
+    "sources": [
+      {
+        "type": "link",
+        "label": "EUR-Lex Official Text: Regulation (EU) 2024/1689 (Art. 113 Entry into Application)",
+        "authority": "EUR-Lex (EU Official Journal)",
+        "badge": "Official Legislation",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      },
+      {
+        "type": "link",
+        "label": "EU AI Act Compliance Timeline",
+        "authority": "Future of Life Institute",
+        "badge": "Compliance Timeline",
+        "url": "https://artificialintelligenceact.eu/implementation-timeline/"
+      }
+    ]
+  },
+  {
+    "id": "70",
+    "year": "Dec 2026",
+    "sortYear": 2026.12,
+    "title": "Revised EU Product Liability Directive Transposition Deadline",
+    "description": "By December 9, 2026, all EU Member States must transpose Directive (EU) 2024/2853 into national law, making strict civil liability for defective AI systems, autonomous decision-making software, and post-deployment machine learning updates enforceable in national courts across Europe.",
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "European Union",
+    "region": "Europe",
+    "flag": "eu",
+    "sources": [
+      {
+        "type": "link",
+        "label": "EUR-Lex Official Text: Directive (EU) 2024/2853 (Art. 22 Transposition)",
+        "authority": "EUR-Lex (EU Official Journal)",
+        "badge": "Official Legislation",
+        "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj"
+      }
+    ]
+  },
+  {
+    "id": "71",
+    "year": "Aug 2027",
+    "sortYear": 2027.08,
+    "title": "EU AI Act: Annex I Regulated Product & Embedded AI Compliance",
+    "description": "On August 2, 2027 (36 months after entry into force under Article 113(c) of Regulation (EU) 2024/1689), binding high-risk AI obligations become fully enforceable for AI systems that serve as safety components of products regulated under Annex I Union harmonization legislation—including medical devices, civil aviation, motor vehicles, lifts, and industrial machinery.",
     "category": "Compliance",
-    "flag": "eu"
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "European Union",
+    "region": "Europe",
+    "flag": "eu",
+    "sources": [
+      {
+        "type": "link",
+        "label": "EUR-Lex: EU AI Act Article 6(1) & Article 113(c)",
+        "authority": "EUR-Lex (EU Official Journal)",
+        "badge": "Official Legislation",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      },
+      {
+        "type": "link",
+        "label": "European Commission: AI Act Regulatory Framework",
+        "authority": "European Commission",
+        "badge": "Official EU Portal",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+      }
+    ]
+  },
+  {
+    "id": "72",
+    "year": "Aug 2030",
+    "sortYear": 2030.08,
+    "title": "EU AI Act: Large-Scale Public IT Systems (Schengen / Borders) Deadline",
+    "description": "Under Article 111(1) of the EU AI Act, high-risk AI systems that are components of the large-scale IT systems established by EU law in the area of freedom, security, and justice (such as the Schengen Information System, ETIAS, and Eurodac border/biometric databases) placed on the market before August 2027 must be brought into full legal compliance by December 31, 2030.",
+    "category": "Compliance",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "European Union",
+    "region": "Europe",
+    "flag": "eu",
+    "sources": [
+      {
+        "type": "link",
+        "label": "EUR-Lex: EU AI Act Article 111 & Annex X (Large-Scale IT Systems)",
+        "authority": "EUR-Lex (EU Official Journal)",
+        "badge": "Official Legislation",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      }
+    ]
   }
 ]
