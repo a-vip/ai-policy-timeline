@@ -272,6 +272,8 @@ function applyFilters() {
         event.jurisdiction,
         event.bindingStatus,
         event.era,
+        ...(event.keyProvisions || []),
+        ...(event.themes || []),
         ...(event.sources || []).map(s => `${s.label || ''} ${s.authority || ''}`)
       ]
         .join(' ')
@@ -299,12 +301,14 @@ function renderActiveView() {
   const timelineSec = document.getElementById('timeline-view-section');
   const macroSec = document.getElementById('macro-view-section');
   const tableSec = document.getElementById('table-view-section');
+  const analyticsSec = document.getElementById('analytics-view-section');
   const eraJumpBar = document.getElementById('era-jump-bar');
 
   if (filteredEvents.length === 0) {
     timelineSec.style.display = 'none';
     macroSec.style.display = 'none';
     tableSec.style.display = 'none';
+    if (analyticsSec) analyticsSec.style.display = 'none';
     notifyParentHeight();
     return;
   }
@@ -313,23 +317,63 @@ function renderActiveView() {
     timelineSec.style.display = 'block';
     macroSec.style.display = 'none';
     tableSec.style.display = 'none';
+    if (analyticsSec) analyticsSec.style.display = 'none';
     if (eraJumpBar) eraJumpBar.style.display = 'flex';
     renderTimelineView(filteredEvents);
   } else if (currentView === 'macro') {
     timelineSec.style.display = 'none';
     macroSec.style.display = 'block';
     tableSec.style.display = 'none';
+    if (analyticsSec) analyticsSec.style.display = 'none';
     if (eraJumpBar) eraJumpBar.style.display = 'flex';
     renderMacroView(filteredEvents);
   } else if (currentView === 'table') {
     timelineSec.style.display = 'none';
     macroSec.style.display = 'none';
     tableSec.style.display = 'block';
+    if (analyticsSec) analyticsSec.style.display = 'none';
     if (eraJumpBar) eraJumpBar.style.display = 'none';
     renderTableView(filteredEvents);
+  } else if (currentView === 'analytics') {
+    timelineSec.style.display = 'none';
+    macroSec.style.display = 'none';
+    tableSec.style.display = 'none';
+    if (analyticsSec) analyticsSec.style.display = 'block';
+    if (eraJumpBar) eraJumpBar.style.display = 'none';
+    renderAnalyticsView(filteredEvents);
   }
 
   setTimeout(notifyParentHeight, 100);
+}
+
+/** Build Key Provisions & Theme Pills for an Event Card */
+function buildProvisionsAndThemesHTML(event) {
+  const provisions = event.keyProvisions || [];
+  const themes = event.themes || [];
+  if (provisions.length === 0 && themes.length === 0) return '';
+
+  const provHTML = provisions
+    .map(p => `<span class="provision-pill">⚖️ ${escapeHTML(p)}</span>`)
+    .join('');
+  const themeHTML = themes
+    .map(t => `<button type="button" class="theme-pill" data-theme-filter="${escapeHTML(t)}" title="Filter timeline by theme: ${escapeHTML(t)}"># ${escapeHTML(t)}</button>`)
+    .join('');
+
+  return `<div class="provisions-wrap">${provHTML}${themeHTML}</div>`;
+}
+
+/** Build Card Utility Bar (Academic Citation + Policy Map Cross-Link) */
+function buildCardUtilityHTML(event) {
+  return `
+    <div class="card-utility-bar">
+      <button type="button" class="card-util-btn" data-cite-id="${escapeHTML(event.id)}" title="Copy formatted APA / Legal academic citation">
+        📋 Cite APA / Legal
+      </button>
+      <a href="https://aviperera.com/ai-policy-tracker/" target="_top" class="card-util-btn" title="Explore live national &amp; international AI laws on the Global AI Policy Tracker map">
+        🌍 View on Policy Map ↗
+      </a>
+    </div>
+  `;
 }
 
 /** VIEW 1: Interactive Vertical Timeline */
@@ -363,6 +407,8 @@ function renderTimelineView(events) {
     row.className = `event-row ${sideClass}`;
 
     const sourcesHTML = buildSourcesHTML(event.sources);
+    const provisionsHTML = buildProvisionsAndThemesHTML(event);
+    const utilityHTML = buildCardUtilityHTML(event);
     const badgeClass = getBindingBadgeClass(event.bindingStatus);
 
     row.innerHTML = `
@@ -383,7 +429,9 @@ function renderTimelineView(events) {
         </div>
         <h2 class="event-title">${escapeHTML(event.title)}</h2>
         <p class="event-description">${escapeHTML(event.description)}</p>
+        ${provisionsHTML}
         ${sourcesHTML}
+        ${utilityHTML}
       </div>
     `;
     wrapper.appendChild(row);
@@ -425,6 +473,10 @@ function renderMacroView(events) {
             `<a href="${escapeHTML(l.url)}" target="_blank" rel="noopener noreferrer" class="macro-source-pill" title="${escapeHTML(l.authority || '')}">↗ ${escapeHTML(l.label)}</a>`
         )
         .join('');
+      const provHTML = (ev.keyProvisions || [])
+        .slice(0, 2)
+        .map(p => `<span class="provision-pill" style="font-size:0.66rem;padding:2px 7px;">⚖️ ${escapeHTML(p)}</span>`)
+        .join('');
 
       cardsHTML += `
         <div class="macro-card">
@@ -441,6 +493,7 @@ function renderMacroView(events) {
             </div>
             <h3 class="macro-card-title">${escapeHTML(ev.title)}</h3>
             <p class="macro-card-desc">${escapeHTML(ev.description)}</p>
+            ${provHTML ? `<div class="provisions-wrap" style="margin-bottom:8px;">${provHTML}</div>` : ''}
           </div>
           <div class="macro-card-sources">${linksHTML}</div>
         </div>
@@ -488,11 +541,16 @@ function renderTableView(events) {
       )
       .join('');
 
+    const provHTML = (ev.keyProvisions || [])
+      .map(p => `<span class="provision-pill" style="font-size:0.65rem;padding:2px 6px;">⚖️ ${escapeHTML(p)}</span>`)
+      .join('');
+
     tr.innerHTML = `
       <td class="table-year">${escapeHTML(ev.year)}</td>
       <td>
         <div class="table-title">${escapeHTML(ev.title)}</div>
-        <div style="font-size: 0.82rem; color: #94a3b8; max-width: 540px;">${escapeHTML(ev.description)}</div>
+        <div style="font-size: 0.82rem; color: #94a3b8; max-width: 540px; margin-bottom: 6px;">${escapeHTML(ev.description)}</div>
+        ${provHTML ? `<div class="provisions-wrap" style="margin-bottom:0;">${provHTML}</div>` : ''}
       </td>
       <td style="white-space: nowrap;">
         <div class="event-jurisdiction-wrap">
@@ -506,6 +564,212 @@ function renderTableView(events) {
     `;
     tbody.appendChild(tr);
   }
+}
+
+/** VIEW 4: Analytics & Legal Evolution Dashboard */
+function renderAnalyticsView(events) {
+  const wrapper = document.getElementById('analytics-wrapper');
+  if (!wrapper) return;
+
+  const total = events.length || 1;
+
+  // 1. Era counts
+  const eraOrder = [
+    'Foundational Law & Theory (1899–1989)',
+    'Early Digital & Autonomous Norms (1990–2016)',
+    'National Strategies & Soft Law (2017–2021)',
+    'Generative AI & Global Summits (2022–2023)',
+    'Binding Hard Law & Treaty Era (2024–2028)'
+  ];
+  const eraRowsHTML = eraOrder
+    .map(era => {
+      const count = events.filter(e => e.era === era).length;
+      const pct = Math.round((count / total) * 100);
+      return `
+        <div class="analytics-bar-row" data-analytics-era="${escapeHTML(era)}" title="Click to filter timeline by ${escapeHTML(era)}">
+          <div class="analytics-bar-top">
+            <span>${escapeHTML(era)}</span>
+            <span class="analytics-bar-count">${count} milestones (${pct}%) →</span>
+          </div>
+          <div class="analytics-bar-track">
+            <div class="analytics-bar-fill" style="width: ${Math.max(pct, 4)}%;"></div>
+          </div>
+        </div>
+      `;
+    })
+    .join('');
+
+  // 2. Legal Force / Binding Status counts
+  const statusMap = {};
+  events.forEach(e => {
+    const s = e.bindingStatus || 'Other';
+    statusMap[s] = (statusMap[s] || 0) + 1;
+  });
+  const statusColors = {
+    'Binding Hard Law': '#34d399',
+    'Military Policy & IHL': '#fb7185',
+    'Soft Law & Standards': '#c084fc',
+    'National Strategy': '#fbbf24',
+    'Summit & Conference': '#38bdf8',
+    'Foundational & Audit': '#94a3b8'
+  };
+  const statusRowsHTML = Object.entries(statusMap)
+    .sort((a, b) => b[1] - a[1])
+    .map(([status, count]) => {
+      const pct = Math.round((count / total) * 100);
+      const color = statusColors[status] || '#38bdf8';
+      return `
+        <div class="analytics-bar-row" data-analytics-status="${escapeHTML(status)}" title="Click to filter timeline by ${escapeHTML(status)}">
+          <div class="analytics-bar-top">
+            <span>${escapeHTML(status)}</span>
+            <span class="analytics-bar-count" style="color:${color};">${count} (${pct}%) →</span>
+          </div>
+          <div class="analytics-bar-track">
+            <div class="analytics-bar-fill" style="width: ${Math.max(pct, 4)}%; background: ${color};"></div>
+          </div>
+        </div>
+      `;
+    })
+    .join('');
+
+  // 3. Regional Distribution
+  const regionMap = {};
+  events.forEach(e => {
+    const r = e.region || 'International / UN';
+    regionMap[r] = (regionMap[r] || 0) + 1;
+  });
+  const regionRowsHTML = Object.entries(regionMap)
+    .sort((a, b) => b[1] - a[1])
+    .map(([region, count]) => {
+      const pct = Math.round((count / total) * 100);
+      return `
+        <div class="analytics-bar-row" data-analytics-region="${escapeHTML(region)}" title="Click to filter timeline by ${escapeHTML(region)}">
+          <div class="analytics-bar-top">
+            <span>${escapeHTML(region)}</span>
+            <span class="analytics-bar-count">${count} (${pct}%) →</span>
+          </div>
+          <div class="analytics-bar-track">
+            <div class="analytics-bar-fill" style="width: ${Math.max(pct, 4)}%;"></div>
+          </div>
+        </div>
+      `;
+    })
+    .join('');
+
+  // 4. Substantive Governance Themes
+  const themeCatalog = [
+    { name: 'Military AI & LAWS', icon: '🛡️', desc: 'Martens Clause, Art. 36 reviews, UN CCW GGE, UNGA Res. 78/241 & 79/239, DoD 3000.09, REAIM.' },
+    { name: 'Frontier & GPAI Safety', icon: '🚀', desc: '10²⁵ FLOPs systemic risk thresholds, Bletchley/Seoul/Paris summits, AI Safety Institutes, GPAI Code.' },
+    { name: 'Liability & High-Risk Compliance', icon: '⚖️', desc: 'EU AI Act conformity assessments, Revised Product Liability Directive, Colorado SB 205.' },
+    { name: 'Human Rights & Non-Discrimination', icon: '🏛️', desc: 'CoE Framework Convention (CETS 225), UNESCO Recommendation, NYC Local Law 144 bias audits.' },
+    { name: 'Generative AI & Provenance', icon: '🔍', desc: 'Mandatory synthetic content watermarking, C2PA provenance, China Deep Synthesis & Labeling Measures.' },
+    { name: 'Data Privacy & Biometrics', icon: '🔐', desc: 'GDPR Art. 22 automated profiling restrictions, real-time biometric categorization bans, border IT.' }
+  ];
+
+  const themeCardsHTML = themeCatalog
+    .map(t => {
+      const count = events.filter(e => (e.themes || []).includes(t.name)).length;
+      return `
+        <div class="analytics-theme-card" data-theme-filter="${escapeHTML(t.name)}">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span style="font-size:1.3rem;">${t.icon}</span>
+            <span class="era-divider-count">${count} milestones →</span>
+          </div>
+          <div style="font-weight:700;font-size:0.95rem;color:#f8fafc;margin-bottom:6px;">${escapeHTML(t.name)}</div>
+          <div style="font-size:0.78rem;color:#94a3b8;line-height:1.45;">${escapeHTML(t.desc)}</div>
+        </div>
+      `;
+    })
+    .join('');
+
+  wrapper.innerHTML = `
+    <div class="analytics-grid-2">
+      <div class="analytics-card">
+        <div class="analytics-card-header">
+          <div>
+            <h3 class="analytics-card-title">⏳ Chronological Velocity by Historical Era</h3>
+            <span class="analytics-card-sub">Click any era bar to filter &amp; inspect milestones</span>
+          </div>
+        </div>
+        ${eraRowsHTML}
+      </div>
+
+      <div class="analytics-card">
+        <div class="analytics-card-header">
+          <div>
+            <h3 class="analytics-card-title">⚖️ Legal Force &amp; Binding Instrument Breakdown</h3>
+            <span class="analytics-card-sub">From voluntary ethics principles to enforceable hard law &amp; treaties</span>
+          </div>
+        </div>
+        ${statusRowsHTML}
+      </div>
+    </div>
+
+    <div class="analytics-card" style="margin-bottom: 24px;">
+      <div class="analytics-card-header">
+        <div>
+          <h3 class="analytics-card-title">🎯 Core Substantive AI Governance &amp; Security Domains</h3>
+          <span class="analytics-card-sub">Click any domain card to filter the timeline to those instruments</span>
+        </div>
+      </div>
+      <div class="analytics-theme-grid">
+        ${themeCardsHTML}
+      </div>
+    </div>
+
+    <div class="analytics-grid-2">
+      <div class="analytics-card">
+        <div class="analytics-card-header">
+          <div>
+            <h3 class="analytics-card-title">🌍 Regional &amp; Multilateral Distribution</h3>
+            <span class="analytics-card-sub">Click any jurisdiction bloc to filter milestones</span>
+          </div>
+        </div>
+        ${regionRowsHTML}
+      </div>
+
+      <div class="analytics-card">
+        <div class="analytics-card-header">
+          <div>
+            <h3 class="analytics-card-title">📅 Statutory Enforcement Roadmap (2024–2030)</h3>
+            <span class="analytics-card-sub">Phased statutory compliance deadlines in force &amp; upcoming</span>
+          </div>
+        </div>
+        <div class="roadmap-grid">
+          <div class="roadmap-step">
+            <div class="roadmap-date">SEP 2024 • CETS NO. 225</div>
+            <div class="roadmap-title">CoE AI Framework Convention</div>
+            <div class="roadmap-desc">First legally binding international AI treaty opened for signature in Vilnius.</div>
+          </div>
+          <div class="roadmap-step">
+            <div class="roadmap-date">FEB 2025 • EU AI ACT CH. II</div>
+            <div class="roadmap-title">Prohibited AI Bans Enforceable</div>
+            <div class="roadmap-desc">Social scoring, untargeted facial scraping &amp; manipulative AI banned (€35M / 7% fines).</div>
+          </div>
+          <div class="roadmap-step">
+            <div class="roadmap-date">AUG 2025 • EU AI ACT CH. V</div>
+            <div class="roadmap-title">GPAI &amp; Frontier Model Rules</div>
+            <div class="roadmap-desc">Binding transparency, copyright &amp; 10²⁵ FLOPs systemic-risk rules take effect.</div>
+          </div>
+          <div class="roadmap-step">
+            <div class="roadmap-date">JAN 2026 • SOUTH KOREA</div>
+            <div class="roadmap-title">Korea AI Basic Act In Force</div>
+            <div class="roadmap-desc">Mandatory high-impact AI safety duties &amp; generative AI watermarking take effect.</div>
+          </div>
+          <div class="roadmap-step">
+            <div class="roadmap-date">AUG 2026 • EU AI ACT ANNEX III</div>
+            <div class="roadmap-title">High-Risk AI General Application</div>
+            <div class="roadmap-desc">Full conformity assessments, FRIAs &amp; national sandboxes enforceable across 27 states.</div>
+          </div>
+          <div class="roadmap-step">
+            <div class="roadmap-date">DEC 2026 • DIRECTIVE 2024/2853</div>
+            <div class="roadmap-title">EU Strict AI Product Liability</div>
+            <div class="roadmap-desc">National transposition deadline for strict civil liability over defective AI software.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
 }
 
 // ── GSAP ScrollTrigger Animations ──
@@ -906,10 +1170,79 @@ function setupControls() {
     toggleSnapshotMode(true);
   }
   const viewParam = params.get('view');
-  if (viewParam && ['timeline', 'macro', 'table'].includes(viewParam)) {
+  if (viewParam && ['timeline', 'macro', 'table', 'analytics'].includes(viewParam)) {
     currentView = viewParam;
     viewTabs.forEach(t => t.classList.toggle('active', t.dataset.view === viewParam));
   }
+
+  // Delegated clicks for Cite button, Theme pills, and Analytics bars
+  document.addEventListener('click', (e) => {
+    const citeBtn = e.target.closest('[data-cite-id]');
+    if (citeBtn) {
+      const id = citeBtn.dataset.citeId;
+      const ev = allEvents.find(x => String(x.id) === String(id));
+      if (ev) {
+        const primaryUrl = (ev.sources || []).find(s => s.type === 'link')?.url || 'https://aviperera.com/ai-policy-timeline/';
+        const citation = `${ev.jurisdiction || 'International'}. (${ev.year}). ${ev.title} [${ev.bindingStatus || ev.category}]. Primary Source: ${primaryUrl}. Retrieved from Avi Perera AI Policy Timeline (https://aviperera.com/ai-policy-timeline/).`;
+        navigator.clipboard.writeText(citation).then(() => {
+          const orig = citeBtn.innerHTML;
+          citeBtn.innerHTML = '✓ Citation Copied!';
+          citeBtn.style.color = '#34d399';
+          citeBtn.style.borderColor = 'rgba(52, 211, 153, 0.45)';
+          setTimeout(() => {
+            citeBtn.innerHTML = orig;
+            citeBtn.style.color = '';
+            citeBtn.style.borderColor = '';
+          }, 1800);
+        });
+      }
+      return;
+    }
+
+    const themeBtn = e.target.closest('[data-theme-filter]');
+    if (themeBtn) {
+      const theme = themeBtn.dataset.themeFilter;
+      currentSearchQuery = theme;
+      if (searchInput) searchInput.value = theme;
+      if (searchClear) searchClear.style.display = 'block';
+      currentView = 'timeline';
+      viewTabs.forEach(t => t.classList.toggle('active', t.dataset.view === 'timeline'));
+      applyFilters();
+      return;
+    }
+
+    const eraRow = e.target.closest('[data-analytics-era]');
+    if (eraRow) {
+      const era = eraRow.dataset.analyticsEra;
+      currentEraFilter = era;
+      if (eraFilter) eraFilter.value = era;
+      currentView = 'timeline';
+      viewTabs.forEach(t => t.classList.toggle('active', t.dataset.view === 'timeline'));
+      applyFilters();
+      return;
+    }
+
+    const statusRow = e.target.closest('[data-analytics-status]');
+    if (statusRow) {
+      const status = statusRow.dataset.analyticsStatus;
+      currentStatusFilter = status;
+      statusPills.forEach(p => p.classList.toggle('active', p.dataset.status === status));
+      currentView = 'timeline';
+      viewTabs.forEach(t => t.classList.toggle('active', t.dataset.view === 'timeline'));
+      applyFilters();
+      return;
+    }
+
+    const regionRow = e.target.closest('[data-analytics-region]');
+    if (regionRow) {
+      const region = regionRow.dataset.analyticsRegion;
+      currentRegionFilter = region;
+      if (regionFilter) regionFilter.value = region;
+      currentView = 'timeline';
+      viewTabs.forEach(t => t.classList.toggle('active', t.dataset.view === 'timeline'));
+      applyFilters();
+    }
+  });
 
   // Back to Top Floating Button
   const backToTopBtn = document.getElementById('back-to-top-btn');

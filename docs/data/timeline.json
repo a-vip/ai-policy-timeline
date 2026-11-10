@@ -26,6 +26,12 @@
         "badge": "Legal Scholarship",
         "url": "https://international-review.icrc.org/articles/martens-clause-and-laws-armed-conflict-905"
       }
+    ],
+    "keyProvisions": [
+      "Martens Clause (Public Conscience)"
+    ],
+    "themes": [
+      "Military AI & LAWS"
     ]
   },
   {
@@ -60,6 +66,13 @@
         "label": "Asimov's Laws Explained",
         "url": "https://www.youtube.com/watch?v=AWJJnQybZlk"
       }
+    ],
+    "keyProvisions": [
+      "Foundational Governance Norm"
+    ],
+    "themes": [
+      "Military AI & LAWS",
+      "Liability & High-Risk Compliance"
     ]
   },
   {
@@ -100,6 +113,12 @@
         "label": "The Turing Test — Explained",
         "url": "https://www.youtube.com/watch?v=3wLqsRLvV-c"
       }
+    ],
+    "keyProvisions": [
+      "Foundational Governance Norm"
+    ],
+    "themes": [
+      "Liability & High-Risk Compliance"
     ]
   },
   {
@@ -134,6 +153,12 @@
         "label": "Birth of AI — Dartmouth 1956",
         "url": "https://www.youtube.com/watch?v=Yqn45BXCT5c"
       }
+    ],
+    "keyProvisions": [
+      "Multilateral Diplomatic Consensus"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
@@ -156,6 +181,12 @@
         "badge": "Official Gov Report",
         "url": "https://nap.nationalacademies.org/catalog/9547/language-and-machines-computers-in-translation-and-linguistics"
       }
+    ],
+    "keyProvisions": [
+      "Foundational Governance Norm"
+    ],
+    "themes": [
+      "Liability & High-Risk Compliance"
     ]
   },
   {
@@ -183,6 +214,12 @@
         "label": "Lighthill Debate (1973 BBC Controversy)",
         "url": "https://www.youtube.com/watch?v=03p2CADwGF8"
       }
+    ],
+    "keyProvisions": [
+      "Foundational Governance Norm"
+    ],
+    "themes": [
+      "Liability & High-Risk Compliance"
     ]
   },
   {
@@ -212,6 +249,13 @@
         "badge": "Official Guidance",
         "url": "https://www.icrc.org/en/publication/0902-guide-legal-review-new-weapons-means-and-methods-warfare"
       }
+    ],
+    "keyProvisions": [
+      "Mandatory Art. 36 Weapons Review",
+      "Prohibition on Unacceptable-Risk AI"
+    ],
+    "themes": [
+      "Military AI & LAWS"
     ]
   },
   {
@@ -241,6 +285,13 @@
         "badge": "Official Treaty Text",
         "url": "https://www.coe.int/en/web/data-protection/convention108-and-protocol"
       }
+    ],
+    "keyProvisions": [
+      "Legally Binding Statutory Mandate"
+    ],
+    "themes": [
+      "Human Rights & Non-Discrimination",
+      "Data Privacy & Biometrics"
     ]
   },
   {
@@ -270,6 +321,12 @@
         "badge": "Primary Paper",
         "url": "https://dl.acm.org/doi/proceedings/10.5555/646559"
       }
+    ],
+    "keyProvisions": [
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
@@ -299,6 +356,12 @@
         "badge": "Primary Archive",
         "url": "https://www.chilton-computing.org.uk/acd/icf/alvey/overview.htm"
       }
+    ],
+    "keyProvisions": [
+      "Sovereign R&D & Governance Roadmap"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
@@ -328,6 +391,12 @@
         "badge": "Official DoD Report",
         "url": "https://apps.dtic.mil/sti/citations/ADA141982"
       }
+    ],
+    "keyProvisions": [
+      "Military AI & IHL Doctrine"
+    ],
+    "themes": [
+      "Military AI & LAWS"
     ]
   },
   {
@@ -350,6 +419,12 @@
         "badge": "Official Legislation",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A31995L0046"
       }
+    ],
+    "keyProvisions": [
+      "Legally Binding Statutory Mandate"
+    ],
+    "themes": [
+      "Data Privacy & Biometrics"
     ]
   },
   {
@@ -379,6 +454,12 @@
         "badge": "Policy Record",
         "url": "https://oecd.ai/en/dashboards/policy-initiatives/http:%2F%2Faipo.oecd.org%2F2021-data-policyInitiatives-24722"
       }
+    ],
+    "keyProvisions": [
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
@@ -413,6 +494,12 @@
         "label": "DoD Autonomous Weapons Policy",
         "url": "https://www.youtube.com/watch?v=GFD_Cgr2zho"
       }
+    ],
+    "keyProvisions": [
+      "Meaningful Human Control / Judgment"
+    ],
+    "themes": [
+      "Military AI & LAWS"
     ]
   },
   {
@@ -447,6 +534,13 @@
         "label": "The Case Against Killer Robots",
         "url": "https://www.youtube.com/watch?v=9CO6M2HsoIA"
       }
+    ],
+    "keyProvisions": [
+      "Military AI & IHL Doctrine"
+    ],
+    "themes": [
+      "Military AI & LAWS",
+      "Human Rights & Non-Discrimination"
     ]
   },
   {
@@ -476,6 +570,12 @@
         "badge": "Official UN Portal",
         "url": "https://disarmament.unoda.org/the-convention-on-certain-conventional-weapons/"
       }
+    ],
+    "keyProvisions": [
+      "Multilateral Diplomatic Consensus"
+    ],
+    "themes": [
+      "Military AI & LAWS"
     ]
   },
   {
@@ -505,6 +605,12 @@
         "badge": "UN Official Document",
         "url": "https://undocs.org/en/CCW/CONF.V/10"
       }
+    ],
+    "keyProvisions": [
+      "Military AI & IHL Doctrine"
+    ],
+    "themes": [
+      "Military AI & LAWS"
     ]
   },
   {
@@ -532,6 +638,12 @@
         "label": "Asilomar Conference 2017 Panel",
         "url": "https://www.youtube.com/watch?v=h0962biiZa4"
       }
+    ],
+    "keyProvisions": [
+      "Foundational Governance Norm"
+    ],
+    "themes": [
+      "Military AI & LAWS"
     ]
   },
   {
@@ -561,6 +673,12 @@
         "badge": "Official Institution",
         "url": "https://cifar.ca/ai/"
       }
+    ],
+    "keyProvisions": [
+      "Sovereign R&D & Governance Roadmap"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
@@ -595,6 +713,12 @@
         "label": "China's AI Ambitions Explained",
         "url": "https://www.youtube.com/watch?v=Mde2q7GFCrQ"
       }
+    ],
+    "keyProvisions": [
+      "Sovereign R&D & Governance Roadmap"
+    ],
+    "themes": [
+      "Military AI & LAWS"
     ]
   },
   {
@@ -624,6 +748,12 @@
         "badge": "Official Gov Portal",
         "url": "https://ai.gov.ae/strategy/"
       }
+    ],
+    "keyProvisions": [
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
@@ -658,6 +788,13 @@
         "label": "GDPR and AI — Explained",
         "url": "https://www.youtube.com/watch?v=acijNEErf-c"
       }
+    ],
+    "keyProvisions": [
+      "Right to Contest Solely Automated Decisions",
+      "Extraterritorial Global Reach"
+    ],
+    "themes": [
+      "Data Privacy & Biometrics"
     ]
   },
   {
@@ -687,6 +824,12 @@
         "badge": "Policy Record",
         "url": "https://oecd.ai/en/dashboards/policy-initiatives/http:%2F%2Faipo.oecd.org%2F2021-data-policyInitiatives-24840"
       }
+    ],
+    "keyProvisions": [
+      "Sovereign R&D & Governance Roadmap"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
@@ -709,6 +852,12 @@
         "badge": "Official Executive Order",
         "url": "https://www.federalregister.gov/documents/2019/02/14/2019-02544/maintaining-american-leadership-in-artificial-intelligence"
       }
+    ],
+    "keyProvisions": [
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Data Privacy & Biometrics"
     ]
   },
   {
@@ -738,6 +887,12 @@
         "badge": "Official Portal",
         "url": "https://oecd.ai/en/ai-principles"
       }
+    ],
+    "keyProvisions": [
+      "Foundational Governance Norm"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
@@ -767,6 +922,12 @@
         "badge": "UN Official Record",
         "url": "https://disarmament.unoda.org/the-convention-on-certain-conventional-weapons/background-on-laws-in-the-ccw/"
       }
+    ],
+    "keyProvisions": [
+      "Military AI & IHL Doctrine"
+    ],
+    "themes": [
+      "Military AI & LAWS"
     ]
   },
   {
@@ -796,6 +957,12 @@
         "badge": "Official Framework",
         "url": "https://www.pdpc.gov.sg/help-and-resources/2020/01/model-ai-governance-framework"
       }
+    ],
+    "keyProvisions": [
+      "Meaningful Human Control / Judgment"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
@@ -825,6 +992,13 @@
         "badge": "Policy Record",
         "url": "https://oecd.ai/en/dashboards/country-profiles/KOR"
       }
+    ],
+    "keyProvisions": [
+      "Regulatory Sandbox Mandate",
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
@@ -854,6 +1028,13 @@
         "badge": "Institutional Record",
         "url": "https://oecd.ai/en/gpai"
       }
+    ],
+    "keyProvisions": [
+      "Foundational Governance Norm"
+    ],
+    "themes": [
+      "Frontier & GPAI Safety",
+      "Human Rights & Non-Discrimination"
     ]
   },
   {
@@ -883,6 +1064,12 @@
         "badge": "Policy Record",
         "url": "https://oecd.ai/en/dashboards/country-profiles/BRA"
       }
+    ],
+    "keyProvisions": [
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
@@ -917,10 +1104,51 @@
         "label": "EU AI Act — What You Need to Know",
         "url": "https://www.youtube.com/watch?v=oagpajmGaag"
       }
+    ],
+    "keyProvisions": [
+      "Extraterritorial Global Reach"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
     "id": "32",
+    "year": "May 2021",
+    "sortYear": 2021.05,
+    "title": "ICRC Official Position on Autonomous Weapon Systems",
+    "description": "The International Committee of the Red Cross (ICRC), guardian of the Geneva Conventions, issues its landmark formal position recommending that States adopt legally binding international rules prohibiting unpredictable autonomous weapon systems and any autonomous weapons designed or used to target human beings directly, while strictly regulating all other autonomous weapons to ensure human control.",
+    "category": "International Law",
+    "bindingStatus": "Military Policy & IHL",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "ICRC (International)",
+    "region": "International / UN",
+    "flag": "un",
+    "sources": [
+      {
+        "type": "link",
+        "label": "ICRC Official Position on Autonomous Weapon Systems (Full Text & Background)",
+        "authority": "International Committee of the Red Cross (ICRC)",
+        "badge": "Official IHL Position",
+        "url": "https://www.icrc.org/en/document/icrc-position-autonomous-weapon-systems"
+      },
+      {
+        "type": "link",
+        "label": "International Review of the Red Cross: ICRC Position Paper (PDF)",
+        "authority": "Cambridge University Press / ICRC",
+        "badge": "Official Legal Paper",
+        "url": "https://international-review.icrc.org/articles/icrc-position-on-autonomous-weapon-systems-915"
+      }
+    ],
+    "keyProvisions": [
+      "Meaningful Human Control / Judgment"
+    ],
+    "themes": [
+      "Military AI & LAWS"
+    ]
+  },
+  {
+    "id": "33",
     "year": "Nov 2021",
     "sortYear": 2021.11,
     "title": "UNESCO Recommendation on the Ethics of Artificial Intelligence",
@@ -946,10 +1174,16 @@
         "badge": "Official UN Portal",
         "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
       }
+    ],
+    "keyProvisions": [
+      "Prohibition on Unacceptable-Risk AI"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
-    "id": "33",
+    "id": "34",
     "year": "Mar 2022",
     "sortYear": 2022.03,
     "title": "China Internet Information Service Algorithm Recommendation Provisions",
@@ -975,10 +1209,16 @@
         "badge": "Academic Translation",
         "url": "https://digichina.stanford.edu/work/translation-internet-information-service-algorithmic-recommendation-management-provisions-effective-march-1-2022/"
       }
+    ],
+    "keyProvisions": [
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Human Rights & Non-Discrimination"
     ]
   },
   {
-    "id": "34",
+    "id": "35",
     "year": "Sep 2022",
     "sortYear": 2022.09,
     "title": "EU AI Liability Directive Proposed (COM(2022) 496)",
@@ -1004,10 +1244,16 @@
         "badge": "Official Parliamentary Tracker",
         "url": "https://www.europarl.europa.eu/legislative-train/theme-a-europe-fit-for-the-digital-age/file-ai-liability-directive"
       }
+    ],
+    "keyProvisions": [
+      "Strict Civil Liability & Evidence Disclosure"
+    ],
+    "themes": [
+      "Liability & High-Risk Compliance"
     ]
   },
   {
-    "id": "35",
+    "id": "36",
     "year": "Oct 2022",
     "sortYear": 2022.1,
     "title": "US White House Blueprint for an AI Bill of Rights",
@@ -1031,10 +1277,17 @@
         "label": "AI Bill of Rights Explained",
         "url": "https://www.youtube.com/watch?v=UDwVMYwxX3k"
       }
+    ],
+    "keyProvisions": [
+      "Foundational Governance Norm"
+    ],
+    "themes": [
+      "Human Rights & Non-Discrimination",
+      "Data Privacy & Biometrics"
     ]
   },
   {
-    "id": "36",
+    "id": "37",
     "year": "Jan 2023",
     "sortYear": 2023.01,
     "title": "China Deep Synthesis (Deepfake) Provisions Take Effect",
@@ -1060,10 +1313,17 @@
         "badge": "Legal Translation",
         "url": "https://www.chinalawtranslate.com/en/deep-synthesis/"
       }
+    ],
+    "keyProvisions": [
+      "Mandatory AI Watermarking & Provenance",
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Generative AI & Provenance"
     ]
   },
   {
-    "id": "37",
+    "id": "38",
     "year": "Jan 2023",
     "sortYear": 2023.015,
     "title": "US DoD Directive 3000.09 Updated & NIST AI RMF 1.0 Released",
@@ -1089,10 +1349,16 @@
         "badge": "Official Military Directive",
         "url": "https://www.esd.whs.mil/portals/54/documents/dd/issuances/dodd/300009p.pdf"
       }
+    ],
+    "keyProvisions": [
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Military AI & LAWS"
     ]
   },
   {
-    "id": "38",
+    "id": "39",
     "year": "Feb 2023",
     "sortYear": 2023.02,
     "title": "First REAIM Summit (The Hague) & US Political Declaration on Military AI",
@@ -1123,10 +1389,16 @@
         "label": "REAIM 2023 Highlights",
         "url": "https://www.youtube.com/watch?v=iBYzuFRIxpI"
       }
+    ],
+    "keyProvisions": [
+      "Multilateral Diplomatic Consensus"
+    ],
+    "themes": [
+      "Military AI & LAWS"
     ]
   },
   {
-    "id": "39",
+    "id": "40",
     "year": "Apr 2023",
     "sortYear": 2023.04,
     "title": "Rwanda National Artificial Intelligence Policy",
@@ -1152,10 +1424,16 @@
         "badge": "Official Gov Release",
         "url": "https://rura.rw/index.php?id=24&tx_news_pi1%5Bnews%5D=1254"
       }
+    ],
+    "keyProvisions": [
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Data Privacy & Biometrics"
     ]
   },
   {
-    "id": "40",
+    "id": "41",
     "year": "May 2023",
     "sortYear": 2023.05,
     "title": "G7 Hiroshima AI Process (HAIP) & International Code of Conduct",
@@ -1181,10 +1459,16 @@
         "badge": "Official Instrument",
         "url": "https://digital-strategy.ec.europa.eu/en/library/hiroshima-process-international-code-conduct-advanced-ai-systems"
       }
+    ],
+    "keyProvisions": [
+      "Foundational Governance Norm"
+    ],
+    "themes": [
+      "Frontier & GPAI Safety"
     ]
   },
   {
-    "id": "41",
+    "id": "42",
     "year": "Jul 2023",
     "sortYear": 2023.07,
     "title": "NYC Local Law 144 (Automated Employment Decision Tools Enforcement)",
@@ -1210,10 +1494,17 @@
         "badge": "Official Binding Rule",
         "url": "https://rules.cityofnewyork.us/rule/automated-employment-decision-tools-updated/"
       }
+    ],
+    "keyProvisions": [
+      "Legally Binding Statutory Mandate"
+    ],
+    "themes": [
+      "Human Rights & Non-Discrimination",
+      "Liability & High-Risk Compliance"
     ]
   },
   {
-    "id": "42",
+    "id": "43",
     "year": "Aug 2023",
     "sortYear": 2023.08,
     "title": "China Interim Measures for the Management of Generative AI Services",
@@ -1239,10 +1530,16 @@
         "badge": "Legal Translation",
         "url": "https://www.chinalawtranslate.com/en/generative-ai-interim/"
       }
+    ],
+    "keyProvisions": [
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Generative AI & Provenance"
     ]
   },
   {
-    "id": "43",
+    "id": "44",
     "year": "Oct 2023",
     "sortYear": 2023.1,
     "title": "US Executive Order 14110 on Safe, Secure, and Trustworthy AI",
@@ -1273,10 +1570,17 @@
         "label": "Biden AI Executive Order Breakdown",
         "url": "https://www.youtube.com/watch?v=WaelX0dLYVg"
       }
+    ],
+    "keyProvisions": [
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Military AI & LAWS",
+      "Frontier & GPAI Safety"
     ]
   },
   {
-    "id": "44",
+    "id": "45",
     "year": "Nov 2023",
     "sortYear": 2023.11,
     "title": "UK AI Safety Summit & The Bletchley Declaration",
@@ -1313,10 +1617,16 @@
         "label": "AI Safety Summit Summary",
         "url": "https://www.youtube.com/watch?v=jKBKnPVSMwA"
       }
+    ],
+    "keyProvisions": [
+      "Foundational Governance Norm"
+    ],
+    "themes": [
+      "Frontier & GPAI Safety"
     ]
   },
   {
-    "id": "45",
+    "id": "46",
     "year": "Dec 2023",
     "sortYear": 2023.12,
     "title": "Historic First UN General Assembly Resolution on LAWS (A/RES/78/241)",
@@ -1342,10 +1652,82 @@
         "badge": "UN Official Report",
         "url": "https://undocs.org/en/A/79/88"
       }
+    ],
+    "keyProvisions": [
+      "Military AI & IHL Doctrine"
+    ],
+    "themes": [
+      "Military AI & LAWS"
     ]
   },
   {
-    "id": "46",
+    "id": "47",
+    "year": "Dec 2023",
+    "sortYear": 2023.122,
+    "title": "ISO/IEC 42001:2023 — First International AI Management System Standard",
+    "description": "The International Organization for Standardization (ISO) and the International Electrotechnical Commission (IEC) publish ISO/IEC 42001:2023—the world's first certifiable international standard for Artificial Intelligence Management Systems (AIMS), establishing auditable lifecycle requirements for AI risk management, system impact assessments, data quality, and continuous human oversight.",
+    "category": "Standards",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "Generative AI & Safety Summits (2022–2023)",
+    "jurisdiction": "ISO / IEC (International)",
+    "region": "International / UN",
+    "flag": "un",
+    "sources": [
+      {
+        "type": "link",
+        "label": "ISO Official Catalogue: ISO/IEC 42001:2023 (AI Management Systems)",
+        "authority": "International Organization for Standardization (ISO)",
+        "badge": "Official Technical Standard",
+        "url": "https://www.iso.org/standard/81230.html"
+      }
+    ],
+    "keyProvisions": [
+      "Mandatory Algorithmic Impact Assessments",
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Data Privacy & Biometrics",
+      "Liability & High-Risk Compliance"
+    ]
+  },
+  {
+    "id": "48",
+    "year": "Feb 2024",
+    "sortYear": 2024.02,
+    "title": "ASEAN Guide on AI Governance and Ethics",
+    "description": "Adopted at the 4th ASEAN Digital Ministers' Meeting (ADGMIN) in Singapore, the 10 Member States of the Association of Southeast Asian Nations endorse the 'ASEAN Guide on AI Governance and Ethics'—establishing a practical, interoperable regional framework for risk assessment matrices, human-in-the-loop oversight, and cross-border AI deployment (later expanded in Jan 2025 for Generative AI).",
+    "category": "Principles",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "ASEAN (Southeast Asia)",
+    "region": "Asia-Pacific",
+    "flag": "sg",
+    "sources": [
+      {
+        "type": "link",
+        "label": "ASEAN Secretariat Official Publication: ASEAN Guide on AI Governance and Ethics (PDF)",
+        "authority": "ASEAN Official Portal (asean.org)",
+        "badge": "Official Regional Framework",
+        "url": "https://asean.org/wp-content/uploads/2024/02/ASEAN-Guide-on-AI-Governance-and-Ethics_beautified_201223_v2.pdf"
+      },
+      {
+        "type": "link",
+        "label": "IMDA Singapore: ASEAN Guide on AI Governance and Ethics Overview",
+        "authority": "Infocomm Media Development Authority (.gov.sg)",
+        "badge": "Official Gov Portal",
+        "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/press-releases/2024/asean-guide-on-ai-governance-and-ethics"
+      }
+    ],
+    "keyProvisions": [
+      "Meaningful Human Control / Judgment",
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Generative AI & Provenance"
+    ]
+  },
+  {
+    "id": "49",
     "year": "Mar 2024",
     "sortYear": 2024.03,
     "title": "IndiaAI Mission Approved (₹10,372 Crore Cabinet Mandate)",
@@ -1371,10 +1753,17 @@
         "badge": "Official Gov Portal",
         "url": "https://indiaai.gov.in/"
       }
+    ],
+    "keyProvisions": [
+      "Sovereign R&D & Governance Roadmap"
+    ],
+    "themes": [
+      "Frontier & GPAI Safety",
+      "Data Privacy & Biometrics"
     ]
   },
   {
-    "id": "47",
+    "id": "50",
     "year": "Mar 2024",
     "sortYear": 2024.035,
     "title": "First UN General Assembly Resolution on Safe & Trustworthy AI (A/RES/78/265)",
@@ -1405,10 +1794,16 @@
         "label": "UN Adopts Historic AI Resolution",
         "url": "https://www.youtube.com/watch?v=Xs_JBCJKf5U"
       }
+    ],
+    "keyProvisions": [
+      "Foundational Governance Norm"
+    ],
+    "themes": [
+      "Human Rights & Non-Discrimination"
     ]
   },
   {
-    "id": "48",
+    "id": "51",
     "year": "May 2024",
     "sortYear": 2024.05,
     "title": "Colorado AI Act Enacted (SB 24-205)",
@@ -1434,10 +1829,17 @@
         "badge": "Official Statute PDF",
         "url": "https://leg.colorado.gov/sites/default/files/2024a_205_signed.pdf"
       }
+    ],
+    "keyProvisions": [
+      "Legally Binding Statutory Mandate"
+    ],
+    "themes": [
+      "Human Rights & Non-Discrimination",
+      "Liability & High-Risk Compliance"
     ]
   },
   {
-    "id": "49",
+    "id": "52",
     "year": "May 2024",
     "sortYear": 2024.055,
     "title": "AI Seoul Summit & Frontier AI Safety Commitments",
@@ -1463,10 +1865,44 @@
         "badge": "Official Commitments",
         "url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024"
       }
+    ],
+    "keyProvisions": [
+      "Multilateral Diplomatic Consensus"
+    ],
+    "themes": [
+      "Frontier & GPAI Safety"
     ]
   },
   {
-    "id": "50",
+    "id": "53",
+    "year": "Jul 2024",
+    "sortYear": 2024.075,
+    "title": "African Union Continental Artificial Intelligence Strategy",
+    "description": "The African Union Executive Council formally endorses the 'Continental Artificial Intelligence Strategy: Harnessing AI for Africa's Development and Prosperity' across all 55 AU Member States—establishing an Africa-centric governance roadmap focused on local language datasets, regional compute sovereignty, child protection, algorithmic fairness, and tiered risk regulation.",
+    "category": "National Strategy",
+    "bindingStatus": "National Strategy",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "African Union",
+    "region": "Middle East & Africa",
+    "flag": "un",
+    "sources": [
+      {
+        "type": "link",
+        "label": "African Union Official Publication: Continental AI Strategy (July 2024)",
+        "authority": "African Union (au.int)",
+        "badge": "Official Continental Strategy",
+        "url": "https://au.int/en/documents/20240809/continental-artificial-intelligence-strategy"
+      }
+    ],
+    "keyProvisions": [
+      "Sovereign R&D & Governance Roadmap"
+    ],
+    "themes": [
+      "Data Privacy & Biometrics"
+    ]
+  },
+  {
+    "id": "54",
     "year": "Aug 2024",
     "sortYear": 2024.08,
     "title": "EU Artificial Intelligence Act Enters Into Force (Regulation (EU) 2024/1689)",
@@ -1504,10 +1940,16 @@
         "label": "EU AI Act — Complete Guide",
         "url": "https://www.youtube.com/watch?v=LSjcljxPKHE"
       }
+    ],
+    "keyProvisions": [
+      "Penalties up to €35M / 7% Global Turnover"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
-    "id": "51",
+    "id": "55",
     "year": "Sep 2024",
     "sortYear": 2024.09,
     "title": "Council of Europe Framework Convention on AI (CETS No. 225)",
@@ -1533,10 +1975,16 @@
         "badge": "Official Treaty Portal",
         "url": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence"
       }
+    ],
+    "keyProvisions": [
+      "Legally Binding Statutory Mandate"
+    ],
+    "themes": [
+      "Human Rights & Non-Discrimination"
     ]
   },
   {
-    "id": "52",
+    "id": "56",
     "year": "Sep 2024",
     "sortYear": 2024.092,
     "title": "Second REAIM Summit (Seoul) & 'Blueprint for Action'",
@@ -1562,10 +2010,17 @@
         "badge": "Policy Analysis",
         "url": "https://www.sipri.org/commentary/topical-backgrounder/2024/second-reaim-summit-new-blueprint-action"
       }
+    ],
+    "keyProvisions": [
+      "Human-in-the-Loop for Nuclear C2"
+    ],
+    "themes": [
+      "Military AI & LAWS",
+      "Frontier & GPAI Safety"
     ]
   },
   {
-    "id": "53",
+    "id": "57",
     "year": "Sep 2024",
     "sortYear": 2024.095,
     "title": "UN Global Digital Compact & 'Governing AI for Humanity' Report",
@@ -1591,10 +2046,16 @@
         "badge": "Official UN Report",
         "url": "https://www.un.org/en/ai-advisory-body"
       }
+    ],
+    "keyProvisions": [
+      "Foundational Governance Norm"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
-    "id": "54",
+    "id": "58",
     "year": "Sep 2024",
     "sortYear": 2024.098,
     "title": "California Enacts AI Transparency (SB 942) & Training Data (AB 2013) Laws",
@@ -1620,10 +2081,19 @@
         "badge": "Official Legislation",
         "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB2013"
       }
+    ],
+    "keyProvisions": [
+      "Mandatory AI Watermarking & Provenance",
+      "Training Data & Copyright Transparency"
+    ],
+    "themes": [
+      "Military AI & LAWS",
+      "Frontier & GPAI Safety",
+      "Generative AI & Provenance"
     ]
   },
   {
-    "id": "55",
+    "id": "59",
     "year": "Oct 2024",
     "sortYear": 2024.1,
     "title": "Revised EU Product Liability Directive Adopted (Directive (EU) 2024/2853)",
@@ -1642,10 +2112,16 @@
         "badge": "Official Legislation",
         "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj"
       }
+    ],
+    "keyProvisions": [
+      "Strict Civil Liability & Evidence Disclosure"
+    ],
+    "themes": [
+      "Liability & High-Risk Compliance"
     ]
   },
   {
-    "id": "56",
+    "id": "60",
     "year": "Dec 2024",
     "sortYear": 2024.12,
     "title": "UNGA Adopts Resolutions on LAWS (79/62) & Military AI (79/239)",
@@ -1671,10 +2147,47 @@
         "badge": "Official UN Resolution",
         "url": "https://undocs.org/en/A/RES/79/239"
       }
+    ],
+    "keyProvisions": [
+      "Military AI & IHL Doctrine"
+    ],
+    "themes": [
+      "Military AI & LAWS"
     ]
   },
   {
-    "id": "57",
+    "id": "61",
+    "year": "Dec 2024",
+    "sortYear": 2024.122,
+    "title": "Brazil Federal Senate Approves Comprehensive AI Legal Framework (Bill No. 2338/2023)",
+    "description": "The Brazilian Federal Senate approves Bill No. 2338/2023 (Marco Legal da Inteligência Artificial), Latin America's flagship comprehensive AI bill. The legislation combines fundamental rights protections with a risk-tiered regulatory model—prohibiting 'excessive risk' systems (including autonomous weapons and social scoring), imposing strict obligations on high-risk AI, and mandating copyright remuneration for AI training data.",
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "Brazil",
+    "region": "Latin America",
+    "flag": "br",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Senado Federal Official Dossier: Projeto de Lei n° 2338, de 2023",
+        "authority": "Federal Senate of Brazil (.leg.br)",
+        "badge": "Official Legislative Record",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233"
+      }
+    ],
+    "keyProvisions": [
+      "Training Data & Copyright Transparency",
+      "Prohibition on Unacceptable-Risk AI"
+    ],
+    "themes": [
+      "Military AI & LAWS",
+      "Human Rights & Non-Discrimination",
+      "Data Privacy & Biometrics"
+    ]
+  },
+  {
+    "id": "62",
     "year": "Dec 2024",
     "sortYear": 2024.125,
     "title": "Brazilian Senate Approves Comprehensive AI Regulatory Bill (PL 2338/2023)",
@@ -1693,10 +2206,18 @@
         "badge": "Official Legislative Record",
         "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233"
       }
+    ],
+    "keyProvisions": [
+      "Training Data & Copyright Transparency"
+    ],
+    "themes": [
+      "Human Rights & Non-Discrimination",
+      "Data Privacy & Biometrics",
+      "Liability & High-Risk Compliance"
     ]
   },
   {
-    "id": "58",
+    "id": "63",
     "year": "Jan 2025",
     "sortYear": 2025.01,
     "title": "South Korea Enacts the 'AI Basic Act' (Law No. 20676)",
@@ -1722,10 +2243,16 @@
         "badge": "Official Statute Record",
         "url": "https://www.law.go.kr/"
       }
+    ],
+    "keyProvisions": [
+      "Legally Binding Statutory Mandate"
+    ],
+    "themes": [
+      "Frontier & GPAI Safety"
     ]
   },
   {
-    "id": "59",
+    "id": "64",
     "year": "Jan 2025",
     "sortYear": 2025.015,
     "title": "US Executive Order 14179 (Revoking EO 14110 & Deregulatory Pivot)",
@@ -1751,10 +2278,16 @@
         "badge": "Official Gov Text",
         "url": "https://www.whitehouse.gov/presidential-actions/2025/01/removing-barriers-to-american-leadership-in-artificial-intelligence/"
       }
+    ],
+    "keyProvisions": [
+      "Sovereign R&D & Governance Roadmap"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
-    "id": "60",
+    "id": "65",
     "year": "Feb 2025",
     "sortYear": 2025.02,
     "title": "EU AI Act: Prohibitions on 'Unacceptable Risk' AI Take Effect",
@@ -1780,10 +2313,17 @@
         "badge": "Compliance Timeline",
         "url": "https://artificialintelligenceact.eu/implementation-timeline/"
       }
+    ],
+    "keyProvisions": [
+      "Prohibition on Unacceptable-Risk AI",
+      "Extraterritorial Global Reach"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
-    "id": "61",
+    "id": "66",
     "year": "Feb 2025",
     "sortYear": 2025.025,
     "title": "Paris AI Action Summit (Grand Palais, France)",
@@ -1802,10 +2342,16 @@
         "badge": "Official Summit Declaration",
         "url": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet"
       }
+    ],
+    "keyProvisions": [
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
-    "id": "62",
+    "id": "67",
     "year": "Mar 2025",
     "sortYear": 2025.03,
     "title": "UNIDIR Global Conference on AI, Security and Ethics (#AISE25)",
@@ -1831,10 +2377,16 @@
         "badge": "Conference Research",
         "url": "https://www.researchgate.net/doi/10.13140/RG.2.2.10288.67842"
       }
+    ],
+    "keyProvisions": [
+      "Multilateral Diplomatic Consensus"
+    ],
+    "themes": [
+      "Military AI & LAWS"
     ]
   },
   {
-    "id": "63",
+    "id": "68",
     "year": "May 2025",
     "sortYear": 2025.05,
     "title": "US Enacts Federal 'TAKE IT DOWN Act' (Public Law 119-12)",
@@ -1853,10 +2405,44 @@
         "badge": "Official Federal Statute",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/146"
       }
+    ],
+    "keyProvisions": [
+      "Mandatory AI Watermarking & Provenance"
+    ],
+    "themes": [
+      "Generative AI & Provenance"
     ]
   },
   {
-    "id": "64",
+    "id": "69",
+    "year": "May 2025",
+    "sortYear": 2025.055,
+    "title": "Japan Enacts AI Promotion Act (Act on Promotion of R&D and Utilization of AI)",
+    "description": "The National Diet of Japan enacts the Act on Promotion of Research, Development and Utilization of Artificial Intelligence-Related Technologies—Japan's first comprehensive national AI law. Taking an agile co-regulatory approach, it establishes an AI Strategy Headquarters in the Cabinet led by the Prime Minister, empowers the government to investigate rights-infringing AI incidents and publicly name non-compliant developers, and mandates alignment with the Hiroshima AI Process.",
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "Japan",
+    "region": "Asia-Pacific",
+    "flag": "jp",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Cabinet Office of Japan: AI Strategy & Policy Portal",
+        "authority": "Cabinet Office, Government of Japan (.go.jp)",
+        "badge": "Official Gov Portal",
+        "url": "https://www8.cao.go.jp/cstp/ai/index.html"
+      }
+    ],
+    "keyProvisions": [
+      "Auditable Lifecycle Risk Governance"
+    ],
+    "themes": [
+      "Frontier & GPAI Safety"
+    ]
+  },
+  {
+    "id": "70",
     "year": "Aug 2025",
     "sortYear": 2025.08,
     "title": "EU AI Act: General-Purpose AI (GPAI) Obligations & Governance Apply",
@@ -1882,10 +2468,19 @@
         "badge": "Official Legislation",
         "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
       }
+    ],
+    "keyProvisions": [
+      "10²⁵ FLOPs Frontier / Systemic Risk Threshold",
+      "Training Data & Copyright Transparency",
+      "Extraterritorial Global Reach"
+    ],
+    "themes": [
+      "Frontier & GPAI Safety",
+      "Data Privacy & Biometrics"
     ]
   },
   {
-    "id": "65",
+    "id": "71",
     "year": "Sep 2025",
     "sortYear": 2025.09,
     "title": "China Mandatory AI Content Labelling & Watermarking Measures Take Effect",
@@ -1911,10 +2506,17 @@
         "badge": "Legal Translation",
         "url": "https://www.chinalawtranslate.com/en/ai-labeling/"
       }
+    ],
+    "keyProvisions": [
+      "Mandatory AI Watermarking & Provenance"
+    ],
+    "themes": [
+      "Generative AI & Provenance",
+      "Data Privacy & Biometrics"
     ]
   },
   {
-    "id": "66",
+    "id": "72",
     "year": "Jan 2026",
     "sortYear": 2026.01,
     "title": "South Korea AI Basic Act Enters Into Force",
@@ -1933,10 +2535,18 @@
         "badge": "Official Legislation",
         "url": "https://www.msit.go.kr/eng/index.do"
       }
+    ],
+    "keyProvisions": [
+      "Mandatory AI Watermarking & Provenance",
+      "Extraterritorial Global Reach"
+    ],
+    "themes": [
+      "Generative AI & Provenance",
+      "Data Privacy & Biometrics"
     ]
   },
   {
-    "id": "67",
+    "id": "73",
     "year": "Jun 2026",
     "sortYear": 2026.06,
     "title": "Rwanda Establishes Standalone National AI Agency",
@@ -1962,10 +2572,16 @@
         "badge": "Official Institution",
         "url": "https://c4ir.rw/"
       }
+    ],
+    "keyProvisions": [
+      "Sovereign R&D & Governance Roadmap"
+    ],
+    "themes": [
+      "Foundational AI Governance"
     ]
   },
   {
-    "id": "68",
+    "id": "74",
     "year": "Jun 2026",
     "sortYear": 2026.065,
     "title": "UNIDIR Global Conference on AI, Security and Ethics (#AISE26)",
@@ -1984,10 +2600,16 @@
         "badge": "Official UN Portal",
         "url": "https://unidir.org/programmes/security-and-technology/"
       }
+    ],
+    "keyProvisions": [
+      "Meaningful Human Control / Judgment"
+    ],
+    "themes": [
+      "Military AI & LAWS"
     ]
   },
   {
-    "id": "69",
+    "id": "75",
     "year": "Aug 2026",
     "sortYear": 2026.08,
     "title": "EU AI Act: General Application Date (High-Risk & Transparency Rules)",
@@ -2013,10 +2635,20 @@
         "badge": "Compliance Timeline",
         "url": "https://artificialintelligenceact.eu/implementation-timeline/"
       }
+    ],
+    "keyProvisions": [
+      "Mandatory AI Watermarking & Provenance",
+      "Mandatory Algorithmic Impact Assessments",
+      "Regulatory Sandbox Mandate"
+    ],
+    "themes": [
+      "Generative AI & Provenance",
+      "Human Rights & Non-Discrimination",
+      "Liability & High-Risk Compliance"
     ]
   },
   {
-    "id": "70",
+    "id": "76",
     "year": "Dec 2026",
     "sortYear": 2026.12,
     "title": "Revised EU Product Liability Directive Transposition Deadline",
@@ -2035,10 +2667,16 @@
         "badge": "Official Legislation",
         "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj"
       }
+    ],
+    "keyProvisions": [
+      "Strict Civil Liability & Evidence Disclosure"
+    ],
+    "themes": [
+      "Liability & High-Risk Compliance"
     ]
   },
   {
-    "id": "71",
+    "id": "77",
     "year": "Aug 2027",
     "sortYear": 2027.08,
     "title": "EU AI Act: Annex I Regulated Product & Embedded AI Compliance",
@@ -2064,10 +2702,16 @@
         "badge": "Official EU Portal",
         "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
       }
+    ],
+    "keyProvisions": [
+      "Extraterritorial Global Reach"
+    ],
+    "themes": [
+      "Liability & High-Risk Compliance"
     ]
   },
   {
-    "id": "72",
+    "id": "78",
     "year": "Aug 2030",
     "sortYear": 2030.08,
     "title": "EU AI Act: Large-Scale Public IT Systems (Schengen / Borders) Deadline",
@@ -2086,6 +2730,13 @@
         "badge": "Official Legislation",
         "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
       }
+    ],
+    "keyProvisions": [
+      "Extraterritorial Global Reach"
+    ],
+    "themes": [
+      "Data Privacy & Biometrics",
+      "Liability & High-Risk Compliance"
     ]
   }
 ]
