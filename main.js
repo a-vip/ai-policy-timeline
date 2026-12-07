@@ -752,19 +752,34 @@ function renderAnalyticsView(events) {
             <div class="roadmap-desc">Binding transparency, copyright &amp; 10²⁵ FLOPs systemic-risk rules take effect.</div>
           </div>
           <div class="roadmap-step">
-            <div class="roadmap-date">JAN 2026 • SOUTH KOREA</div>
+            <div class="roadmap-date">DEC 2025 &bull; US EO 14365</div>
+            <div class="roadmap-title">DOJ State-Preemption Task Force</div>
+            <div class="roadmap-desc">Federal order suing state AI safeguards while Congress has zero omnibus AI law.</div>
+          </div>
+          <div class="roadmap-step">
+            <div class="roadmap-date">JAN 2026 &bull; SOUTH KOREA</div>
             <div class="roadmap-title">Korea AI Basic Act In Force</div>
             <div class="roadmap-desc">Mandatory high-impact AI safety duties &amp; generative AI watermarking take effect.</div>
           </div>
           <div class="roadmap-step">
-            <div class="roadmap-date">AUG 2026 • EU AI ACT ANNEX III</div>
+            <div class="roadmap-date">AUG 2026 &bull; EU AI ACT ANNEX III</div>
             <div class="roadmap-title">High-Risk AI General Application</div>
             <div class="roadmap-desc">Full conformity assessments, FRIAs &amp; national sandboxes enforceable across 27 states.</div>
           </div>
           <div class="roadmap-step">
-            <div class="roadmap-date">DEC 2026 • DIRECTIVE 2024/2853</div>
+            <div class="roadmap-date">OCT–NOV 2026 &bull; UNGA L.37 &amp; CCW REVCON</div>
+            <div class="roadmap-title">AWS Treaty Vote (163–5–9) vs. CCW Stall</div>
+            <div class="roadmap-desc">UNGA backs two-tier LAWS treaty while 7th CCW RevCon delays without binding commitment.</div>
+          </div>
+          <div class="roadmap-step">
+            <div class="roadmap-date">DEC 2026 &bull; DIRECTIVE 2024/2853</div>
             <div class="roadmap-title">EU Strict AI Product Liability</div>
             <div class="roadmap-desc">National transposition deadline for strict civil liability over defective AI software.</div>
+          </div>
+          <div class="roadmap-step">
+            <div class="roadmap-date">JAN 2027 &bull; COLORADO SB 26-189</div>
+            <div class="roadmap-title">Repealed SB 24-205 Replaced</div>
+            <div class="roadmap-desc">After industry challenges, narrower ADMT rules replace repealed 2024 AI Act.</div>
           </div>
         </div>
       </div>
@@ -772,78 +787,85 @@ function renderAnalyticsView(events) {
   `;
 }
 
-// ── GSAP ScrollTrigger Animations ──
+// ── Lightweight IntersectionObserver Reveal + Smooth rAF Scroll Progress Bar ──
+var _tlObs = null;
+var _tlScrollBound = false;
 function setupGSAPAnimations() {
-  if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+  if (_tlObs) {
+    _tlObs.disconnect();
+    _tlObs = null;
+  }
 
-  ScrollTrigger.getAll().forEach(t => t.kill());
+  const progressEl = document.getElementById('timeline-progress');
+  const cards = document.querySelectorAll('.event-card');
+  const nodes = document.querySelectorAll('.event-node');
 
-  if (isSnapshotMode) {
-    const progressEl = document.getElementById('timeline-progress');
+  if (isSnapshotMode || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
     if (progressEl) progressEl.style.height = '100%';
-    document.querySelectorAll('.event-card').forEach(c => {
+    cards.forEach(c => {
       c.classList.remove('gsap-init-hidden');
       c.style.opacity = '1';
       c.style.transform = 'none';
     });
-    document.querySelectorAll('.event-node').forEach(n => n.classList.add('active'));
+    nodes.forEach(n => n.classList.add('active'));
     return;
   }
 
-  // 1. Animate the center glowing line progress
-  gsap.fromTo(
-    '#timeline-progress',
-    { height: '0%' },
-    {
-      height: '100%',
-      ease: 'none',
-      scrollTrigger: {
-        trigger: '.timeline-section',
-        start: 'top 55%',
-        end: 'bottom 85%',
-        scrub: true
-      }
-    }
-  );
-
-  // 2. Animate each event card as soon as it enters the bottom of the viewport (top 95%),
-  //    and light up the center node when the glowing progress line reaches it (top 55%)
-  const rows = document.querySelectorAll('.event-row');
-
-  rows.forEach((row) => {
-    const card = row.querySelector('.event-card');
-    const node = row.querySelector('.event-node');
-
-    ScrollTrigger.create({
-      trigger: row,
-      start: 'top 95%',
-      onEnter: () => {
-        card.classList.remove('gsap-init-hidden');
-        gsap.to(card, {
-          x: 0,
-          opacity: 1,
-          duration: 0.6,
-          ease: 'power3.out',
-          overwrite: 'auto'
-        });
-      }
-    });
-
-    ScrollTrigger.create({
-      trigger: row,
-      start: 'top 55%',
-      onEnter: () => {
-        node.classList.add('active');
-      },
-      onLeaveBack: () => {
-        if (!isSnapshotMode) {
-          node.classList.remove('active');
+  if ('IntersectionObserver' in window) {
+    _tlObs = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        const row = en.target;
+        const card = row.querySelector('.event-card');
+        const node = row.querySelector('.event-node');
+        if (card) {
+          card.classList.remove('gsap-init-hidden');
+          card.style.opacity = '1';
+          card.style.transform = 'none';
         }
+        if (node) node.classList.add('active');
+        _tlObs.unobserve(row);
+      });
+    }, { threshold: 0.01, rootMargin: '120px 0px 120px 0px' });
+
+    document.querySelectorAll('.event-row').forEach((row) => {
+      const r = row.getBoundingClientRect();
+      if (r.top < window.innerHeight + 120) {
+        const card = row.querySelector('.event-card');
+        const node = row.querySelector('.event-node');
+        if (card) { card.classList.remove('gsap-init-hidden'); card.style.opacity = '1'; card.style.transform = 'none'; }
+        if (node) node.classList.add('active');
+      } else {
+        _tlObs.observe(row);
       }
     });
-  });
+  } else {
+    cards.forEach(c => c.classList.remove('gsap-init-hidden'));
+    nodes.forEach(n => n.classList.add('active'));
+  }
 
-  ScrollTrigger.refresh();
+  if (!_tlScrollBound) {
+    _tlScrollBound = true;
+    let rafPending = false;
+    const syncBar = () => {
+      rafPending = false;
+      const bar = document.getElementById('timeline-progress');
+      const sec = document.querySelector('.timeline-section');
+      if (!bar || !sec || sec.style.display === 'none') return;
+      const rect = sec.getBoundingClientRect();
+      const total = Math.max(1, rect.height - window.innerHeight * 0.45);
+      const passed = Math.max(0, window.innerHeight * 0.55 - rect.top);
+      const pct = Math.min(100, (passed / total) * 100);
+      bar.style.height = pct.toFixed(1) + '%';
+    };
+    window.addEventListener('scroll', () => {
+      if (!rafPending) {
+        rafPending = true;
+        requestAnimationFrame(syncBar);
+      }
+    }, { passive: true });
+    syncBar();
+  }
 }
 
 // ── Snapshot / Full-Page Screenshot Mode ──

@@ -1769,8 +1769,37 @@
     }
 
     @media (max-width: 768px) {
+      .app-nav {
+        flex-wrap: nowrap !important;
+        padding: 8px 10px !important;
+        gap: 6px !important;
+      }
+      .nav-left, .nav-links {
+        flex-wrap: nowrap !important;
+        gap: 5px !important;
+      }
+      .nav-logo {
+        padding: 5px 8px !important;
+        font-size: 0.72rem !important;
+        white-space: nowrap !important;
+      }
+      .nav-btn {
+        padding: 5px 8px !important;
+        font-size: 0.72rem !important;
+        white-space: nowrap !important;
+      }
+      .nav-label-full,
+      #snapshot-btn-label {
+        display: none !important;
+      }
+      .nav-label-short {
+        display: inline !important;
+      }
+      #open-support-btn .tl-support-txt {
+        display: none;
+      }
       .hero {
-        padding: 96px 14px 36px;
+        padding: 84px 14px 36px;
         min-height: auto;
       }
 
@@ -1806,20 +1835,15 @@
       /* Mobile Command & Filter Center */
       .view-switcher {
         width: 100%;
-        display: flex;
-        overflow-x: auto;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
-      }
-      .view-switcher::-webkit-scrollbar {
-        display: none;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
       }
       .view-tab {
-        flex: 1;
         justify-content: center;
         white-space: nowrap;
-        padding: 8px 10px;
-        font-size: 0.76rem;
+        padding: 8px 6px;
+        font-size: 0.72rem;
       }
 
       .search-and-controls {
@@ -1957,6 +1981,7 @@
         grid-template-columns: 1fr !important;
       }
     }
+    .nav-label-short { display: none; }
 
     /* ── Key Provisions & Card Action Utility Footer ── */
     .provisions-wrap {
@@ -2195,7 +2220,7 @@
       }
     }
   </style>
-  <script type="module" crossorigin src="/ai-policy-timeline/assets/index-DAObECAr.js"></script>
+  <script type="module" crossorigin src="/ai-policy-timeline/assets/index-BDw2XdfU.js"></script>
 </head>
 
 <body>
@@ -2238,7 +2263,8 @@
               <polyline points="7 10 12 15 17 10"/>
               <line x1="12" y1="15" x2="12" y2="3"/>
             </svg>
-            Export Excel / CSV
+            <span class="nav-label-full">Export Excel / CSV</span>
+            <span class="nav-label-short">Export</span>
           </button>
           <div id="export-menu" class="export-menu">
             <button class="export-item" data-export="xls">
@@ -2265,7 +2291,7 @@
             <path
               d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
           </svg>
-          SUPPORT
+          <span class="tl-support-txt">SUPPORT</span>
         </button>
       </div>
     </nav>
@@ -2284,19 +2310,19 @@
         <!-- Live Intelligence KPI Strip -->
         <div class="stats-strip">
           <div class="stat-card">
-            <div class="stat-value" id="stat-total">78</div>
+            <div class="stat-value" id="stat-total">96</div>
             <div class="stat-label">Total Milestones</div>
           </div>
           <div class="stat-card">
-            <div class="stat-value" id="stat-hard-law">26</div>
+            <div class="stat-value" id="stat-hard-law">32</div>
             <div class="stat-label">Binding Hard Laws &amp; Treaties</div>
           </div>
           <div class="stat-card">
-            <div class="stat-value" id="stat-military">10</div>
+            <div class="stat-value" id="stat-military">14</div>
             <div class="stat-label">Military AI &amp; IHL Rules</div>
           </div>
           <div class="stat-card">
-            <div class="stat-value" id="stat-sources">150+</div>
+            <div class="stat-value" id="stat-sources">175+</div>
             <div class="stat-label">Verified Primary Sources</div>
           </div>
         </div>
@@ -2387,7 +2413,7 @@
             <button class="status-pill" data-status="Foundational & Audit">🔬 Foundational &amp; Audits</button>
           </div>
 
-          <div class="results-counter" id="results-counter">Showing 72 of 72 milestones</div>
+          <div class="results-counter" id="results-counter">Showing 96 of 96 milestones</div>
         </div>
       </div>
     </div>
