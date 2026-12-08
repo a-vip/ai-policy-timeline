@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Global AI Policy Timeline (1899–2030)"
+message: "If you use this chronology dataset in research, policy briefings, or teaching, please cite it using this metadata."
+type: dataset
+authors:
+  - family-names: "Perera"
+    given-names: "Avi"
+    orcid: "https://orcid.org/0009-0005-1903-6868"
+    affiliation: "University of Cambridge"
+url: "https://aviperera.com/ai-policy-timeline/"
+repository-code: "https://github.com/a-vip/ai-policy-timeline"
+license: CC-BY-4.0
+abstract: "Interactive historical chronology and open research database documenting binding international treaties, national AI legislation, soft-law governance frameworks, and military autonomous weapons (LAWS) milestones from 1899 to 2030."
+keywords:
+  - "AI Policy Timeline"
+  - "History of AI Governance"
+  - "International Humanitarian Law"
+  - "Lethal Autonomous Weapons Systems"
+  - "Chronology Dataset"

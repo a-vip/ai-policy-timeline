@@ -1,0 +1,33 @@
+{
+  "title": "Global AI Policy Timeline (1899–2030): Historical Chronology of AI Regulation & International Law",
+  "description": "Curated chronological dataset tracking treaties, binding national statutes, AI safety summits, soft-law ethics codes, and international humanitarian law milestones governing artificial intelligence and autonomous weapons.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "creators": [
+    {
+      "name": "Perera, Avi",
+      "affiliation": "University of Cambridge",
+      "orcid": "0009-0005-1903-6868"
+    }
+  ],
+  "keywords": [
+    "AI Regulation History",
+    "AI Governance Chronology",
+    "International Law",
+    "Lethal Autonomous Weapons Systems",
+    "Open Policy Dataset"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://aviperera.com/ai-policy-timeline/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/a-vip/ai-policy-timeline",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}
