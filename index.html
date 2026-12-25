@@ -119,7 +119,7 @@
     }
 
     .nav-btn {
-      padding: 7px 15px;
+      padding: 7px 14px;
       border-radius: 20px;
       font-size: 0.82rem;
       font-weight: 600;
@@ -130,6 +130,14 @@
       align-items: center;
       gap: 6px;
       font-family: inherit;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #e2e8f0;
+    }
+    .nav-btn:hover {
+      border-color: rgba(56, 189, 248, 0.45);
+      color: #ffffff;
+      background: rgba(56, 189, 248, 0.14);
     }
 
     .nav-btn-export {
@@ -1769,10 +1777,29 @@
     }
 
     @media (max-width: 768px) {
+      .tl-mobile-filter-toggle {
+        display: flex;
+      }
+      .command-bar-wrapper:not(.tl-filters-open) .search-and-controls,
+      .command-bar-wrapper:not(.tl-filters-open) .command-row-bottom,
+      .command-bar-wrapper:not(.tl-filters-open) .lens-row-mobile {
+        display: none;
+      }
       .app-nav {
         flex-wrap: nowrap !important;
         padding: 8px 10px !important;
         gap: 6px !important;
+      }
+      .footer {
+        padding-bottom: 92px;
+      }
+      .back-to-top-btn {
+        display: none !important;
+      }
+      #open-glossary-btn,
+      #font-scale-btn,
+      #tl-theme-btn {
+        display: none !important;
       }
       .nav-left, .nav-links {
         flex-wrap: nowrap !important;
@@ -2219,6 +2246,468 @@
         min-width: 200px;
       }
     }
+
+    /* ── Universal Public & Researcher Enhancements ── */
+    .tl-mobile-filter-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #38bdf8;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Hero Guided Storylines Strip */
+    .hero-pathways-wrap {
+      margin-top: 22px;
+      text-align: center;
+    }
+    .hero-pathways-label {
+      font-size: 0.72rem;
+      font-family: 'JetBrains Mono', monospace;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+    .pathways-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+    .pathway-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      background: rgba(30, 41, 59, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      color: #e2e8f0;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .pathway-pill:hover {
+      border-color: #38bdf8;
+      color: #ffffff;
+      transform: translateY(-1px);
+      background: rgba(56, 189, 248, 0.14);
+    }
+    .pathway-pill.active {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(129, 140, 248, 0.22));
+      border-color: #38bdf8;
+      color: #ffffff;
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.22);
+    }
+
+    /* Active Guided Storyline Banner */
+    .active-pathway-banner {
+      display: none;
+      max-width: 1320px;
+      margin: 14px auto 4px;
+      padding: 13px 18px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(168, 85, 247, 0.08));
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      border-radius: 14px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .active-pathway-banner.visible { display: flex; }
+    .pathway-banner-copy { font-size: 0.85rem; color: #e2e8f0; line-height: 1.45; }
+    .pathway-banner-copy strong { color: #38bdf8; }
+
+    /* Reader Lens Segmented Control */
+    .lens-row-mobile {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    .lens-switcher {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px;
+      border-radius: 11px;
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .lens-label-prefix {
+      font-size: 0.7rem;
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--text-muted);
+      padding: 0 7px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+    .lens-btn {
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      padding: 6px 11px;
+      border-radius: 8px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+    .lens-btn.active {
+      background: rgba(56, 189, 248, 0.2);
+      color: #38bdf8;
+      box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.35);
+    }
+
+    /* Plain-English Card Callout & Audience Tags */
+    .plain-english-box {
+      margin: 10px 0 12px;
+      padding: 11px 14px;
+      border-radius: 11px;
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid rgba(52, 211, 153, 0.26);
+      border-left: 3px solid #34d399;
+    }
+    .pe-eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      color: #34d399;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+      display: block;
+    }
+    .pe-summary {
+      font-size: 0.91rem;
+      line-height: 1.52;
+      color: #f1f5f9;
+      font-weight: 500;
+      margin: 0 0 6px;
+    }
+    .pe-why {
+      font-size: 0.8rem;
+      line-height: 1.45;
+      color: #cbd5e1;
+      margin: 0;
+    }
+    .pe-why strong { color: #38bdf8; }
+    .audience-pills-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 10px;
+    }
+    .audience-pill {
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(129, 140, 248, 0.12);
+      border: 1px solid rgba(129, 140, 248, 0.28);
+      color: #a5b4fc;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .audience-pill:hover {
+      background: rgba(129, 140, 248, 0.25);
+      color: #fff;
+    }
+
+    /* Lens Visibility Behaviour */
+    body.lens-public .event-description {
+      display: none;
+    }
+    body.lens-public .legal-details-wrap {
+      display: block;
+    }
+    .legal-details-wrap {
+      display: none;
+      margin-bottom: 10px;
+    }
+    .legal-details-toggle {
+      background: transparent;
+      border: none;
+      color: #38bdf8;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 2px 0;
+      font-family: inherit;
+    }
+    .event-card.show-legal-expanded .event-description {
+      display: block !important;
+      margin-top: 6px;
+    }
+    body.lens-research .plain-english-box {
+      padding: 8px 12px;
+      opacity: 0.88;
+    }
+    body.lens-research .sources-section-collapsible .sources-collapsible-body {
+      display: block !important;
+    }
+
+    /* Font Comfort Scale Options */
+    body.font-comfort-lg .app-container { font-size: 108%; }
+    body.font-comfort-xl .app-container { font-size: 117%; }
+    body.font-comfort-lg .pe-summary, body.font-comfort-lg .event-description { font-size: 1.02rem; }
+    body.font-comfort-xl .pe-summary, body.font-comfort-xl .event-description { font-size: 1.12rem; line-height: 1.65; }
+
+    /* Interactive Title & Dossier / Glossary Modal */
+    .event-title-btn {
+      background: none;
+      border: none;
+      padding: 0;
+      margin: 0;
+      text-align: left;
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+      width: 100%;
+    }
+    .event-title-btn:hover { color: #38bdf8; }
+
+    .modal-content.dossier-modal-content {
+      max-width: 780px;
+      width: min(94vw, 780px);
+      max-height: 88dvh;
+      overflow-y: auto;
+      padding: 24px 26px;
+    }
+    .dossier-nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-subtle);
+      flex-wrap: wrap;
+    }
+    .cite-tabs-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .cite-tab-btn {
+      padding: 5px 10px;
+      border-radius: 7px;
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      background: rgba(15, 23, 42, 0.6);
+      color: #94a3b8;
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .cite-tab-btn.active {
+      background: #0284c7;
+      border-color: #0284c7;
+      color: #ffffff;
+    }
+    .cite-preview-box {
+      padding: 10px 12px;
+      border-radius: 9px;
+      background: rgba(2, 6, 23, 0.6);
+      border: 1px solid var(--border-subtle);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      line-height: 1.5;
+      color: #e2e8f0;
+      word-break: break-word;
+      margin-bottom: 8px;
+    }
+    .glossary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .glossary-item {
+      padding: 14px;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border-subtle);
+    }
+    .glossary-term {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: #38bdf8;
+      margin-bottom: 6px;
+    }
+    .glossary-def {
+      font-size: 0.82rem;
+      line-height: 1.5;
+      color: #cbd5e1;
+      margin: 0;
+    }
+
+    /* Sticky Mobile Thumb Quick Dock */
+    .mobile-quick-dock {
+      display: none;
+    }
+    @media (max-width: 768px) {
+      .mobile-quick-dock {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 1200;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 4px;
+        padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px));
+        background: rgba(11, 15, 25, 0.94);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-top: 1px solid rgba(56, 189, 248, 0.25);
+        box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.5);
+      }
+      .mq-btn {
+        min-height: 44px;
+        border: none;
+        border-radius: 10px;
+        background: transparent;
+        color: #cbd5e1;
+        font-family: inherit;
+        font-size: 0.68rem;
+        font-weight: 700;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        cursor: pointer;
+        padding: 4px 2px;
+      }
+      .mq-btn:active, .mq-btn.active {
+        background: rgba(56, 189, 248, 0.16);
+        color: #38bdf8;
+      }
+      .mq-ico { font-size: 1.05rem; line-height: 1; }
+      body.snapshot-mode .mobile-quick-dock { display: none !important; }
+      .hero-pathways-wrap { margin-top: 16px; }
+      .pathways-strip {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        justify-content: flex-start;
+        padding-bottom: 6px;
+        scrollbar-width: none;
+      }
+      .pathways-strip::-webkit-scrollbar { display: none; }
+      .pathway-pill { flex-shrink: 0; font-size: 0.75rem; padding: 8px 12px; }
+      .lens-switcher { width: 100%; justify-content: space-between; overflow-x: auto; }
+      .lens-label-prefix { display: none; }
+      .lens-btn { flex: 1; text-align: center; padding: 7px 6px; font-size: 0.72rem; }
+    }
+
+    /* Collapsible Sources on Cards (improves scannability across mobile & desktop) */
+    .sources-section-collapsible .sources-collapsible-body { display: none; }
+    .sources-section-collapsible.is-open .sources-collapsible-body { display: block; margin-top: 8px; }
+    .sources-toggle-btn {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 11px;
+      border-radius: 9px;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #cbd5e1;
+      font-family: inherit;
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .sources-toggle-btn:hover { border-color: rgba(56, 189, 248, 0.35); color: #38bdf8; }
+
+    /* Standalone Light Mode Support */
+    html[data-theme="light"] {
+      --bg-color: #f8fafc;
+      --bg-elevated: #ffffff;
+      --card-bg: rgba(255, 255, 255, 0.94);
+      --card-bg-hover: #ffffff;
+      --text-color: #0f172a;
+      --text-muted: #475569;
+      --accent-solid: #0284c7;
+      --accent-secondary: #4f46e5;
+      --line-color: rgba(15, 23, 42, 0.14);
+      --border-subtle: rgba(15, 23, 42, 0.10);
+      --border-highlight: rgba(2, 132, 199, 0.35);
+      --status-hard-bg: rgba(16, 185, 129, 0.12);
+      --status-hard-text: #047857;
+      --status-ihl-bg: rgba(225, 29, 72, 0.11);
+      --status-ihl-text: #be123c;
+      --status-soft-bg: rgba(124, 58, 237, 0.11);
+      --status-soft-text: #6d28d9;
+      --status-strat-bg: rgba(217, 119, 6, 0.12);
+      --status-strat-text: #b45309;
+      --status-summit-bg: rgba(2, 132, 199, 0.12);
+      --status-summit-text: #0369a1;
+      --status-audit-bg: rgba(100, 116, 139, 0.12);
+      --status-audit-text: #334155;
+    }
+    html[data-theme="light"] body, html[data-theme="light"] .app-container { background: #f8fafc; color: #0f172a; }
+    html[data-theme="light"] .app-nav, html[data-theme="light"] .command-bar-wrapper { background: rgba(255, 255, 255, 0.92); border-color: rgba(15, 23, 42, 0.10); }
+    html[data-theme="light"] .nav-logo, html[data-theme="light"] .nav-btn, html[data-theme="light"] .view-switcher, html[data-theme="light"] .search-box, html[data-theme="light"] .filter-select, html[data-theme="light"] .status-pill, html[data-theme="light"] .era-jump-btn, html[data-theme="light"] .pathway-pill, html[data-theme="light"] .lens-switcher, html[data-theme="light"] .sources-toggle-btn {
+      background: #f1f5f9;
+      border-color: rgba(15, 23, 42, 0.12);
+      color: #1e293b;
+    }
+    html[data-theme="light"] .hero { background: radial-gradient(ellipse 80% 55% at 50% 0%, rgba(2, 132, 199, 0.10), transparent 70%), #f8fafc; }
+    html[data-theme="light"] .hero p, html[data-theme="light"] .event-card, html[data-theme="light"] .stat-card, html[data-theme="light"] .macro-card, html[data-theme="light"] .analytics-card, html[data-theme="light"] .glossary-item, html[data-theme="light"] .roadmap-step, html[data-theme="light"] .modal-content {
+      background: #ffffff;
+      border-color: rgba(15, 23, 42, 0.10);
+      color: #0f172a;
+    }
+    html[data-theme="light"] .event-title, html[data-theme="light"] .stat-value, html[data-theme="light"] .pe-summary, html[data-theme="light"] .macro-card-title, html[data-theme="light"] .roadmap-title, html[data-theme="light"] .analytics-card-title, html[data-theme="light"] .analytics-bar-top, html[data-theme="light"] .search-input { color: #0f172a; }
+    html[data-theme="light"] .event-description, html[data-theme="light"] .pe-why, html[data-theme="light"] .glossary-def, html[data-theme="light"] .roadmap-desc { color: #334155; }
+    html[data-theme="light"] .plain-english-box { background: rgba(16, 185, 129, 0.08); border-color: rgba(5, 150, 105, 0.28); }
+    html[data-theme="light"] .pe-eyebrow { color: #047857; }
+    html[data-theme="light"] .pathway-pill.active, html[data-theme="light"] .lens-btn.active, html[data-theme="light"] .view-tab.active, html[data-theme="light"] .status-pill.active {
+      background: rgba(2, 132, 199, 0.14);
+      border-color: #0284c7;
+      color: #0369a1;
+    }
+    html[data-theme="light"] .analytics-bar-row, html[data-theme="light"] .analytics-theme-card, html[data-theme="light"] .source-link-card, html[data-theme="light"] .card-util-btn, html[data-theme="light"] .macro-era-block, html[data-theme="light"] .macro-source-pill {
+      background: #f1f5f9 !important;
+      border-color: rgba(15, 23, 42, 0.11) !important;
+      color: #1e293b !important;
+    }
+    html[data-theme="light"] .analytics-bar-track { background: rgba(15, 23, 42, 0.10) !important; }
+    html[data-theme="light"] .analytics-bar-count { color: #0369a1 !important; }
+    html[data-theme="light"] .analytics-card-sub, html[data-theme="light"] .source-link-authority { color: #475569 !important; }
+    html[data-theme="light"] .source-link-title, html[data-theme="light"] .macro-era-title, html[data-theme="light"] .table-title { color: #0f172a !important; }
+    html[data-theme="light"] .search-box, html[data-theme="light"] .command-bar .search-box { background: transparent !important; border-color: transparent !important; }
+    html[data-theme="light"] .search-input, html[data-theme="light"] .command-bar .search-input { background: #ffffff !important; border-color: rgba(15, 23, 42, 0.16) !important; color: #0f172a !important; }
+    html[data-theme="light"] .search-input::placeholder { color: #64748b !important; }
+    html[data-theme="light"] .filter-select option { background: #ffffff; color: #0f172a; }
+    html[data-theme="light"] .event-year, html[data-theme="light"] .era-divider-pill, html[data-theme="light"] .provision-pill { background: #e0f2fe; border-color: rgba(2, 132, 199, 0.3); color: #0369a1; }
+    html[data-theme="light"] .event-category, html[data-theme="light"] .event-jurisdiction-wrap { background: #f1f5f9; border-color: rgba(15, 23, 42, 0.12); color: #334155; }
+    html[data-theme="light"] .policy-table th { background: #f1f5f9; color: #0f172a; border-color: rgba(15, 23, 42, 0.12); }
+    html[data-theme="light"] .policy-table td { color: #334155; border-color: rgba(15, 23, 42, 0.08); }
+    html[data-theme="light"] .active-pathway-banner { background: #e0f2fe; border-color: rgba(2, 132, 199, 0.35); }
+    html[data-theme="light"] .pathway-banner-copy { color: #0f172a; }
+    html[data-theme="light"] .cite-preview-box { background: #f1f5f9; color: #0f172a; }
+    html[data-theme="light"] .mobile-quick-dock { background: rgba(255, 255, 255, 0.96); border-top-color: rgba(15, 23, 42, 0.12); }
+    html[data-theme="light"] .mq-btn { color: #334155; }
+    html[data-theme="light"] .footer { background: #f1f5f9; border-top-color: rgba(15, 23, 42, 0.10); color: #475569; }
   </style>
 </head>
 
@@ -2247,6 +2736,18 @@
       </div>
 
       <div class="nav-links">
+        <button id="open-glossary-btn" class="nav-btn" title="Plain-English AI Policy Glossary &amp; Reading Comfort">
+          <span>📖</span> <span class="nav-label-full">Plain-English Guide</span><span class="nav-label-short">Guide</span>
+        </button>
+
+        <button id="font-scale-btn" class="nav-btn" title="Adjust text size for easier reading (Aa / A+ / A++)">
+          <span>Aa</span>
+        </button>
+
+        <button id="tl-theme-btn" class="nav-btn" title="Switch Light / Dark theme" aria-label="Toggle color theme">
+          <span id="tl-theme-icon">☀️</span>
+        </button>
+
         <button id="toggle-snapshot-btn" class="nav-btn nav-btn-snapshot" title="Expand &amp; illuminate all cards for full-page screenshots or PDF export">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
@@ -2309,20 +2810,33 @@
         <!-- Live Intelligence KPI Strip -->
         <div class="stats-strip">
           <div class="stat-card">
-            <div class="stat-value" id="stat-total">96</div>
+            <div class="stat-value" id="stat-total">116</div>
             <div class="stat-label">Total Milestones</div>
           </div>
           <div class="stat-card">
-            <div class="stat-value" id="stat-hard-law">32</div>
+            <div class="stat-value" id="stat-hard-law">41</div>
             <div class="stat-label">Binding Hard Laws &amp; Treaties</div>
           </div>
           <div class="stat-card">
-            <div class="stat-value" id="stat-military">14</div>
+            <div class="stat-value" id="stat-military">13</div>
             <div class="stat-label">Military AI &amp; IHL Rules</div>
           </div>
           <div class="stat-card">
-            <div class="stat-value" id="stat-sources">175+</div>
+            <div class="stat-value" id="stat-sources">200+</div>
             <div class="stat-label">Verified Primary Sources</div>
+          </div>
+        </div>
+
+        <!-- Guided Thematic Storylines for Public & Researchers -->
+        <div class="hero-pathways-wrap">
+          <div class="hero-pathways-label">New to AI Policy or researching a specific topic? Choose a Guided Journey:</div>
+          <div class="pathways-strip" id="pathways-strip" role="group" aria-label="Guided Thematic Storylines">
+            <button type="button" class="pathway-pill active" data-pathway="all">✨ Complete Chronology</button>
+            <button type="button" class="pathway-pill" data-pathway="rights">🔐 Your Privacy &amp; Deepfake Rights</button>
+            <button type="button" class="pathway-pill" data-pathway="creators">🎨 Workers, Jobs &amp; Copyright</button>
+            <button type="button" class="pathway-pill" data-pathway="laws">🛡️ Killer Robots &amp; War Rules</button>
+            <button type="button" class="pathway-pill" data-pathway="courts">⚖️ Landmark Court Rulings</button>
+            <button type="button" class="pathway-pill" data-pathway="recent">🚀 2025–2026 Turning Points</button>
           </div>
         </div>
       </div>
@@ -2368,6 +2882,10 @@
             </button>
           </div>
 
+          <button type="button" id="tl-mobile-filter-toggle" class="tl-mobile-filter-toggle" aria-expanded="false">
+            🔎 Search, Filters &amp; Reading Lens
+          </button>
+
           <!-- Search & Dropdown Filters -->
           <div class="search-and-controls">
             <div class="search-box">
@@ -2375,7 +2893,7 @@
                 <circle cx="11" cy="11" r="8"/>
                 <line x1="21" y1="21" x2="16.65" y2="16.65"/>
               </svg>
-              <input type="text" id="search-input" class="search-input" placeholder="Search laws, treaties, countries, topics..." autocomplete="off" />
+              <input type="text" id="search-input" class="search-input" placeholder="Search laws, courts, deepfakes, countries... (Press /)" autocomplete="off" />
               <button id="search-clear" class="search-clear" title="Clear search">&times;</button>
             </div>
 
@@ -2384,7 +2902,7 @@
               <option value="International / UN">🇺🇳 International / UN / Treaties</option>
               <option value="Europe">🇪🇺 Europe (EU, CoE, UK, NL)</option>
               <option value="North America">🇺🇸 North America (US, Canada)</option>
-              <option value="Asia-Pacific">🌏 Asia-Pacific (CN, KR, JP, IN, SG)</option>
+              <option value="Asia-Pacific">🌏 Asia-Pacific (CN, KR, JP, VN, IN)</option>
               <option value="Middle East & Africa">🌍 Middle East &amp; Africa (UAE, RW)</option>
               <option value="Latin America">🌎 Latin America (Brazil)</option>
             </select>
@@ -2397,6 +2915,26 @@
               <option value="Generative AI & Global Summits (2022–2023)">2022–2023: Generative AI &amp; Summits</option>
               <option value="Binding Hard Law & Treaty Era (2024–2028)">2024–2030: Binding Hard Law &amp; Treaty Era</option>
             </select>
+
+            <select id="audience-filter" class="filter-select" aria-label="Filter by Who This Affects">
+              <option value="all">👥 All Audiences (Public &amp; Experts)</option>
+              <option value="Everyday Public">🏠 Everyday Public &amp; Consumers</option>
+              <option value="Workers & Creators">💼 Workers, Artists &amp; Creators</option>
+              <option value="Privacy & Civil Rights">🔐 Privacy &amp; Civil Rights</option>
+              <option value="AI Labs & Tech">🤖 AI Developers &amp; Tech Companies</option>
+              <option value="Defense & Armed Conflict">🛡️ Defense &amp; Armed Conflict</option>
+              <option value="Judges & Lawmakers">⚖️ Judges, Courts &amp; Lawmakers</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Reader Lens + Legal Status Filter Pills -->
+        <div class="lens-row-mobile">
+          <div class="lens-switcher" id="lens-switcher" role="group" aria-label="Select Reading Level & Lens">
+            <span class="lens-label-prefix">Reading Lens:</span>
+            <button type="button" class="lens-btn active" data-lens="balanced" title="Shows both Plain-English summary and full Legal analysis">⚖️ Balanced</button>
+            <button type="button" class="lens-btn" data-lens="public" title="Plain-English summaries tailored for general public and students">🌍 Plain English</button>
+            <button type="button" class="lens-btn" data-lens="research" title="Full statutory text, expanded sources, and legal citations">📚 Researcher</button>
           </div>
         </div>
 
@@ -2412,9 +2950,15 @@
             <button class="status-pill" data-status="Foundational & Audit">🔬 Foundational &amp; Audits</button>
           </div>
 
-          <div class="results-counter" id="results-counter">Showing 96 of 96 milestones</div>
+          <div class="results-counter" id="results-counter" aria-live="polite">Showing 116 of 116 milestones</div>
         </div>
       </div>
+    </div>
+
+    <!-- Active Guided Storyline Banner -->
+    <div class="active-pathway-banner" id="active-pathway-banner">
+      <div class="pathway-banner-copy" id="pathway-banner-copy"></div>
+      <button type="button" id="clear-pathway-btn" class="nav-btn">Show Full Chronology &times;</button>
     </div>
 
     <!-- Era Quick-Jump Bar -->
@@ -2500,6 +3044,69 @@
       </svg>
     </button>
 
+    <!-- Sticky Mobile Bottom Thumb Quick-Dock -->
+    <nav class="mobile-quick-dock" id="mobile-quick-dock" aria-label="Mobile quick actions">
+      <button type="button" class="mq-btn" id="mq-views-btn"><span class="mq-ico">📅</span><span>View</span></button>
+      <button type="button" class="mq-btn" id="mq-filter-btn"><span class="mq-ico">🔎</span><span>Filter</span></button>
+      <button type="button" class="mq-btn" id="mq-eras-btn"><span class="mq-ico">🧭</span><span>Eras</span></button>
+      <button type="button" class="mq-btn" id="mq-guide-btn"><span class="mq-ico">📖</span><span>Guide</span></button>
+      <button type="button" class="mq-btn" id="mq-top-btn"><span class="mq-ico">⬆️</span><span>Top</span></button>
+    </nav>
+
+  </div>
+
+  <!-- Milestone Deep-Dive Dossier Modal -->
+  <div id="dossier-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="dossier-title">
+    <div class="modal-content dossier-modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title" id="dossier-modal-eyebrow">MILESTONE DOSSIER</h3>
+        <button id="close-dossier-btn" class="modal-close" aria-label="Close Dossier">&times;</button>
+      </div>
+      <div id="dossier-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Plain-English AI Policy Glossary & Comfort Modal -->
+  <div id="glossary-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="glossary-modal-title">
+    <div class="modal-content dossier-modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title" id="glossary-modal-title">PLAIN-ENGLISH AI POLICY GUIDE &amp; GLOSSARY</h3>
+        <button id="close-glossary-btn" class="modal-close" aria-label="Close Guide">&times;</button>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+        <button type="button" class="nav-btn" id="modal-font-scale-btn">Text Size: Aa</button>
+        <button type="button" class="nav-btn" id="modal-theme-btn">☀️ Switch Theme</button>
+      </div>
+      <p style="font-size:0.88rem;line-height:1.55;margin-top:0;color:var(--text-muted);">
+        AI regulation uses lots of legal shorthand. Use these plain-language explanations—or switch Reading Lens above between <strong>Plain English</strong> and <strong>Researcher</strong> at any time.
+      </p>
+      <div class="glossary-grid">
+        <div class="glossary-item">
+          <div class="glossary-term">⚖️ Binding Hard Law vs. Soft Law</div>
+          <p class="glossary-def"><strong>Hard law</strong> (e.g., EU AI Act, GDPR, Colorado/Korea statutes) means enforceable legal rules with courts and real fines. <strong>Soft law</strong> means voluntary pledges, principles, or summits companies can ignore without penalties.</p>
+        </div>
+        <div class="glossary-item">
+          <div class="glossary-term">🛡️ LAWS &amp; Meaningful Human Control</div>
+          <p class="glossary-def">Lethal Autonomous Weapon Systems ("killer robots"). Most nations demand humans stay legally and morally accountable for fatal targeting decisions rather than outsourcing life-or-death choices to algorithms.</p>
+        </div>
+        <div class="glossary-item">
+          <div class="glossary-term">📜 Geneva Conventions Article 36</div>
+          <p class="glossary-def">An international war-law rule requiring governments to check whether any new weapon (including military AI drones) can tell civilians apart from soldiers before deploying it.</p>
+        </div>
+        <div class="glossary-item">
+          <div class="glossary-term">🧠 General-Purpose AI (GPAI)</div>
+          <p class="glossary-def">Massive foundation models like ChatGPT, Claude, and Gemini that can be reused across thousands of tasks—posing unique "systemic risks" when misapplied in cyberattacks, deepfakes, or hiring.</p>
+        </div>
+        <div class="glossary-item">
+          <div class="glossary-term">🇺🇸 Federal Preemption vs. State Patchwork</div>
+          <p class="glossary-def">Because the US Congress has passed no comprehensive AI law, individual US states enacted conflicting bills—some now challenged by White House EO 14365's DOJ Litigation Task Force, leaving consumers unevenly protected.</p>
+        </div>
+        <div class="glossary-item">
+          <div class="glossary-term">🔐 Algorithmic Bias &amp; Strict Liability</div>
+          <p class="glossary-def">Laws forcing companies to prove AI systems in hiring, housing, credit, or customer service don't discriminate unfairly—and holding businesses legally responsible when bots injure users or lie.</p>
+        </div>
+      </div>
+    </div>
   </div>
 
   <!-- Support Hub Modal -->

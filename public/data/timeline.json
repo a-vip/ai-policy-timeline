@@ -32,6 +32,13 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "An 1899 war treaty established a lasting rule: even when no specific weapon ban exists yet, humanity and public conscience still protect civilians—a key legal shield cited against \"killer robots\" today.",
+    "whyItMatters": "Stops governments from claiming lethal autonomous AI operates in a \"legal vacuum\" during war.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Everyday Public",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -62,6 +69,11 @@
     "themes": [
       "Foundational Ethics",
       "Public Conscience"
+    ],
+    "plainEnglish": "Czechoslovakia / Global Culture: Czech playwright Karel Čapek's stage drama 'R.U.R.",
+    "whyItMatters": "Shaped how courts, engineers, and citizens understand the risks and accountability limits of automated systems.",
+    "affectedGroups": [
+      "Everyday Public"
     ]
   },
   {
@@ -103,6 +115,12 @@
     "themes": [
       "Military AI & LAWS",
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "Sci-fi author Isaac Asimov imagined Three Laws ordering robots never to harm humans—the cultural starting point for every debate on programming ethics into machines.",
+    "whyItMatters": "Gave the public a shared language to ask whether computers can truly be coded with human morality.",
+    "affectedGroups": [
+      "Everyday Public",
+      "AI Labs & Tech"
     ]
   },
   {
@@ -149,6 +167,12 @@
     ],
     "themes": [
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "Alan Turing proposed a famous test asking if a machine can convincingly hold a conversation like a human—sparking modern debates over deception when we talk to AI.",
+    "whyItMatters": "Remains the core question whenever people ask if chatbots can think or pretend to be human.",
+    "affectedGroups": [
+      "Everyday Public",
+      "AI Labs & Tech"
     ]
   },
   {
@@ -189,6 +213,47 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "United States: John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon convene the Dartmouth Summer Research Project on Artificial Intelligence, officially coining the term 'Artificial Intelligence' and establishing AI as a distinct scientific and policy domain.",
+    "whyItMatters": "Brought governments and experts together to align international AI safety norms and red lines across borders.",
+    "affectedGroups": [
+      "Everyday Public"
+    ]
+  },
+  {
+    "id": "98",
+    "year": "May 1960",
+    "sortYear": 1960.05,
+    "title": "Norbert Wiener's 'Some Moral and Technical Consequences of Automation' (Science)",
+    "description": "In a landmark essay published in Science (Vol. 131, No. 3410), mathematician and cybernetics pioneer Norbert Wiener warned that adaptive machines learning faster than humans can oversee them may optimize literal programmed goals rather than genuine human intent—\"to be effective, we must put a literal purpose into the machine.\" Widely recognized as the founding technical formulation of AI value alignment.",
+    "plainEnglish": "The inventor of cybernetics warned in 1960 that computers will do literally what we program—not necessarily what we actually want—unless humans keep strict oversight.",
+    "whyItMatters": "First rigorous scientific warning of AI goal misalignment and automation running ahead of human control.",
+    "affectedGroups": [
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
+    ],
+    "category": "Theory",
+    "bindingStatus": "Foundational & Audit",
+    "era": "Foundational Law & Theory (1899–1989)",
+    "jurisdiction": "Global Scientific Community",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Science (1960): Wiener on Consequences of Automation (DOI)",
+        "authority": "AAAS Science Magazine",
+        "badge": "Peer-Reviewed Journal",
+        "url": "https://doi.org/10.1126/science.131.3410.1355"
+      }
+    ],
+    "keyProvisions": [
+      "Literal Goal Misalignment Warning",
+      "Need for Human Feedback Loops"
+    ],
+    "themes": [
+      "Frontier & GPAI Safety",
+      "Foundational Ethics"
     ]
   },
   {
@@ -217,6 +282,11 @@
     ],
     "themes": [
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "United States: The US Automatic Language Processing Advisory Committee (ALPAC) publishes 'Language and Machines', a rigorous federal audit of machine translation research that led to major funding reductions and established an early precedent for government oversight of AI feasibility claims.",
+    "whyItMatters": "Shaped how courts, engineers, and citizens understand the risks and accountability limits of automated systems.",
+    "affectedGroups": [
+      "Everyday Public"
     ]
   },
   {
@@ -247,6 +317,11 @@
     "themes": [
       "Frontier & GPAI Safety",
       "Foundational Ethics"
+    ],
+    "plainEnglish": "Global Cultural & Safety Canon: Stanley Kubrick and Arthur C.",
+    "whyItMatters": "Shaped how courts, engineers, and citizens understand the risks and accountability limits of automated systems.",
+    "affectedGroups": [
+      "AI Labs & Tech"
     ]
   },
   {
@@ -280,6 +355,11 @@
     ],
     "themes": [
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "United Kingdom: Sir James Lighthill's critical evaluation 'Artificial Intelligence: A General Survey' is published by the UK Science Research Council, highlighting the 'combinatorial explosion' problem, prompting sweeping state funding cuts, and triggering the 'First AI Winter'.",
+    "whyItMatters": "Shaped how courts, engineers, and citizens understand the risks and accountability limits of automated systems.",
+    "affectedGroups": [
+      "Everyday Public"
     ]
   },
   {
@@ -316,6 +396,49 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "Under the 1977 Geneva Conventions, any nation adopting a new weapon—including AI drones—is legally required to verify first that it can obey humanitarian rules of war.",
+    "whyItMatters": "Forces countries to check autonomous weapons before deploying them on real battlefields.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Judges & Lawmakers"
+    ]
+  },
+  {
+    "id": "99",
+    "year": "Sep 1980",
+    "sortYear": 1980.09,
+    "title": "OECD Guidelines on the Protection of Privacy & Transborder Data Flows",
+    "description": "Adopted by the OECD Council on September 23, 1980, establishing the eight bedrock international Fair Information Practice Principles—collection limitation, purpose specification, use limitation, data quality, security, openness, individual participation, and accountability—forming the DNA of GDPR and modern AI data governance.",
+    "plainEnglish": "Major democracies agreed on eight basic privacy rules—such as only collecting data you need and letting people see or correct records about themselves.",
+    "whyItMatters": "Built the global blueprint behind almost every modern privacy and AI data law on Earth.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Privacy & Civil Rights",
+      "Judges & Lawmakers"
+    ],
+    "category": "Principles",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "Foundational Law & Theory (1899–1989)",
+    "jurisdiction": "OECD Member Countries",
+    "region": "International / UN",
+    "flag": "un",
+    "sources": [
+      {
+        "type": "link",
+        "label": "OECD Legal Instruments: 1980 Privacy Guidelines",
+        "authority": "Organisation for Economic Co-operation & Development",
+        "badge": "Intergovernmental Framework",
+        "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0188"
+      }
+    ],
+    "keyProvisions": [
+      "Collection & Purpose Limitation",
+      "Individual Participation & Accountability"
+    ],
+    "themes": [
+      "Data Privacy & Biometrics",
+      "Human Rights & Non-Discrimination"
     ]
   },
   {
@@ -352,6 +475,12 @@
     "themes": [
       "Human Rights & Non-Discrimination",
       "Data Privacy & Biometrics"
+    ],
+    "plainEnglish": "Europe’s 1981 Convention 108 was the world’s first legally binding international treaty protecting citizens from abusive automated computer profiling.",
+    "whyItMatters": "Laid the treaty foundation for your right to challenge unfair automated decisions today.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "Everyday Public"
     ]
   },
   {
@@ -387,6 +516,11 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "Japan: Japan's Ministry of International Trade and Industry (MITI) establishes ICOT and launches a 10-year, ¥54 billion state-sponsored initiative to build massively parallel logic-programming AI systems, igniting an international technological and industrial policy race.",
+    "whyItMatters": "Signals how a major government prioritizes national AI investment, sovereignty, and regulatory guardrails.",
+    "affectedGroups": [
+      "AI Labs & Tech"
     ]
   },
   {
@@ -422,6 +556,11 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "United Kingdom: In direct response to Japan's Fifth Generation initiative, the UK government commissions the Alvey Committee Report and launches a £350 million collaborative government-industry-academia research programme focusing on Intelligent Knowledge-Based Systems (IKBS).",
+    "whyItMatters": "Signals how a major government prioritizes national AI investment, sovereignty, and regulatory guardrails.",
+    "affectedGroups": [
+      "Everyday Public"
     ]
   },
   {
@@ -457,6 +596,11 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "United States: The US Defense Advanced Research Projects Agency (DARPA) launches a 10-year, $1 billion military R&D programme to develop machine intelligence, autonomous land vehicles, and battle management expert systems for national defense.",
+    "whyItMatters": "Directly addresses human responsibility, civilian protection, and escalation risks in military AI and autonomous weapons.",
+    "affectedGroups": [
+      "Defense & Armed Conflict"
     ]
   },
   {
@@ -487,6 +631,12 @@
     "themes": [
       "Military AI & LAWS",
       "Foundational Ethics"
+    ],
+    "plainEnglish": "Global Cultural & Disarmament Discourse: James Cameron's 1984 film embedded Skynet—an automated strategic defense network triggering nuclear annihilation upon gaining self-preservation imperatives—into global public conscience.",
+    "whyItMatters": "Shaped how courts, engineers, and citizens understand the risks and accountability limits of automated systems.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Everyday Public"
     ]
   },
   {
@@ -515,6 +665,13 @@
     ],
     "themes": [
       "Data Privacy & Biometrics"
+    ],
+    "plainEnglish": "European Union: The European Union adopts Directive 95/46/EC.",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -550,6 +707,13 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "South Korea: South Korea's Ministry of Commerce, Industry and Energy announces the drafting of a national Robot Ethics Charter to govern human-robot interaction, followed by the enactment of the Intelligent Robots Development and Distribution Promotion Act (Act No.",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "AI Labs & Tech",
+      "Judges & Lawmakers",
+      "Everyday Public"
     ]
   },
   {
@@ -590,6 +754,12 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "In 2012, the Pentagon issued its flagship policy rule requiring \"appropriate levels of human judgment\" before autonomous weapons select and engage targets.",
+    "whyItMatters": "Showed even the world’s largest military felt forced to set formal rules around human control—though critics debate how strict \"appropriate judgment\" really is.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -631,6 +801,12 @@
     "themes": [
       "Military AI & LAWS",
       "Human Rights & Non-Discrimination"
+    ],
+    "plainEnglish": "Human Rights Watch and partners launched the global Stop Killer Robots campaign, turning autonomous weapons into a major public human-rights issue.",
+    "whyItMatters": "Mobilized over 100 nations and millions of citizens to demand a binding UN treaty against killer robots.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Defense & Armed Conflict"
     ]
   },
   {
@@ -666,6 +842,49 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "United Nations (CCW): High Contracting Parties to the UN Convention on Certain Conventional Weapons (CCW) convene the first informal Meeting of Experts on Lethal Autonomous Weapons Systems (LAWS) at the Palais des Nations in Geneva, placing autonomous warfare on the multilateral disarmament agenda.",
+    "whyItMatters": "Brought governments and experts together to align international AI safety norms and red lines across borders.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Judges & Lawmakers"
+    ]
+  },
+  {
+    "id": "100",
+    "year": "Jul 2016",
+    "sortYear": 2016.07,
+    "title": "State v. Loomis (881 N.W.2d 749): Secret COMPAS Criminal Sentencing Ruling",
+    "description": "On July 13, 2016, the Wisconsin Supreme Court upheld a criminal sentence informed by Equivant’s proprietary COMPAS risk-assessment algorithm while requiring mandatory judicial caveats on algorithmic limitations and demographic concerns—sparking international scrutiny of opaque \"black-box\" risk scores in criminal justice.",
+    "plainEnglish": "A US court allowed a secret computer program to help decide a prison sentence—igniting global alarm over hidden bias in \"black-box\" justice algorithms.",
+    "whyItMatters": "Put public pressure worldwide on courts and governments to ban or audit opaque scoring algorithms that decide people’s freedom.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Privacy & Civil Rights",
+      "Judges & Lawmakers"
+    ],
+    "category": "Judicial Precedent",
+    "bindingStatus": "Foundational & Audit",
+    "era": "Early Digital & Autonomous Norms (1990–2016)",
+    "jurisdiction": "United States (Wisconsin Supreme Court)",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Wisconsin Courts: State v. Loomis (2016 WI 68)",
+        "authority": "Wisconsin Supreme Court",
+        "badge": "Appellate Ruling",
+        "url": "https://www.wicourts.gov/sc/opinion/DisplayDocument.pdf?content=pdf&seqNo=171690"
+      }
+    ],
+    "keyProvisions": [
+      "Proprietary Risk-Score Challenge",
+      "Mandatory Judicial Warning Caveats"
+    ],
+    "themes": [
+      "Human Rights & Non-Discrimination",
+      "Liability & High-Risk Compliance"
     ]
   },
   {
@@ -701,6 +920,12 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "United Nations (CCW): At the Fifth Review Conference of the UN CCW in Geneva, States Parties formally establish an open-ended Group of Governmental Experts (GGE) on Emerging Technologies in the Area of Lethal Autonomous Weapons Systems, elevating talks from informal discussions to formal intergovernmental negotiations.",
+    "whyItMatters": "Directly addresses human responsibility, civilian protection, and escalation risks in military AI and autonomous weapons.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -734,6 +959,48 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "International / United States: Developed at the Beneficial AI 2017 conference organized by the Future of Life Institute, 23 foundational principles covering research ethics, value alignment, military AI arms races, and recursive self-improvement are endorsed by thousands of leading AI researchers and policymakers.",
+    "whyItMatters": "Establishes shared technical or ethical benchmarks frequently adopted into later binding legislation and corporate audits.",
+    "affectedGroups": [
+      "Defense & Armed Conflict"
+    ]
+  },
+  {
+    "id": "101",
+    "year": "Feb 2017",
+    "sortYear": 2017.02,
+    "title": "European Parliament Resolution on Civil Law Rules on Robotics",
+    "description": "Adopted February 16, 2017 (Delvaux Report), urging the European Commission to draft EU-wide civil liability rules, engineer ethics codes, a dedicated European AI/Robotics Agency, and triggering global debate by floating long-term \"electronic personality\" for autonomous systems—a concept later rejected in favor of strict corporate liability.",
+    "plainEnglish": "EU lawmakers kicked off the push for strict European AI safety laws and sparked a fierce debate over whether advanced robots should ever have legal personhood.",
+    "whyItMatters": "Marked Europe’s pivot toward binding liability rules ensuring human companies—never robots themselves—pay for AI harm.",
+    "affectedGroups": [
+      "Judges & Lawmakers",
+      "AI Labs & Tech",
+      "Everyday Public"
+    ],
+    "category": "Legislation",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "European Union (European Parliament)",
+    "region": "Europe",
+    "flag": "eu",
+    "sources": [
+      {
+        "type": "link",
+        "label": "European Parliament Resolution 2015/2103(INL)",
+        "authority": "European Parliament",
+        "badge": "Parliamentary Text",
+        "url": "https://www.europarl.europa.eu/doceo/document/TA-8-2017-0051_EN.html"
+      }
+    ],
+    "keyProvisions": [
+      "Strict Civil Liability Inquiry",
+      "Rejecting Corporate Shielding Behind AI"
+    ],
+    "themes": [
+      "Liability & High-Risk Compliance",
+      "Human Rights & Non-Discrimination"
     ]
   },
   {
@@ -769,6 +1036,11 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "Canada: Canada becomes the first country in the world to launch a dedicated national AI strategy, backed by federal funding through CIFAR to establish national AI institutes (Mila, Vector, Amii), retain deep learning talent, and study the socio-economic and legal implications of AI.",
+    "whyItMatters": "Signals how a major government prioritizes national AI investment, sovereignty, and regulatory guardrails.",
+    "affectedGroups": [
+      "Everyday Public"
     ]
   },
   {
@@ -809,6 +1081,12 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "China: The State Council of China issues the 'New Generation Artificial Intelligence Development Plan' (Guofa [2017] No.",
+    "whyItMatters": "Signals how a major government prioritizes national AI investment, sovereignty, and regulatory guardrails.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "AI Labs & Tech"
     ]
   },
   {
@@ -844,6 +1122,11 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "United Arab Emirates: The United Arab Emirates launches the 'UAE Strategy for Artificial Intelligence 2031' and appoints the world's first Cabinet-level Minister of State for Artificial Intelligence, establishing the UAE Council for Artificial Intelligence and Blockchain.",
+    "whyItMatters": "Signals how a major government prioritizes national AI investment, sovereignty, and regulatory guardrails.",
+    "affectedGroups": [
+      "Everyday Public"
     ]
   },
   {
@@ -885,6 +1168,13 @@
     ],
     "themes": [
       "Data Privacy & Biometrics"
+    ],
+    "plainEnglish": "Europe’s GDPR gave citizens an enforceable right (Article 22) not to be judged solely by automated algorithms in important decisions—along with real explanation and opt-out rights.",
+    "whyItMatters": "Directly protects anyone in Europe—and shapes privacy settings on apps you use globally.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Privacy & Civil Rights",
+      "AI Labs & Tech"
     ]
   },
   {
@@ -920,6 +1210,11 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "India: India's NITI Aayog publishes the 'National Strategy for Artificial Intelligence (#AIforAll)', establishing the policy foundation for India's AI governance focused on inclusive socio-economic development across healthcare, agriculture, education, smart cities, and mobility.",
+    "whyItMatters": "Signals how a major government prioritizes national AI investment, sovereignty, and regulatory guardrails.",
+    "affectedGroups": [
+      "Everyday Public"
     ]
   },
   {
@@ -948,6 +1243,49 @@
     ],
     "themes": [
       "Data Privacy & Biometrics"
+    ],
+    "plainEnglish": "United States: President Donald Trump signs Executive Order 13859 ('Maintaining American Leadership in Artificial Intelligence'), launching the American AI Initiative to direct federal agencies to prioritize AI R&D investment, open federal data/compute, NIST technical standards, and international AI governance.",
+    "whyItMatters": "Signals how a major government prioritizes national AI investment, sovereignty, and regulatory guardrails.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "AI Labs & Tech"
+    ]
+  },
+  {
+    "id": "102",
+    "year": "Apr 2019",
+    "sortYear": 2019.04,
+    "title": "EU High-Level Expert Group Ethics Guidelines for Trustworthy AI",
+    "description": "Published April 8, 2019 by the European Commission’s High-Level Expert Group on AI, defining 3 pillars (Lawful, Ethical, Robust) and 7 operational requirements—including Human Agency & Oversight, Privacy, Transparency, and Non-Discrimination—which directly structured the EU AI Act’s core obligations.",
+    "plainEnglish": "Europe’s top AI experts released a 7-part safety checklist—like keeping humans in charge and preventing unfair bias—that became the blueprint for the EU AI Act.",
+    "whyItMatters": "Defined the concrete safety criteria (human oversight, transparency, fairness) that companies in Europe must now meet by law.",
+    "affectedGroups": [
+      "AI Labs & Tech",
+      "Judges & Lawmakers",
+      "Everyday Public"
+    ],
+    "category": "Guidelines",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "National Strategies & Soft Law (2017–2021)",
+    "jurisdiction": "European Union (AI HLEG)",
+    "region": "Europe",
+    "flag": "eu",
+    "sources": [
+      {
+        "type": "link",
+        "label": "European Commission: Ethics Guidelines for Trustworthy AI",
+        "authority": "European Commission",
+        "badge": "Official Policy Framework",
+        "url": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai"
+      }
+    ],
+    "keyProvisions": [
+      "Human Agency & Oversight",
+      "7 Trustworthy AI Requirements"
+    ],
+    "themes": [
+      "Human Rights & Non-Discrimination",
+      "Liability & High-Risk Compliance"
     ]
   },
   {
@@ -983,6 +1321,11 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "OECD (Intergovernmental): OECD member countries adopt the OECD Council Recommendation on Artificial Intelligence (OECD/LEGAL/0449)—the first intergovernmental standard on AI, establishing five value-based principles for trustworthy AI and five recommendations for national policymakers (updated in May 2024).",
+    "whyItMatters": "Establishes shared technical or ethical benchmarks frequently adopted into later binding legislation and corporate audits.",
+    "affectedGroups": [
+      "AI Labs & Tech"
     ]
   },
   {
@@ -1018,6 +1361,12 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "United Nations (CCW): The UN CCW Group of Governmental Experts on LAWS adopts 11 Guiding Principles (endorsed by the CCW Meeting of High Contracting Parties in Nov 2019), affirming that International Humanitarian Law applies fully to all weapon systems and that 'human responsibility for decisions on the use of weapons systems must be retained since accountability cannot be transferred to machines'.",
+    "whyItMatters": "Directly addresses human responsibility, civilian protection, and escalation risks in military AI and autonomous weapons.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -1053,6 +1402,11 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "Singapore: Singapore launches its National AI Strategy alongside the world's first practical 'Model AI Governance Framework' (released by IMDA and PDPC at Davos), providing actionable, industry-ready accountability and human-in-the-loop guidelines (later upgraded to NAIS 2.0 in Dec 2023).",
+    "whyItMatters": "Signals how a major government prioritizes national AI investment, sovereignty, and regulatory guardrails.",
+    "affectedGroups": [
+      "AI Labs & Tech"
     ]
   },
   {
@@ -1089,6 +1443,11 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "South Korea: South Korea's Presidential Committee on the Fourth Industrial Revolution and Ministry of Science and ICT (MSIT) announce the comprehensive 'National Strategy for Artificial Intelligence' ('Toward AI World Leader beyond IT'), establishing 100 government-wide action tasks across AI semiconductor R&D, regulatory sandboxes, and AI ethics.",
+    "whyItMatters": "Signals how a major government prioritizes national AI investment, sovereignty, and regulatory guardrails.",
+    "affectedGroups": [
+      "Everyday Public"
     ]
   },
   {
@@ -1119,6 +1478,13 @@
     "themes": [
       "Human Rights & Non-Discrimination",
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "A Dutch court shut down the government’s secret SyRI welfare fraud-scoring algorithm after finding it unfairly targeted poorer neighborhoods and breached human-rights privacy.",
+    "whyItMatters": "Showed governments cannot deploy opaque automated suspicion scores against citizens in secret.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Privacy & Civil Rights",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -1155,6 +1521,12 @@
     "themes": [
       "Frontier & GPAI Safety",
       "Human Rights & Non-Discrimination"
+    ],
+    "plainEnglish": "International (GPAI / OECD): Conceived by Canada and France at the G7 and officially launched by 15 founding members with a secretariat hosted at the OECD, GPAI becomes the premier multistakeholder international initiative bridging AI theory and practice in alignment with human rights and democratic values.",
+    "whyItMatters": "Establishes shared technical or ethical benchmarks frequently adopted into later binding legislation and corporate audits.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "AI Labs & Tech"
     ]
   },
   {
@@ -1185,6 +1557,12 @@
     "themes": [
       "Data Privacy & Biometrics",
       "Human Rights & Non-Discrimination"
+    ],
+    "plainEnglish": "Europe’s top court struck down the EU–US Privacy Shield in Schrems II because US mass intelligence surveillance lacked proper legal protections for non-US citizens.",
+    "whyItMatters": "Forced global cloud and AI giants to overhaul how personal data moves across the Atlantic.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "AI Labs & Tech"
     ]
   },
   {
@@ -1215,6 +1593,12 @@
     "themes": [
       "Data Privacy & Biometrics",
       "Human Rights & Non-Discrimination"
+    ],
+    "plainEnglish": "The UK Court of Appeal ruled police live facial recognition scanning in Wales unlawful because officers lacked strict limits and failed to check racial or gender bias first.",
+    "whyItMatters": "Stopped unchecked public facial-recognition street scanning without clear law and bias testing.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Privacy & Civil Rights"
     ]
   },
   {
@@ -1250,6 +1634,11 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "Brazil: Brazil's Ministry of Science, Technology and Innovations (MCTI) enacts Ordinance GM No.",
+    "whyItMatters": "Signals how a major government prioritizes national AI investment, sovereignty, and regulatory guardrails.",
+    "affectedGroups": [
+      "Everyday Public"
     ]
   },
   {
@@ -1290,6 +1679,11 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "European Union: The European Commission publishes COM(2021) 206, proposing the world's first horizontal, risk-based legal framework for Artificial Intelligence—categorizing AI applications into unacceptable, high, limited, and minimal risk tiers.",
+    "whyItMatters": "Establishes shared technical or ethical benchmarks frequently adopted into later binding legislation and corporate audits.",
+    "affectedGroups": [
+      "Everyday Public"
     ]
   },
   {
@@ -1325,6 +1719,12 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "ICRC (International): The International Committee of the Red Cross (ICRC), guardian of the Geneva Conventions, issues its landmark formal position recommending that States adopt legally binding international rules prohibiting unpredictable autonomous weapon systems and any autonomous weapons designed or used to target human beings directly, while strictly regulating all other autonomous weapons to ensure human control.",
+    "whyItMatters": "Directly addresses human responsibility, civilian protection, and escalation risks in military AI and autonomous weapons.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -1360,6 +1760,12 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "All 193 UNESCO member states adopted the first universal global ethics agreement saying AI must protect human dignity, ban mass social scoring, and safeguard the environment.",
+    "whyItMatters": "Proved virtually every nation on Earth could agree on baseline ethical red lines for AI.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -1395,6 +1801,13 @@
     ],
     "themes": [
       "Human Rights & Non-Discrimination"
+    ],
+    "plainEnglish": "China: Jointly promulgated by the Cyberspace Administration of China (CAC) and three other ministries, the 'Internet Information Service Algorithmic Recommendation Management Provisions' take effect—establishing the world's first mandatory national algorithm registry, banning algorithmic price discrimination, and granting users the right to toggle off recommendation algorithms.",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -1425,6 +1838,12 @@
     "themes": [
       "Data Privacy & Biometrics",
       "Human Rights & Non-Discrimination"
+    ],
+    "plainEnglish": "Following a privacy lawsuit in Illinois, Clearview AI agreed to stop selling its massive database of scraped social-media face photos to private US companies.",
+    "whyItMatters": "Proved biometric privacy laws can stop tech companies from scraping everyone’s selfies off the internet for profit.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Privacy & Civil Rights"
     ]
   },
   {
@@ -1460,6 +1879,11 @@
     ],
     "themes": [
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "European Union: The European Commission proposes the AI Liability Directive alongside revising the Product Liability Directive to introduce a 'presumption of causality' and right of access to evidence for victims harmed by AI systems (later superseded by the enacted Revised Product Liability Directive (EU) 2024/2853).",
+    "whyItMatters": "Establishes shared technical or ethical benchmarks frequently adopted into later binding legislation and corporate audits.",
+    "affectedGroups": [
+      "Everyday Public"
     ]
   },
   {
@@ -1494,6 +1918,11 @@
     "themes": [
       "Human Rights & Non-Discrimination",
       "Data Privacy & Biometrics"
+    ],
+    "plainEnglish": "United States: The White House Office of Science and Technology Policy (OSTP) releases the 'Blueprint for an AI Bill of Rights: Making Automated Systems Work for the American People', outlining five core protections: safe and effective systems, algorithmic discrimination protections, data privacy, notice and explanation, and human alternatives.",
+    "whyItMatters": "Establishes shared technical or ethical benchmarks frequently adopted into later binding legislation and corporate audits.",
+    "affectedGroups": [
+      "Privacy & Civil Rights"
     ]
   },
   {
@@ -1530,6 +1959,13 @@
     ],
     "themes": [
       "Generative AI & Provenance"
+    ],
+    "plainEnglish": "China: China's 'Administrative Provisions on Deep Synthesis in Internet-Based Information Services' enter into force, imposing binding legal rules on providers and users of generative media, deepfakes, and text-to-speech technologies, including mandatory watermarking, real-name verification, and anti-misinformation controls.",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "AI Labs & Tech",
+      "Judges & Lawmakers",
+      "Everyday Public"
     ]
   },
   {
@@ -1565,6 +2001,12 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "United States: In January 2023, the U.S.",
+    "whyItMatters": "Establishes shared technical or ethical benchmarks frequently adopted into later binding legislation and corporate audits.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "AI Labs & Tech"
     ]
   },
   {
@@ -1605,6 +2047,49 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "Netherlands / Multilateral: Co-hosted by the Netherlands and the Republic of Korea in The Hague, the inaugural Summit on Responsible AI in the Military Domain (REAIM) issues a joint Call to Action, where the United States also launches the 'Political Declaration on Responsible Military Use of Artificial Intelligence and Autonomy' (now endorsed by 55+ nations).",
+    "whyItMatters": "Brought governments and experts together to align international AI safety norms and red lines across borders.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Everyday Public"
+    ]
+  },
+  {
+    "id": "103",
+    "year": "Mar 2023",
+    "sortYear": 2023.038,
+    "title": "Italy Garante Issues Emergency Suspension Order on ChatGPT Data Processing",
+    "description": "On March 30–31, 2023, the Italian Data Protection Authority (Garante) ordered an emergency temporary limitation blocking ChatGPT in Italy over missing GDPR legal bases for mass web-scraped training data, factual inaccuracy rights, and absent child age-verification—prompting OpenAI privacy controls and the EDPB ChatGPT Taskforce.",
+    "plainEnglish": "Italy’s privacy watchdog briefly blocked ChatGPT nationwide until OpenAI added age checks, opt-outs, and clearer explanations of how people’s data is used.",
+    "whyItMatters": "Proved that existing privacy laws can immediately halt major AI products if companies ignore user consent and child safety.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Privacy & Civil Rights",
+      "AI Labs & Tech"
+    ],
+    "category": "Regulation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "Italy (Garante Privacy Regulator)",
+    "region": "Europe",
+    "flag": "it",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Garante Privacy Italy: ChatGPT Enforcement Order",
+        "authority": "Garante per la protezione dei dati personali",
+        "badge": "Official Regulator Order",
+        "url": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9870832"
+      }
+    ],
+    "keyProvisions": [
+      "Training-Data Legal Basis Audit",
+      "Mandatory Age-Gate & Opt-Out"
+    ],
+    "themes": [
+      "Data Privacy & Biometrics",
+      "Generative AI & Provenance"
     ]
   },
   {
@@ -1640,6 +2125,12 @@
     ],
     "themes": [
       "Data Privacy & Biometrics"
+    ],
+    "plainEnglish": "Rwanda: Rwanda's Cabinet approves the National AI Policy developed by the Ministry of ICT and Innovation (MINICT) and RURA, establishing a six-pillar framework for ethical AI adoption, data sovereignty, compute infrastructure, and positioning Rwanda as a premier African AI governance lab.",
+    "whyItMatters": "Signals how a major government prioritizes national AI investment, sovereignty, and regulatory guardrails.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "AI Labs & Tech"
     ]
   },
   {
@@ -1675,6 +2166,48 @@
     ],
     "themes": [
       "Frontier & GPAI Safety"
+    ],
+    "plainEnglish": "G7 / International: Launched by G7 leaders at the Hiroshima Summit and finalized in October 2023, the Hiroshima AI Process establishes the 'International Guiding Principles on AI' and an 'International Code of Conduct for Organizations Developing Advanced AI Systems' targeting frontier foundation models.",
+    "whyItMatters": "Establishes shared technical or ethical benchmarks frequently adopted into later binding legislation and corporate audits.",
+    "affectedGroups": [
+      "AI Labs & Tech"
+    ]
+  },
+  {
+    "id": "104",
+    "year": "Jun 2023",
+    "sortYear": 2023.065,
+    "title": "Mata v. Avianca AI Hallucination Sanctions Order (S.D.N.Y.)",
+    "description": "On June 22, 2023, US District Judge P. Kevin Castel sanctioned attorneys $5,000 in Mata v. Avianca, Inc. (No. 22-cv-1461) for submitting a legal brief containing six bogus judicial opinions fabricated (\"hallucinated\") by ChatGPT—triggering mandatory AI verification standing orders in courts across North America and Europe.",
+    "plainEnglish": "A federal judge fined lawyers $5,000 after they filed fake court cases invented by ChatGPT, forcing courts worldwide to require human verification of AI text.",
+    "whyItMatters": "Showed everyday professionals that relying blindly on AI chatbots can destroy credibility and trigger real legal penalties.",
+    "affectedGroups": [
+      "Judges & Lawmakers",
+      "Workers & Creators",
+      "Everyday Public"
+    ],
+    "category": "Judicial Precedent",
+    "bindingStatus": "Foundational & Audit",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "United States (Federal District Court)",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "SDNY Opinion & Sanctions Order: Mata v. Avianca (Jun 22, 2023)",
+        "authority": "US District Court (S.D.N.Y.)",
+        "badge": "Federal Court Order",
+        "url": "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2022cv01461/575368/54/"
+      }
+    ],
+    "keyProvisions": [
+      "Duty of Technological Verification",
+      "Standing Court AI Disclosure Rules"
+    ],
+    "themes": [
+      "Liability & High-Risk Compliance",
+      "Generative AI & Provenance"
     ]
   },
   {
@@ -1711,6 +2244,13 @@
     "themes": [
       "Human Rights & Non-Discrimination",
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "New York City began enforcing the first US city law requiring employers using AI hiring software to publish independent race and gender bias audits.",
+    "whyItMatters": "Started forcing transparency over resume-screening bots used by major companies.",
+    "affectedGroups": [
+      "Workers & Creators",
+      "Everyday Public",
+      "Privacy & Civil Rights"
     ]
   },
   {
@@ -1746,6 +2286,13 @@
     ],
     "themes": [
       "Generative AI & Provenance"
+    ],
+    "plainEnglish": "China: Jointly issued by the Cyberspace Administration of China (CAC) and six other regulators, China's 'Interim Measures for the Management of Generative Artificial Intelligence Services' take effect on August 15, 2023—the world's first binding national regulation specifically governing public-facing generative AI and large language models.",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "AI Labs & Tech",
+      "Judges & Lawmakers",
+      "Everyday Public"
     ]
   },
   {
@@ -1787,6 +2334,13 @@
     "themes": [
       "Military AI & LAWS",
       "Frontier & GPAI Safety"
+    ],
+    "plainEnglish": "President Biden’s 2023 Executive Order ordered frontier AI safety testing and federal guardrails—though it was later revoked in Jan 2025, showing how fragile US non-statutory executive rules are.",
+    "whyItMatters": "Revealed that presidential AI orders in the US can vanish overnight with a new administration unless Congress passes permanent law.",
+    "affectedGroups": [
+      "AI Labs & Tech",
+      "Everyday Public",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -1833,6 +2387,54 @@
     ],
     "themes": [
       "Frontier & GPAI Safety"
+    ],
+    "plainEnglish": "United Kingdom / Multilateral: At the inaugural Global AI Safety Summit hosted by the UK at Bletchley Park, 28 countries—including the United States, China, and the European Union—sign the Bletchley Declaration, formally recognizing catastrophic frontier AI risks and launching the UK AI Safety Institute (AISI).",
+    "whyItMatters": "Establishes shared technical or ethical benchmarks frequently adopted into later binding legislation and corporate audits.",
+    "affectedGroups": [
+      "AI Labs & Tech"
+    ]
+  },
+  {
+    "id": "105",
+    "year": "Nov 2023",
+    "sortYear": 2023.112,
+    "title": "WGA & SAG-AFTRA Strikes Secure Landmark Worker AI & Digital Replica Rules",
+    "description": "Following 2023 Hollywood strikes, the Writers Guild of America (ending Sep 27) and SAG-AFTRA (ending Nov 9) won binding collective-bargaining protections barring AI from replacing credited writers, prohibiting unconsented training on union scripts where restricted, and mandating explicit consent and pay for digital performer replicas.",
+    "plainEnglish": "Writers and actors won historic union contracts stopping studios from replacing human writers with AI or scanning actors’ faces and voices without consent and pay.",
+    "whyItMatters": "Became the blueprint for everyday workers, artists, and unions bargaining to protect jobs and personal likeness against generative AI.",
+    "affectedGroups": [
+      "Workers & Creators",
+      "Everyday Public"
+    ],
+    "category": "Standards",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Generative AI & Global Summits (2022–2023)",
+    "jurisdiction": "United States (National Labor Contracts)",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "WGA 2023 MBA AI Summary & Contract Provisions",
+        "authority": "Writers Guild of America",
+        "badge": "Binding Labor Agreement",
+        "url": "https://www.wgacontract2023.org/the-campaign/what-we-won"
+      },
+      {
+        "type": "link",
+        "label": "SAG-AFTRA 2023 TV/Theatrical AI Guardrails Summary",
+        "authority": "SAG-AFTRA",
+        "badge": "Binding Labor Agreement",
+        "url": "https://www.sagaftra.org/contracts-industry-resources/contracts/2023-tvtheatrical-contracts"
+      }
+    ],
+    "keyProvisions": [
+      "Informed Consent for Digital Replicas",
+      "Ban on AI Replacing Credited Writers"
+    ],
+    "themes": [
+      "Generative AI & Provenance",
+      "Human Rights & Non-Discrimination"
     ]
   },
   {
@@ -1868,6 +2470,12 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "United Nations (UNGA): Tabled by Austria and adopted by an overwhelming majority of 152 states in the UN General Assembly, Resolution 78/241 brings Lethal Autonomous Weapons Systems (LAWS) onto the full UNGA agenda for the first time, mandating the UN Secretary-General to compile a comprehensive global report on autonomous weapons governance.",
+    "whyItMatters": "Directly addresses human responsibility, civilian protection, and escalation risks in military AI and autonomous weapons.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -1898,6 +2506,12 @@
     "themes": [
       "Data Privacy & Biometrics",
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "ISO / IEC (International): The International Organization for Standardization (ISO) and the International Electrotechnical Commission (IEC) publish ISO/IEC 42001:2023—the world's first certifiable international standard for Artificial Intelligence Management Systems (AIMS), establishing auditable lifecycle requirements for AI risk management, system impact assessments, data quality, and continuous human oversight.",
+    "whyItMatters": "Establishes shared technical or ethical benchmarks frequently adopted into later binding legislation and corporate audits.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "AI Labs & Tech"
     ]
   },
   {
@@ -1928,6 +2542,12 @@
     "themes": [
       "Military AI & LAWS",
       "Human Rights & Non-Discrimination"
+    ],
+    "plainEnglish": "The UN’s top court issued legally binding emergency orders to protect civilians in Gaza amid investigations revealing compressed-loop military AI targeting systems.",
+    "whyItMatters": "Highlighted the urgent human cost when militaries deploy automated targeting tools in dense cities.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Defense & Armed Conflict"
     ]
   },
   {
@@ -1963,6 +2583,48 @@
       "Auditable Lifecycle Risk Governance"
     ],
     "themes": [
+      "Generative AI & Provenance"
+    ],
+    "plainEnglish": "ASEAN (Southeast Asia): Adopted at the 4th ASEAN Digital Ministers' Meeting (ADGMIN) in Singapore, the 10 Member States of the Association of Southeast Asian Nations endorse the 'ASEAN Guide on AI Governance and Ethics'—establishing a practical, interoperable regional framework for risk assessment matrices, human-in-the-loop oversight, and cross-border AI deployment (later expanded in Jan 2025 for Generative AI).",
+    "whyItMatters": "Establishes shared technical or ethical benchmarks frequently adopted into later binding legislation and corporate audits.",
+    "affectedGroups": [
+      "Everyday Public"
+    ]
+  },
+  {
+    "id": "106",
+    "year": "Feb 2024",
+    "sortYear": 2024.025,
+    "title": "Moffatt v. Air Canada (2024 BCCRT 149): Corporate Liability for AI Chatbots",
+    "description": "On February 14, 2024, Canada’s British Columbia Civil Resolution Tribunal rejected Air Canada’s claim that its customer-service chatbot was a \"separate legal entity,\" holding the airline strictly liable for negligent misrepresentation after its AI invented a false bereavement-fare discount policy.",
+    "plainEnglish": "A court rejected Air Canada’s excuse that its AI chatbot acted on its own—ruling companies are legally responsible whenever their bots mislead customers.",
+    "whyItMatters": "Protects ordinary consumers everywhere: a business cannot blame \"the AI\" when customer support chatbots give you wrong pricing or bad advice.",
+    "affectedGroups": [
+      "Everyday Public",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
+    ],
+    "category": "Judicial Precedent",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "Canada (BC Civil Resolution Tribunal)",
+    "region": "North America",
+    "flag": "ca",
+    "sources": [
+      {
+        "type": "link",
+        "label": "BCCRT Official Decision: Moffatt v. Air Canada (2024 BCCRT 149)",
+        "authority": "Civil Resolution Tribunal (BC, Canada)",
+        "badge": "Binding Tribunal Decision",
+        "url": "https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do"
+      }
+    ],
+    "keyProvisions": [
+      "Strict Accountability for Chatbot Outputs",
+      "No \"Separate Legal Agent\" Defense"
+    ],
+    "themes": [
+      "Liability & High-Risk Compliance",
       "Generative AI & Provenance"
     ]
   },
@@ -2000,6 +2662,49 @@
     "themes": [
       "Frontier & GPAI Safety",
       "Data Privacy & Biometrics"
+    ],
+    "plainEnglish": "India: The Union Cabinet of India approves the comprehensive national 'IndiaAI Mission' with a budget outlay of ₹10,371.92 crore ($1.25B) to build sovereign compute infrastructure (10,000+ GPUs), indigenous foundation models, datasets platform, and the IndiaAI Safe & Trusted AI pillar.",
+    "whyItMatters": "Signals how a major government prioritizes national AI investment, sovereignty, and regulatory guardrails.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "AI Labs & Tech"
+    ]
+  },
+  {
+    "id": "107",
+    "year": "Mar 2024",
+    "sortYear": 2024.032,
+    "title": "Tennessee Enacts ELVIS Act Against Unauthorized AI Voice & Likeness Cloning",
+    "description": "Signed March 21, 2024 (effective July 1, 2024), the Ensuring Likeness, Voice and Image Security (ELVIS) Act (HB 2091 / SB 2096) became the first US state statute explicitly extending property/publicity rights to cover personal voice and prohibiting tools designed to clone an individual’s voice or likeness without authorization.",
+    "plainEnglish": "Tennessee passed the first law protecting musicians and regular citizens against unauthorized AI voice cloning and fake audio.",
+    "whyItMatters": "Gave artists and citizens direct legal weapons to stop scammers and platforms from impersonating their real voices.",
+    "affectedGroups": [
+      "Workers & Creators",
+      "Everyday Public",
+      "Privacy & Civil Rights"
+    ],
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "United States (Tennessee)",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Tennessee Office of the Governor: ELVIS Act Enactment",
+        "authority": "State of Tennessee",
+        "badge": "Enacted State Law",
+        "url": "https://www.tn.gov/governor/news/2024/3/21/gov--lee-signs-elvis-act-into-law.html"
+      }
+    ],
+    "keyProvisions": [
+      "Statutory Voice Protection Right",
+      "Liability for AI Cloning Tools"
+    ],
+    "themes": [
+      "Generative AI & Provenance",
+      "Human Rights & Non-Discrimination"
     ]
   },
   {
@@ -2040,6 +2745,12 @@
     ],
     "themes": [
       "Human Rights & Non-Discrimination"
+    ],
+    "plainEnglish": "UN Member States unanimously backed the first General Assembly resolution championing safe, trustworthy AI that respects human rights and benefits developing countries.",
+    "whyItMatters": "Built global diplomatic momentum linking AI safety directly to basic human rights.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -2076,6 +2787,13 @@
     "themes": [
       "Human Rights & Non-Discrimination",
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "United States (Colorado): Signed in May 2024 as the first US state law imposing algorithmic discrimination impact-assessment duties on high-risk AI deployers.",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -2111,6 +2829,11 @@
     ],
     "themes": [
       "Frontier & GPAI Safety"
+    ],
+    "plainEnglish": "South Korea / United Kingdom: Co-hosted by South Korea and the United Kingdom, the AI Seoul Summit produces the 'Seoul Declaration for Safe, Innovative and Inclusive AI', establishes the International Network of AI Safety Institutes, and secures voluntary 'Frontier AI Safety Commitments' from 16 global AI companies to publish safety frameworks with red-line risk thresholds.",
+    "whyItMatters": "Brought governments and experts together to align international AI safety norms and red lines across borders.",
+    "affectedGroups": [
+      "AI Labs & Tech"
     ]
   },
   {
@@ -2139,6 +2862,12 @@
     ],
     "themes": [
       "Data Privacy & Biometrics"
+    ],
+    "plainEnglish": "African Union: The African Union Executive Council formally endorses the 'Continental Artificial Intelligence Strategy: Harnessing AI for Africa's Development and Prosperity' across all 55 AU Member States—establishing an Africa-centric governance roadmap focused on local language datasets, regional compute sovereignty, child protection, algorithmic fairness, and tiered risk regulation.",
+    "whyItMatters": "Signals how a major government prioritizes national AI investment, sovereignty, and regulatory guardrails.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "AI Labs & Tech"
     ]
   },
   {
@@ -2186,6 +2915,14 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "The EU AI Act became the world’s first comprehensive binding AI law—classifying systems from banned manipulative tools to high-risk medical/hiring software with fines up to 7% of revenue.",
+    "whyItMatters": "Sets the global gold standard that forces the world’s biggest AI companies to build safer, transparent tools.",
+    "affectedGroups": [
+      "Everyday Public",
+      "AI Labs & Tech",
+      "Privacy & Civil Rights",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -2221,6 +2958,13 @@
     ],
     "themes": [
       "Human Rights & Non-Discrimination"
+    ],
+    "plainEnglish": "The Council of Europe opened the world’s first legally binding international AI treaty open to nations worldwide, tying public and private AI directly to human rights and democracy.",
+    "whyItMatters": "Lets countries outside Europe join a single legally enforceable treaty protecting democracy and human rights.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "Judges & Lawmakers",
+      "Everyday Public"
     ]
   },
   {
@@ -2257,6 +3001,13 @@
     "themes": [
       "Military AI & LAWS",
       "Frontier & GPAI Safety"
+    ],
+    "plainEnglish": "South Korea / Multilateral: Hosted in Seoul by the Republic of Korea along with the Netherlands, Singapore, Kenya, and the UK, the second REAIM Summit convenes over 90 countries and adopts the 'Blueprint for Action', establishing concrete norms on nuclear command-and-control human oversight, IHL compliance, and military AI risk assessments.",
+    "whyItMatters": "Brought governments and experts together to align international AI safety norms and red lines across borders.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "AI Labs & Tech",
+      "Everyday Public"
     ]
   },
   {
@@ -2292,6 +3043,11 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "United Nations: At the UN Summit of the Future in New York, Member States adopt the Pact for the Future and its annexed 'Global Digital Compact' , following the UN High-Level Advisory Body on AI's landmark report 'Governing AI for Humanity'—committing to establish an Independent International Scientific Panel on AI and a Global Dialogue on AI Governance within the UN.",
+    "whyItMatters": "Establishes shared technical or ethical benchmarks frequently adopted into later binding legislation and corporate audits.",
+    "affectedGroups": [
+      "Everyday Public"
     ]
   },
   {
@@ -2330,6 +3086,13 @@
       "Military AI & LAWS",
       "Frontier & GPAI Safety",
       "Generative AI & Provenance"
+    ],
+    "plainEnglish": "United States (California): California Governor Gavin Newsom signs a major package of binding state AI laws—including the California AI Transparency Act (SB 942) mandating latent watermarking and detection tools for large generative AI providers, and AB 2013 requiring public disclosure of generative AI training datasets (while vetoing the controversial frontier liability bill SB 1047).",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -2358,6 +3121,13 @@
     ],
     "themes": [
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "Europe rewrote product safety law so AI software and buggy algorithms count as \"products\"—making victims able to sue for injuries without decoding complex black-box source code.",
+    "whyItMatters": "Closes the legal loophole where tech firms blamed \"software errors\" instead of compensating injured people.",
+    "affectedGroups": [
+      "Everyday Public",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -2393,6 +3163,12 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "United Nations (UNGA): The UN General Assembly adopts two landmark international security resolutions: Resolution 79/62 on Lethal Autonomous Weapons Systems (convening open informal consultations in New York in 2025 involving all UN Member States and civil society) and Resolution 79/239 on Artificial Intelligence in the Military Domain and its implications for international peace and security.",
+    "whyItMatters": "Directly addresses human responsibility, civilian protection, and escalation risks in military AI and autonomous weapons.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -2424,6 +3200,13 @@
       "Military AI & LAWS",
       "Human Rights & Non-Discrimination",
       "Data Privacy & Biometrics"
+    ],
+    "plainEnglish": "Brazil: The Brazilian Federal Senate approves Bill No.",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Privacy & Civil Rights",
+      "Workers & Creators"
     ]
   },
   {
@@ -2459,6 +3242,13 @@
     ],
     "themes": [
       "Frontier & GPAI Safety"
+    ],
+    "plainEnglish": "South Korea became the second major jurisdiction to pass a comprehensive national AI statute (AI Basic Act), regulating high-impact AI and requiring generative AI watermarks.",
+    "whyItMatters": "Shows major tech hubs in Asia choosing enforceable law—not just voluntary promises.",
+    "affectedGroups": [
+      "Everyday Public",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -2494,6 +3284,13 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "In Jan 2025, the White House revoked the 2023 federal AI safety order (EO 14110), shifting Washington sharply toward deregulation and hands-off market competition.",
+    "whyItMatters": "Left Americans without comprehensive federal AI safety or civil-rights rules at the national level.",
+    "affectedGroups": [
+      "Everyday Public",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -2530,6 +3327,50 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "European Union: The first binding enforcement milestone of the EU AI Act enters into application on February 2, 2025.",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
+    ]
+  },
+  {
+    "id": "108",
+    "year": "Feb 2025",
+    "sortYear": 2025.022,
+    "title": "Thomson Reuters v. Ross Intelligence: Commercial AI Training Fair Use Rejected",
+    "description": "In a landmark revised summary judgment on February 11, 2025 (D. Del., No. 1:20-cv-00613), Circuit Judge Stephanos Bibas ruled that startup Ross Intelligence’s copying of Westlaw legal headnotes to train a competing AI product failed copyright Fair Use—marking the first major US federal court rejection of AI training fair use.",
+    "plainEnglish": "A federal judge ruled that an AI startup broke copyright law by copying Westlaw’s legal summaries to train a competing tool without permission.",
+    "whyItMatters": "Signaled to AI companies that scraping copyrighted work for commercial rivals will not automatically get a free pass in court.",
+    "affectedGroups": [
+      "Workers & Creators",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
+    ],
+    "category": "Judicial Precedent",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "United States (District of Delaware)",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "U.S. District Court (D. Del.): Summary Judgment Opinion (Feb 11, 2025)",
+        "authority": "U.S. Federal Courts",
+        "badge": "Federal Opinion",
+        "url": "https://www.ded.uscourts.gov/sites/ded/files/opinions/20-613_5.pdf"
+      }
+    ],
+    "keyProvisions": [
+      "Fair Use Defense Rejected (Factor 4)",
+      "Commercial Market Harm Precedent"
+    ],
+    "themes": [
+      "Generative AI & Provenance",
+      "Liability & High-Risk Compliance"
     ]
   },
   {
@@ -2558,6 +3399,11 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "France / India / Multilateral: Co-chaired by French President Emmanuel Macron and Indian Prime Minister Narendra Modi in Paris, the 3rd Global AI Summit gathers heads of state and tech leaders, launching the 'Current AI' public-interest foundation and adopting the 'Statement on Inclusive and Sustainable Artificial Intelligence for People and the Planet' (signed by 60+ countries, though declined by the US and UK).",
+    "whyItMatters": "Brought governments and experts together to align international AI safety norms and red lines across borders.",
+    "affectedGroups": [
+      "Everyday Public"
     ]
   },
   {
@@ -2593,6 +3439,11 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "United Nations (UNIDIR): The United Nations Institute for Disarmament Research (UNIDIR) convenes the Global Conference on AI, Security and Ethics 2025 at the Palais des Nations in Geneva, bringing together diplomats, military planners, and researchers to address algorithmic escalation risks, autonomous targeting, and governance across the defence AI lifecycle.",
+    "whyItMatters": "Brought governments and experts together to align international AI safety norms and red lines across borders.",
+    "affectedGroups": [
+      "Defense & Armed Conflict"
     ]
   },
   {
@@ -2621,6 +3472,12 @@
     ],
     "themes": [
       "Generative AI & Provenance"
+    ],
+    "plainEnglish": "US Congress passed the bipartisan TAKE IT DOWN Act outlawing non-consensual intimate deepfakes and forcing online platforms to remove reported abuse within 48 hours.",
+    "whyItMatters": "One of the few binding federal US AI laws—giving victims real takedown power against deepfake harassment.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Privacy & Civil Rights"
     ]
   },
   {
@@ -2649,6 +3506,124 @@
     ],
     "themes": [
       "Frontier & GPAI Safety"
+    ],
+    "plainEnglish": "Japan: The National Diet of Japan enacts the Act on Promotion of Research, Development and Utilization of Artificial Intelligence-Related Technologies—Japan's first comprehensive national AI law.",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "AI Labs & Tech",
+      "Judges & Lawmakers",
+      "Everyday Public"
+    ]
+  },
+  {
+    "id": "109",
+    "year": "Jun 2025",
+    "sortYear": 2025.062,
+    "title": "Vietnam Enacts Law on Digital Technology Industry (Law No. 71/2025/QH15)",
+    "description": "Passed by Vietnam’s National Assembly on June 14, 2025 (effective January 1, 2026), establishing Southeast Asia’s first comprehensive standalone statutory AI legal framework—mandating risk classification, safety governance, human-manipulation/social-scoring bans, AI labelling, and regulatory sandboxes.",
+    "plainEnglish": "Vietnam became the first country in Southeast Asia to pass a comprehensive national AI law, banning harmful manipulation and social scoring starting in 2026.",
+    "whyItMatters": "Proved that major fast-growing Asian economies are adopting clear statutory AI protections alongside Europe and South Korea.",
+    "affectedGroups": [
+      "Everyday Public",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
+    ],
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "Vietnam (National Assembly)",
+    "region": "Asia-Pacific",
+    "flag": "vn",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Vietnam Government Portal: Law on Digital Technology Industry",
+        "authority": "Government of Vietnam",
+        "badge": "Enacted National Law",
+        "url": "https://en.baochinhphu.vn/"
+      }
+    ],
+    "keyProvisions": [
+      "ASEAN First Statutory AI Framework",
+      "Risk Classification & Sandboxes"
+    ],
+    "themes": [
+      "Liability & High-Risk Compliance",
+      "Human Rights & Non-Discrimination"
+    ]
+  },
+  {
+    "id": "110",
+    "year": "Jun 2025",
+    "sortYear": 2025.068,
+    "title": "Texas Enacts Responsible Artificial Intelligence Governance Act (TRAIGA / HB 149)",
+    "description": "Signed by Governor Greg Abbott on June 22, 2025 (effective January 1, 2026), TRAIGA sets intent-based prohibitions on AI intentionally designed to incite self-harm, constitutional rights deprivation, or unlawful discrimination while curbing biometric surveillance and preempting local municipal AI ordinances across Texas.",
+    "plainEnglish": "Texas passed a light-touch AI law banning tools deliberately built to harm citizens or strip rights, while stopping Texas cities from writing stricter local rules.",
+    "whyItMatters": "Illustrates the sharp divide inside the US: industry-friendly state laws require proving deliberate \"intent\" to harm, making enforcement harder for victims.",
+    "affectedGroups": [
+      "Everyday Public",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
+    ],
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "United States (Texas)",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Texas Legislature Online: HB 149 Enrolled Text",
+        "authority": "Texas Legislature",
+        "badge": "Enacted State Law",
+        "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149"
+      }
+    ],
+    "keyProvisions": [
+      "Intent-Based Harm Standard",
+      "Local Ordinance Preemption & Sandbox"
+    ],
+    "themes": [
+      "Liability & High-Risk Compliance",
+      "Privacy & Civil Rights"
+    ]
+  },
+  {
+    "id": "111",
+    "year": "Jul 2025",
+    "sortYear": 2025.072,
+    "title": "European AI Office Releases General-Purpose AI (GPAI) Code of Practice",
+    "description": "Published on July 10, 2025 by independent experts and the European AI Office across three chapters—Transparency, Copyright, and Safety & Security—serving as the operational compliance path for leading frontier model developers prior to August 2025 EU AI Act Chapter V enforcement.",
+    "plainEnglish": "The EU released the practical rulebook showing OpenAI, Google, Anthropic, and Meta how to disclose training sources, respect copyright, and test frontier models.",
+    "whyItMatters": "Turned high-level European AI principles into concrete engineering tests for the world’s largest AI companies.",
+    "affectedGroups": [
+      "AI Labs & Tech",
+      "Workers & Creators",
+      "Judges & Lawmakers"
+    ],
+    "category": "Standards",
+    "bindingStatus": "Soft Law & Standards",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "European Union (European AI Office)",
+    "region": "Europe",
+    "flag": "eu",
+    "sources": [
+      {
+        "type": "link",
+        "label": "European Commission: General-Purpose AI Code of Practice",
+        "authority": "European Commission",
+        "badge": "Official Implementation Code",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+      }
+    ],
+    "keyProvisions": [
+      "Copyright Compliance Duties",
+      "Systemic Frontier Red-Teaming"
+    ],
+    "themes": [
+      "Frontier & GPAI Safety",
+      "Generative AI & Provenance"
     ]
   },
   {
@@ -2687,6 +3662,13 @@
     "themes": [
       "Frontier & GPAI Safety",
       "Data Privacy & Biometrics"
+    ],
+    "plainEnglish": "European Union: On August 2, 2025, Chapter V of the EU AI Act enters into application.",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "Workers & Creators",
+      "AI Labs & Tech"
     ]
   },
   {
@@ -2723,6 +3705,13 @@
     "themes": [
       "Generative AI & Provenance",
       "Data Privacy & Biometrics"
+    ],
+    "plainEnglish": "China: Jointly issued by the CAC, MIIT, MPS, and NRTA alongside mandatory national standard GB 45438-2025, China's 'Measures for the Labelling of Artificial Intelligence-Generated Synthetic Content' take effect on September 1, 2025—legally requiring both visible user-facing labels and tamper-resistant implicit metadata watermarks across all AI-generated text, audio, images, and video.",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -2753,6 +3742,13 @@
     "themes": [
       "Frontier & GPAI Safety",
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "California enacted SB 53 requiring massive AI labs to publish safety plans, report dangerous incidents within 15 days, and protect whistleblowers who speak up.",
+    "whyItMatters": "Gave insiders legal protection to warn the public if a frontier AI company cuts safety corners.",
+    "affectedGroups": [
+      "AI Labs & Tech",
+      "Workers & Creators",
+      "Everyday Public"
     ]
   },
   {
@@ -2782,6 +3778,12 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "164 nations backed a UN resolution seeking strict rules on autonomous weapons, while the US reversed past support and joined Russia and Israel in voting No.",
+    "whyItMatters": "Exposed a major diplomatic rift where the vast majority of countries want killer-robot rules opposed by top military powers.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Everyday Public"
     ]
   },
   {
@@ -2812,6 +3814,13 @@
     "themes": [
       "Military AI & LAWS",
       "Frontier & GPAI Safety"
+    ],
+    "plainEnglish": "United Nations General Assembly: Adopted December 1, 2025 (118–9–44), the first standalone UN General Assembly resolution warning against integrating unreliable or opaque AI into Nuclear Command, Control, and Communications (NC3) systems, urging transparency and human retention of nuclear employment authority.",
+    "whyItMatters": "Directly addresses human responsibility, civilian protection, and escalation risks in military AI and autonomous weapons.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Workers & Creators",
+      "AI Labs & Tech"
     ]
   },
   {
@@ -2841,6 +3850,13 @@
     ],
     "themes": [
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "White House Executive Order 14365 created a Justice Department task force to sue states that pass their own AI safety and consumer laws—even though Congress still passed no federal replacement.",
+    "whyItMatters": "Put existing state protections for families and workers at risk while leaving a national protection vacuum.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Workers & Creators",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -2871,6 +3887,49 @@
     "themes": [
       "Generative AI & Provenance",
       "Data Privacy & Biometrics"
+    ],
+    "plainEnglish": "South Korea’s AI Basic Act formally took effect on January 22, 2026—making clear AI risk notices and synthetic-content labeling mandatory nationwide.",
+    "whyItMatters": "Brought everyday consumer transparency and high-impact AI safeguards into real legal force across South Korea.",
+    "affectedGroups": [
+      "Everyday Public",
+      "AI Labs & Tech"
+    ]
+  },
+  {
+    "id": "112",
+    "year": "Jan 2026",
+    "sortYear": 2026.012,
+    "title": "Illinois Workplace AI Anti-Discrimination Law (HB 3773) Takes Effect",
+    "description": "Effective January 1, 2026, amending the Illinois Human Rights Act to make it a civil rights violation for employers of any size to use AI in hiring, promotion, discipline, or discharge that causes unlawful discrimination, mandating worker notice and explicitly barring ZIP codes as racial/demographic proxies.",
+    "plainEnglish": "Starting in 2026, Illinois companies must tell workers when AI screens or ranks them—and cannot use ZIP codes as hidden stand-ins to discriminate.",
+    "whyItMatters": "Directly protects job applicants and employees from secret hiring algorithms screening out resumes unfairly.",
+    "affectedGroups": [
+      "Workers & Creators",
+      "Everyday Public",
+      "Privacy & Civil Rights"
+    ],
+    "category": "Legislation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "United States (Illinois)",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Illinois General Assembly: HB 3773 Public Act Text",
+        "authority": "Illinois General Assembly",
+        "badge": "Enacted State Law",
+        "url": "https://www.ilga.gov/legislation/BillStatus.asp?DocNum=3773&GAID=17&DocTypeID=HB&SessionID=112"
+      }
+    ],
+    "keyProvisions": [
+      "Mandatory Worker & Applicant Notice",
+      "Ban on ZIP-Code Proxy Discrimination"
+    ],
+    "themes": [
+      "Human Rights & Non-Discrimination",
+      "Liability & High-Risk Compliance"
     ]
   },
   {
@@ -2900,6 +3959,12 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "International (Hosted by Spain): Convened February 4–5, 2026 in A Coruña, Spain, uniting defense officials, legal scholars, and technical experts to advance concrete verification, incident-mitigation, and command-accountability standards for operational military AI and autonomous defense systems.",
+    "whyItMatters": "Brought governments and experts together to align international AI safety norms and red lines across borders.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "AI Labs & Tech"
     ]
   },
   {
@@ -2930,6 +3995,13 @@
     "themes": [
       "Frontier & GPAI Safety",
       "Human Rights & Non-Discrimination"
+    ],
+    "plainEnglish": "International (Hosted by India): Held February 16–21, 2026 in New Delhi as the flagship Global South intergovernmental successor to the Bletchley, Seoul, and Paris summits—spotlighting Digital Public Infrastructure (DPI), equitable compute access, and multilingual foundation-model safety across emerging economies.",
+    "whyItMatters": "Brought governments and experts together to align international AI safety norms and red lines across borders.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "AI Labs & Tech",
+      "Everyday Public"
     ]
   },
   {
@@ -2960,6 +4032,13 @@
     "themes": [
       "Military AI & LAWS",
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "A Paris court convicted industrial firm Lafarge and its former CEO (6 years prison) over Syria terror financing—a historic warning that corporations and tech suppliers face criminal liability in war zones.",
+    "whyItMatters": "Establishes real corporate prison and financial accountability when vendors enable atrocities or sanctioned actors in conflict.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Judges & Lawmakers",
+      "AI Labs & Tech"
     ]
   },
   {
@@ -2990,6 +4069,13 @@
     "themes": [
       "Liability & High-Risk Compliance",
       "Human Rights & Non-Discrimination"
+    ],
+    "plainEnglish": "Under intense tech lobbying and federal-lawsuit pressure, Colorado repealed its landmark 2024 AI anti-discrimination law and delayed a narrower version until 2027.",
+    "whyItMatters": "Demonstrated how vulnerable state-by-state US protections are compared to durable continental laws like the EU AI Act.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Workers & Creators",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -3020,6 +4106,12 @@
     "themes": [
       "Military AI & LAWS",
       "Frontier & GPAI Safety"
+    ],
+    "plainEnglish": "United Nations (NPT Parties): Held April 27–May 22, 2026 at UN Headquarters in New York, the 11th NPT Review Conference confronted the integration of AI into nuclear early-warning, ISR, and NC3 systems—with France and the UK affirming strict human/governmental launch control under national law—before concluding without a consensus final outcome document.",
+    "whyItMatters": "Brought governments and experts together to align international AI safety norms and red lines across borders.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "AI Labs & Tech"
     ]
   },
   {
@@ -3055,6 +4147,11 @@
     ],
     "themes": [
       "Foundational AI Governance"
+    ],
+    "plainEnglish": "Rwanda: Rwanda officially approves the establishment of a dedicated National Artificial Intelligence Agency, becoming the first African nation with an autonomous institutional regulator and implementation agency to scale its national AI policy framework and ethical oversight.",
+    "whyItMatters": "Signals how a major government prioritizes national AI investment, sovereignty, and regulatory guardrails.",
+    "affectedGroups": [
+      "Everyday Public"
     ]
   },
   {
@@ -3083,14 +4180,131 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "United Nations (UNIDIR): Following UN General Assembly Resolutions 79/239 and 80/58, UNIDIR convenes the 2026 Global Conference on AI, Security and Ethics in Geneva, bridging technical and diplomatic communities to operationalize verification, human control thresholds, and risk mitigation for military AI.",
+    "whyItMatters": "Brought governments and experts together to align international AI safety norms and red lines across borders.",
+    "affectedGroups": [
+      "Defense & Armed Conflict"
+    ]
+  },
+  {
+    "id": "113",
+    "year": "Jul 2026",
+    "sortYear": 2026.07,
+    "title": "UN Independent Scientific Panel on AI & Inaugural Global Dialogue (Geneva)",
+    "description": "Mandated by UNGA Res. A/RES/79/325 (Aug 2025) and led by 40 international experts co-chaired by Yoshua Bengio and Maria Ressa, the Panel issued its Preliminary Report on July 1, 2026 ahead of the inaugural UN Global Dialogue on AI Governance (Geneva, July 6–7, 2026)—creating the first standing \"IPCC for AI.\"",
+    "plainEnglish": "Forty leading global scientists delivered the UN’s first \"IPCC for AI\" safety report in Geneva, giving every nation shared facts on AI risks.",
+    "whyItMatters": "Gave developing nations and the general public an independent UN scientific voice rather than relying solely on Silicon Valley PR.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Judges & Lawmakers",
+      "AI Labs & Tech"
+    ],
+    "category": "Conference",
+    "bindingStatus": "Summit & Conference",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "United Nations (Geneva / Global)",
+    "region": "International / UN",
+    "flag": "un",
+    "sources": [
+      {
+        "type": "link",
+        "label": "UN Press & Scientific Panel: Global Dialogue on AI Governance (Jul 2026)",
+        "authority": "United Nations",
+        "badge": "UN Mandate",
+        "url": "https://www.un.org/digital-emerging-technologies/global-dialogue-ai-governance"
+      }
+    ],
+    "keyProvisions": [
+      "40-Expert Scientific Panel (\"IPCC for AI\")",
+      "Universal UN Governance Platform"
+    ],
+    "themes": [
+      "Frontier & GPAI Safety",
+      "Human Rights & Non-Discrimination"
+    ]
+  },
+  {
+    "id": "114",
+    "year": "Jul 2026",
+    "sortYear": 2026.074,
+    "title": "Bartz v. Anthropic $1.5B Pirated-Book Training Settlement Approved (N.D. Cal.)",
+    "description": "On July 20, 2026, Judge William Alsup granted final approval to a historic $1.5 billion class-action settlement in Bartz v. Anthropic PBC (Case No. 3:24-cv-05417) following his June 2025 split ruling—holding AI training on lawfully bought books transformative fair use while condemning retention of millions of shadow-library books.",
+    "plainEnglish": "A judge approved the largest copyright settlement in US history ($1.5 billion) against Anthropic for storing pirated books to train Claude, even though lawful training passed fair use.",
+    "whyItMatters": "Drew a bright $1.5B financial line: tech labs cannot build frontier models on pirated creator libraries without paying massive damages.",
+    "affectedGroups": [
+      "Workers & Creators",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
+    ],
+    "category": "Judicial Precedent",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "United States (N.D. California)",
+    "region": "North America",
+    "flag": "us",
+    "sources": [
+      {
+        "type": "link",
+        "label": "Official Court-Approved Bartz v. Anthropic Settlement Portal",
+        "authority": "U.S. District Court N.D. Cal. Class Settlement",
+        "badge": "Final Court Approval",
+        "url": "https://www.anthropiccopyrightsettlement.com/"
+      }
+    ],
+    "keyProvisions": [
+      "$1.5B Pirated Library Settlement",
+      "Lawful Training vs. Shadow-Library Split"
+    ],
+    "themes": [
+      "Generative AI & Provenance",
+      "Liability & High-Risk Compliance"
+    ]
+  },
+  {
+    "id": "115",
+    "year": "Jul 2026",
+    "sortYear": 2026.078,
+    "title": "EU Digital Omnibus on AI Enters Force (Regulation (EU) 2026/1744)",
+    "description": "Adopted July 8 and effective July 27, 2026, Regulation (EU) 2026/1744 recalibrated the EU AI Act: pushing standalone Annex III high-risk deadlines to December 2, 2027 (Annex I to August 2, 2028) due to harmonised-standard delays while expanding Article 5 prohibitions to AI \"nudifiers\" and AI-generated CSAM.",
+    "plainEnglish": "The EU updated its AI Act schedule—giving businesses until late 2027 for complex high-risk rules while fast-tracking strict new bans on non-consensual AI \"nudifier\" apps and CSAM.",
+    "whyItMatters": "Shows regulators adapting technical timelines realistically without backing down on core bans that protect ordinary citizens from abuse.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Privacy & Civil Rights",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
+    ],
+    "category": "Regulation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "European Union (27 Member States)",
+    "region": "Europe",
+    "flag": "eu",
+    "sources": [
+      {
+        "type": "link",
+        "label": "EUR-Lex: EU Digital Legislation & AI Act Portal",
+        "authority": "European Union",
+        "badge": "Amending Regulation",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+      }
+    ],
+    "keyProvisions": [
+      "Annex III Shifted to Dec 2, 2027",
+      "New Article 5 Nudifier & CSAM Ban"
+    ],
+    "themes": [
+      "Liability & High-Risk Compliance",
+      "Generative AI & Provenance"
     ]
   },
   {
     "id": "75",
     "year": "Aug 2026",
     "sortYear": 2026.08,
-    "title": "EU AI Act: General Application Date (High-Risk & Transparency Rules)",
-    "description": "On August 2, 2026, the core obligations of the EU AI Act become fully applicable across all 27 Member States—including strict conformity assessments, fundamental rights impact assessments (FRIAs), and registration for Annex III High-Risk AI Systems, Article 50 deepfake and chatbot transparency mandates, and mandatory national AI regulatory sandboxes.",
+    "title": "EU AI Act: Article 50 Deepfake & AI Interaction Transparency Applies",
+    "description": "On August 2, 2026, Article 50 transparency duties entered into effect across all 27 EU Member States requiring synthetic-content disclosure and notifying users interacting with AI systems (while Digital Omnibus Regulation (EU) 2026/1744 shifted standalone Annex III high-risk deadlines to December 2, 2027).",
     "category": "Legislation",
     "bindingStatus": "Binding Hard Law",
     "era": "Binding Hard Law & Treaty Era (2024–2028)",
@@ -3122,6 +4336,13 @@
       "Generative AI & Provenance",
       "Human Rights & Non-Discrimination",
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "European Union: On August 2, 2026, Article 50 transparency duties entered into effect across all 27 EU Member States requiring synthetic-content disclosure and notifying users interacting with AI systems (while Digital Omnibus Regulation (EU) 2026/1744 shifted standalone Annex III high-risk deadlines to December 2, 2027).",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
     ]
   },
   {
@@ -3158,6 +4379,12 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "On Oct 29, 2026, 163 countries voted at the UN to push for a legally binding treaty banning unregulable autonomous weapons—opposed by just 5 states including the US and Russia.",
+    "whyItMatters": "Shows overwhelming global public consensus demanding international law before autonomous warfare escalates unchecked.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Everyday Public"
     ]
   },
   {
@@ -3194,6 +4421,49 @@
     ],
     "themes": [
       "Military AI & LAWS"
+    ],
+    "plainEnglish": "At the Nov 2026 UN CCW Review Conference, nations extended killer-robot talks into 2027–2028 but stopped short of promising a binding treaty—drawing criticism from the Red Cross and rights groups.",
+    "whyItMatters": "Shows how consensus diplomacy lets a handful of holdouts slow-walk urgent humanitarian limits on autonomous weapons.",
+    "affectedGroups": [
+      "Defense & Armed Conflict",
+      "Judges & Lawmakers"
+    ]
+  },
+  {
+    "id": "116",
+    "year": "Dec 2026",
+    "sortYear": 2026.118,
+    "title": "EU Article 5 Bans on AI \"Nudifiers\" & CSAM Generators Enter Into Force",
+    "description": "Effective December 2, 2026 across the European Union under Digital Omnibus Regulation (EU) 2026/1744, placing non-consensual AI intimate-image (\"nudification\") tools and synthetic child sexual abuse generators under Article 5 Unacceptable Risk bans alongside maximum GDPR/AI Act enforcement penalties.",
+    "plainEnglish": "Across all 27 EU countries, apps that undress real people or create abusive synthetic imagery with AI are now strictly outlawed with massive fines.",
+    "whyItMatters": "Directly protects women, teens, and everyday internet users from viral deepfake sexual abuse.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Privacy & Civil Rights",
+      "Workers & Creators"
+    ],
+    "category": "Regulation",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "European Union (27 Member States)",
+    "region": "Europe",
+    "flag": "eu",
+    "sources": [
+      {
+        "type": "link",
+        "label": "European Commission: AI Act Regulatory Framework",
+        "authority": "European Commission",
+        "badge": "Enforceable Prohibition",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+      }
+    ],
+    "keyProvisions": [
+      "Enforceable Dec 2, 2026 Ban",
+      "Up to €35M / 7% Turnover Penalties"
+    ],
+    "themes": [
+      "Generative AI & Provenance",
+      "Human Rights & Non-Discrimination"
     ]
   },
   {
@@ -3222,14 +4492,59 @@
     ],
     "themes": [
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "European Union: By December 9, 2026, all EU Member States must transpose Directive (EU) 2024/2853 into national law, making strict civil liability for defective AI systems, autonomous decision-making software, and post-deployment machine learning updates enforceable in national courts across Europe.",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "AI Labs & Tech",
+      "Judges & Lawmakers",
+      "Everyday Public"
+    ]
+  },
+  {
+    "id": "117",
+    "year": "Dec 2027",
+    "sortYear": 2027.12,
+    "title": "EU AI Act: Annex III Standalone High-Risk AI Deadline (Omnibus Revised)",
+    "description": "Under Regulation (EU) 2026/1744, December 2, 2027 is the binding general enforcement deadline for Annex III high-risk AI systems deployed in credit scoring, employment hiring, healthcare triage, education admissions, policing, and democratic elections.",
+    "plainEnglish": "By December 2027, AI tools used in hiring, school admissions, bank loans, hospitals, and policing in Europe must pass mandatory safety, fairness, and human-oversight checks.",
+    "whyItMatters": "Protects people when algorithms make life-altering decisions about their jobs, credit, health, or education.",
+    "affectedGroups": [
+      "Everyday Public",
+      "Workers & Creators",
+      "Privacy & Civil Rights",
+      "AI Labs & Tech"
+    ],
+    "category": "Compliance",
+    "bindingStatus": "Binding Hard Law",
+    "era": "Binding Hard Law & Treaty Era (2024–2028)",
+    "jurisdiction": "European Union (27 Member States)",
+    "region": "Europe",
+    "flag": "eu",
+    "sources": [
+      {
+        "type": "link",
+        "label": "EUR-Lex: EU AI Act Regulation (EU) 2024/1689",
+        "authority": "EUR-Lex Official Journal",
+        "badge": "Statutory Compliance Deadline",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+      }
+    ],
+    "keyProvisions": [
+      "Credit, Hiring & Medical Conformity",
+      "Fundamental Rights Impact Assessments"
+    ],
+    "themes": [
+      "Liability & High-Risk Compliance",
+      "Human Rights & Non-Discrimination"
     ]
   },
   {
     "id": "77",
-    "year": "Aug 2027",
-    "sortYear": 2027.08,
-    "title": "EU AI Act: Annex I Regulated Product & Embedded AI Compliance",
-    "description": "On August 2, 2027 (36 months after entry into force under Article 113(c) of Regulation (EU) 2024/1689), binding high-risk AI obligations become fully enforceable for AI systems that serve as safety components of products regulated under Annex I Union harmonization legislation—including medical devices, civil aviation, motor vehicles, lifts, and industrial machinery.",
+    "year": "Aug 2028",
+    "sortYear": 2028.08,
+    "title": "EU AI Act: Annex I Regulated Product & Embedded AI Deadline (Omnibus Revised)",
+    "description": "Under Regulation (EU) 2026/1744 (Digital Omnibus on AI), full compliance deadlines for AI embedded in Annex I regulated machinery, medical devices, toys, vehicles, and aviation products were aligned to August 2, 2028.",
     "category": "Compliance",
     "bindingStatus": "Binding Hard Law",
     "era": "Binding Hard Law & Treaty Era (2024–2028)",
@@ -3257,6 +4572,13 @@
     ],
     "themes": [
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "European Union: Under Regulation (EU) 2026/1744 (Digital Omnibus on AI), full compliance deadlines for AI embedded in Annex I regulated machinery, medical devices, toys, vehicles, and aviation products were aligned to August 2, 2028.",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "AI Labs & Tech",
+      "Judges & Lawmakers",
+      "Everyday Public"
     ]
   },
   {
@@ -3286,6 +4608,13 @@
     "themes": [
       "Data Privacy & Biometrics",
       "Liability & High-Risk Compliance"
+    ],
+    "plainEnglish": "European Union: Under Article 111(1) of the EU AI Act, high-risk AI systems that are components of the large-scale IT systems established by EU law in the area of freedom, security, and justice (such as the Schengen Information System, ETIAS, and Eurodac border/biometric databases) placed on the market before August 2027 must be brought into full legal compliance by December 31, 2030.",
+    "whyItMatters": "Creates legally enforceable duties, rights, or penalties—not merely voluntary promises—within its jurisdiction.",
+    "affectedGroups": [
+      "Privacy & Civil Rights",
+      "AI Labs & Tech",
+      "Judges & Lawmakers"
     ]
   }
 ]
